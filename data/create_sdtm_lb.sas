@@ -1,0 +1,172 @@
+/********************************************************************************
+* Program: create_sdtm_lb.sas
+* Purpose: Create mock SDTM Laboratory (LB) dataset
+* Author: ADaM Pipeline
+* Date: 2025-11-23
+********************************************************************************/
+
+data lb;
+    length STUDYID $20 DOMAIN $2 USUBJID $40 LBSEQ 8
+           LBTESTCD $8 LBTEST $40 LBCAT $40 LBSCAT $40
+           LBORRES $20 LBORRESU $20 LBSTRESC $20 LBSTRESN 8
+           LBSTRESU $20 LBSTNRLO 8 LBSTNRHI 8
+           LBNRIND $20 LBDTC $10 LBDY 8 VISITNUM 8 VISIT $40
+           LBBLFL $1 LBFAST $1 LBSPEC $40 LBMETHOD $100;
+
+    format LBSEQ LBSTRESN LBSTNRLO LBSTNRHI LBDY VISITNUM 8.2;
+
+    /* Subject 001 - Baseline labs */
+    STUDYID='STUDY001'; DOMAIN='LB'; USUBJID='STUDY001-001-001';
+    VISITNUM=1; VISIT='Baseline'; LBDTC='2024-01-10'; LBDY=-5; LBBLFL='Y';
+    LBSPEC='SERUM'; LBFAST='Y';
+
+    /* Hemoglobin */
+    LBSEQ=1; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY'; LBSCAT='';
+    LBORRES='14.5'; LBORRESU='g/dL'; LBSTRESC='14.5'; LBSTRESN=14.5; LBSTRESU='g/dL';
+    LBSTNRLO=13.5; LBSTNRHI=17.5; LBNRIND='NORMAL'; LBMETHOD='Automated Cell Counter';
+    output;
+
+    /* Hematocrit */
+    LBSEQ=2; LBTESTCD='HCT'; LBTEST='Hematocrit'; LBCAT='HEMATOLOGY';
+    LBORRES='43.2'; LBORRESU='%'; LBSTRESC='43.2'; LBSTRESN=43.2; LBSTRESU='%';
+    LBSTNRLO=38.0; LBSTNRHI=50.0; LBNRIND='NORMAL';
+    output;
+
+    /* White Blood Cells */
+    LBSEQ=3; LBTESTCD='WBC'; LBTEST='Leukocytes'; LBCAT='HEMATOLOGY';
+    LBORRES='7.2'; LBORRESU='10^9/L'; LBSTRESC='7.2'; LBSTRESN=7.2; LBSTRESU='10^9/L';
+    LBSTNRLO=4.0; LBSTNRHI=11.0; LBNRIND='NORMAL';
+    output;
+
+    /* Platelets */
+    LBSEQ=4; LBTESTCD='PLAT'; LBTEST='Platelets'; LBCAT='HEMATOLOGY';
+    LBORRES='250'; LBORRESU='10^9/L'; LBSTRESC='250'; LBSTRESN=250; LBSTRESU='10^9/L';
+    LBSTNRLO=150; LBSTNRHI=400; LBNRIND='NORMAL';
+    output;
+
+    /* ALT - Chemistry */
+    LBSEQ=5; LBTESTCD='ALT'; LBTEST='Alanine Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='28'; LBORRESU='U/L'; LBSTRESC='28'; LBSTRESN=28; LBSTRESU='U/L';
+    LBSTNRLO=7; LBSTNRHI=56; LBNRIND='NORMAL'; LBMETHOD='Spectrophotometry';
+    output;
+
+    /* AST */
+    LBSEQ=6; LBTESTCD='AST'; LBTEST='Aspartate Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='32'; LBORRESU='U/L'; LBSTRESC='32'; LBSTRESN=32; LBSTRESU='U/L';
+    LBSTNRLO=5; LBSTNRHI=40; LBNRIND='NORMAL';
+    output;
+
+    /* Creatinine */
+    LBSEQ=7; LBTESTCD='CREAT'; LBTEST='Creatinine'; LBCAT='CHEMISTRY';
+    LBORRES='0.9'; LBORRESU='mg/dL'; LBSTRESC='0.9'; LBSTRESN=0.9; LBSTRESU='mg/dL';
+    LBSTNRLO=0.6; LBSTNRHI=1.2; LBNRIND='NORMAL';
+    output;
+
+    /* Glucose */
+    LBSEQ=8; LBTESTCD='GLUC'; LBTEST='Glucose'; LBCAT='CHEMISTRY';
+    LBORRES='95'; LBORRESU='mg/dL'; LBSTRESC='95'; LBSTRESN=95; LBSTRESU='mg/dL';
+    LBSTNRLO=70; LBSTNRHI=100; LBNRIND='NORMAL';
+    output;
+
+    /* Subject 001 - Week 4 labs */
+    VISITNUM=4; VISIT='Week 4'; LBDTC='2024-02-12'; LBDY=29; LBBLFL='';
+
+    LBSEQ=9; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY';
+    LBORRES='14.2'; LBORRESU='g/dL'; LBSTRESC='14.2'; LBSTRESN=14.2; LBSTRESU='g/dL';
+    LBSTNRLO=13.5; LBSTNRHI=17.5; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=10; LBTESTCD='ALT'; LBTEST='Alanine Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='35'; LBORRESU='U/L'; LBSTRESC='35'; LBSTRESN=35; LBSTRESU='U/L';
+    LBSTNRLO=7; LBSTNRHI=56; LBNRIND='NORMAL';
+    output;
+
+    /* Subject 002 - Baseline labs */
+    USUBJID='STUDY001-001-002';
+    VISITNUM=1; VISIT='Baseline'; LBDTC='2024-01-15'; LBDY=-5; LBBLFL='Y';
+
+    LBSEQ=11; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY';
+    LBORRES='13.8'; LBORRESU='g/dL'; LBSTRESC='13.8'; LBSTRESN=13.8; LBSTRESU='g/dL';
+    LBSTNRLO=12.0; LBSTNRHI=16.0; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=12; LBTESTCD='WBC'; LBTEST='Leukocytes'; LBCAT='HEMATOLOGY';
+    LBORRES='6.5'; LBORRESU='10^9/L'; LBSTRESC='6.5'; LBSTRESN=6.5; LBSTRESU='10^9/L';
+    LBSTNRLO=4.0; LBSTNRHI=11.0; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=13; LBTESTCD='ALT'; LBTEST='Alanine Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='25'; LBORRESU='U/L'; LBSTRESC='25'; LBSTRESN=25; LBSTRESU='U/L';
+    LBSTNRLO=7; LBSTNRHI=56; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=14; LBTESTCD='CREAT'; LBTEST='Creatinine'; LBCAT='CHEMISTRY';
+    LBORRES='0.8'; LBORRESU='mg/dL'; LBSTRESC='0.8'; LBSTRESN=0.8; LBSTRESU='mg/dL';
+    LBSTNRLO=0.5; LBSTNRHI=1.1; LBNRIND='NORMAL';
+    output;
+
+    /* Subject 002 - Week 12 labs (elevated ALT) */
+    VISITNUM=8; VISIT='Week 12'; LBDTC='2024-04-15'; LBDY=87; LBBLFL='';
+
+    LBSEQ=15; LBTESTCD='ALT'; LBTEST='Alanine Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='78'; LBORRESU='U/L'; LBSTRESC='78'; LBSTRESN=78; LBSTRESU='U/L';
+    LBSTNRLO=7; LBSTNRHI=56; LBNRIND='HIGH';
+    output;
+
+    LBSEQ=16; LBTESTCD='AST'; LBTEST='Aspartate Aminotransferase'; LBCAT='CHEMISTRY';
+    LBORRES='65'; LBORRESU='U/L'; LBSTRESC='65'; LBSTRESN=65; LBSTRESU='U/L';
+    LBSTNRLO=5; LBSTNRHI=40; LBNRIND='HIGH';
+    output;
+
+    /* Subject 003 - Baseline */
+    USUBJID='STUDY001-001-003';
+    VISITNUM=1; VISIT='Baseline'; LBDTC='2024-01-20'; LBDY=-5; LBBLFL='Y';
+
+    LBSEQ=17; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY';
+    LBORRES='15.1'; LBORRESU='g/dL'; LBSTRESC='15.1'; LBSTRESN=15.1; LBSTRESU='g/dL';
+    LBSTNRLO=13.5; LBSTNRHI=17.5; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=18; LBTESTCD='GLUC'; LBTEST='Glucose'; LBCAT='CHEMISTRY';
+    LBORRES='88'; LBORRESU='mg/dL'; LBSTRESC='88'; LBSTRESN=88; LBSTRESU='mg/dL';
+    LBSTNRLO=70; LBSTNRHI=100; LBNRIND='NORMAL';
+    output;
+
+    /* Subject 004 - Baseline */
+    USUBJID='STUDY001-001-004';
+    VISITNUM=1; VISIT='Baseline'; LBDTC='2024-01-28'; LBDY=-4; LBBLFL='Y';
+
+    LBSEQ=19; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY';
+    LBORRES='13.5'; LBORRESU='g/dL'; LBSTRESC='13.5'; LBSTRESN=13.5; LBSTRESU='g/dL';
+    LBSTNRLO=12.0; LBSTNRHI=16.0; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=20; LBTESTCD='WBC'; LBTEST='Leukocytes'; LBCAT='HEMATOLOGY';
+    LBORRES='11.5'; LBORRESU='10^9/L'; LBSTRESC='11.5'; LBSTRESN=11.5; LBSTRESU='10^9/L';
+    LBSTNRLO=4.0; LBSTNRHI=11.0; LBNRIND='HIGH';
+    output;
+
+    /* Subject 005 - Baseline */
+    USUBJID='STUDY001-001-005';
+    VISITNUM=1; VISIT='Baseline'; LBDTC='2024-02-01'; LBDY=-4; LBBLFL='Y';
+
+    LBSEQ=21; LBTESTCD='HGB'; LBTEST='Hemoglobin'; LBCAT='HEMATOLOGY';
+    LBORRES='14.8'; LBORRESU='g/dL'; LBSTRESC='14.8'; LBSTRESN=14.8; LBSTRESU='g/dL';
+    LBSTNRLO=13.5; LBSTNRHI=17.5; LBNRIND='NORMAL';
+    output;
+
+    LBSEQ=22; LBTESTCD='CREAT'; LBTEST='Creatinine'; LBCAT='CHEMISTRY';
+    LBORRES='1.0'; LBORRESU='mg/dL'; LBSTRESC='1.0'; LBSTRESN=1.0; LBSTRESU='mg/dL';
+    LBSTNRLO=0.6; LBSTNRHI=1.2; LBNRIND='NORMAL';
+    output;
+run;
+
+/* Sort dataset */
+proc sort data=lb;
+    by USUBJID VISITNUM LBSEQ;
+run;
+
+/* Display dataset */
+proc print data=lb(obs=20);
+    title 'SDTM Laboratory Dataset - First 20 Records';
+run;

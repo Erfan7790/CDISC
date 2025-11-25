@@ -1,0 +1,101 @@
+SITEID,SUBJID,INITIALS,SEX,RACE,ETHNIC,COUNTRY,ARM,ARMCD,BIRTHDT,RFSTDTC,RFENDTC,RFICDTC
+1,1,KAV,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1970-05-23,2024-07-02,2024-10-21,2024-06-26
+1,2,GQP,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1973-06-04,2024-07-13,2024-10-09,2024-07-10
+1,3,SEI,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1962-06-03,2024-07-12,2024-10-28,2024-07-10
+1,4,HQC,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1973-03-02,2024-08-24,2024-12-11,2024-08-24
+1,5,GWF,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1969-05-24,2024-07-04,2024-09-27,2024-07-02
+1,6,HWA,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1982-07-20,2024-06-16,2024-09-30,2024-06-09
+1,7,CZX,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1963-04-14,2024-10-02,2025-01-13,2024-10-02
+1,8,AMU,Male,Asian,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1983-01-27,2024-10-21,2025-01-17,2024-10-20
+1,9,MXI,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2001-04-10,2024-07-08,2024-09-30,2024-07-01
+1,10,XVY,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,2002-05-11,2024-08-02,2024-11-23,2024-07-31
+1,11,AIK,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1991-06-04,2024-09-15,2024-12-18,2024-09-14
+1,12,BLF,Male,White,Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1949-09-04,2024-08-14,2024-11-10,2024-08-14
+1,13,GLJ,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,2002-10-14,2024-06-10,2024-09-10,2024-06-03
+1,14,RKL,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1990-05-18,2024-08-28,2024-11-24,2024-08-28
+1,15,RQY,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1981-04-25,2024-08-29,2024-11-27,2024-08-25
+1,16,SWB,Female,Black or African American,Hispanic or Latino,USA,Placebo,PLACEBO,1994-10-11,2024-08-18,2024-11-17,2024-08-13
+1,17,LAC,Female,Black or African American,Not Hispanic or Latino,USA,Placebo,PLACEBO,1986-12-12,2024-10-03,2024-12-30,2024-09-30
+1,18,GNE,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,2000-04-06,2024-10-08,2025-01-21,2024-10-02
+1,19,ZAN,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1949-10-10,2024-09-21,2024-12-14,2024-09-16
+1,20,RWJ,Male,White,Hispanic or Latino,USA,Placebo,PLACEBO,1976-05-22,2024-08-20,2024-11-24,2024-08-16
+2,1,DOB,Female,Other,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1995-12-15,2024-08-19,2024-12-07,2024-08-16
+2,2,NLM,Female,Asian,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1956-10-10,2024-10-18,2025-01-17,2024-10-11
+2,3,YXO,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1960-05-13,2024-06-04,2024-09-16,2024-06-01
+2,4,BXB,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1993-08-12,2024-09-03,2024-12-19,2024-08-27
+2,5,ROQ,Male,Asian,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2005-04-14,2024-09-03,2024-12-03,2024-08-28
+2,6,MCM,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1999-10-06,2024-09-07,2024-12-08,2024-09-05
+2,7,QNS,Female,Asian,Not Hispanic or Latino,USA,Placebo,PLACEBO,1962-02-12,2024-08-17,2024-11-09,2024-08-11
+2,8,JYZ,Female,Asian,Not Hispanic or Latino,USA,Placebo,PLACEBO,1971-12-30,2024-10-23,2025-02-02,2024-10-21
+2,9,IDP,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1981-01-17,2024-09-21,2025-01-01,2024-09-17
+2,10,NNR,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1996-05-30,2024-06-26,2024-10-11,2024-06-25
+2,11,GIK,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1965-10-31,2024-07-29,2024-11-09,2024-07-29
+2,12,TEA,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1982-10-11,2024-08-20,2024-11-25,2024-08-20
+2,13,JRW,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1968-06-24,2024-10-24,2025-02-11,2024-10-20
+2,14,UDL,Female,Black or African American,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1976-09-08,2024-08-27,2024-12-04,2024-08-23
+2,15,VPW,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2004-01-05,2024-07-02,2024-10-18,2024-06-26
+2,16,DBR,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1965-04-01,2024-10-25,2025-01-26,2024-10-20
+2,17,IAD,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2000-10-06,2024-06-16,2024-09-24,2024-06-14
+2,18,DFG,Male,Asian,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1962-10-21,2024-07-30,2024-11-13,2024-07-30
+2,19,VDA,Female,White,Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1997-01-22,2024-07-07,2024-10-14,2024-07-06
+2,20,JBE,Female,Black or African American,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1983-07-10,2024-08-15,2024-11-13,2024-08-10
+3,1,KIG,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1982-12-20,2024-08-05,2024-11-01,2024-08-03
+3,2,OPY,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1983-01-02,2024-07-22,2024-10-26,2024-07-21
+3,3,XCO,Female,White,Hispanic or Latino,USA,Placebo,PLACEBO,1953-03-07,2024-06-28,2024-10-03,2024-06-26
+3,4,YSL,Female,White,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1973-09-08,2024-07-16,2024-10-28,2024-07-15
+3,5,LHU,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1956-03-06,2024-07-25,2024-10-28,2024-07-19
+3,6,IHX,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1975-11-09,2024-07-27,2024-11-06,2024-07-27
+3,7,JNZ,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1956-03-09,2024-10-20,2025-01-18,2024-10-18
+3,8,DQV,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,2003-08-21,2024-10-15,2025-01-16,2024-10-15
+3,9,MPI,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1987-05-19,2024-06-19,2024-09-23,2024-06-17
+3,10,LZT,Female,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1991-06-05,2024-09-19,2025-01-02,2024-09-14
+3,11,SFY,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1949-06-27,2024-08-09,2024-11-03,2024-08-06
+3,12,AZR,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1959-08-17,2024-07-08,2024-10-03,2024-07-06
+3,13,JXE,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1980-04-19,2024-09-08,2024-12-14,2024-09-04
+3,14,XBR,Male,Other,Hispanic or Latino,USA,Placebo,PLACEBO,1978-12-27,2024-06-13,2024-09-19,2024-06-12
+3,15,VNL,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1997-05-22,2024-10-24,2025-01-30,2024-10-24
+3,16,ZWI,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1966-07-20,2024-07-16,2024-11-02,2024-07-13
+3,17,MTO,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1956-04-29,2024-10-20,2025-02-06,2024-10-16
+3,18,RNS,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1977-05-16,2024-10-26,2025-01-24,2024-10-20
+3,19,FTV,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1973-11-13,2024-08-30,2024-12-15,2024-08-23
+3,20,WAU,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1952-02-15,2024-06-07,2024-09-08,2024-06-01
+4,1,ZQF,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1954-08-29,2024-09-28,2025-01-18,2024-09-28
+4,2,GXV,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2004-01-05,2024-09-28,2024-12-25,2024-09-26
+4,3,MRJ,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1951-10-31,2024-07-01,2024-10-03,2024-06-25
+4,4,PXU,Female,White,Hispanic or Latino,USA,Placebo,PLACEBO,1994-05-19,2024-07-11,2024-10-23,2024-07-09
+4,5,OCZ,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1957-09-10,2024-10-24,2025-02-15,2024-10-17
+4,6,TGM,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1955-04-17,2024-06-07,2024-09-22,2024-06-02
+4,7,PTA,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1983-08-05,2024-06-09,2024-09-02,2024-06-08
+4,8,OCI,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1953-12-24,2024-10-21,2025-02-09,2024-10-18
+4,9,QHD,Male,Other,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1961-09-24,2024-09-28,2024-12-31,2024-09-26
+4,10,KJT,Female,Asian,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1958-01-02,2024-09-18,2025-01-03,2024-09-11
+4,11,SVX,Female,Asian,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1995-03-30,2024-10-10,2025-01-02,2024-10-05
+4,12,SMR,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1985-09-13,2024-06-02,2024-09-19,2024-06-02
+4,13,QJE,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1962-11-16,2024-06-22,2024-10-14,2024-06-17
+4,14,JXS,Male,Black or African American,Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,2000-01-06,2024-06-10,2024-09-30,2024-06-08
+4,15,IZG,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1993-01-31,2024-06-29,2024-10-11,2024-06-23
+4,16,DJS,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,2005-07-18,2024-06-26,2024-09-27,2024-06-26
+4,17,FJV,Female,Asian,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1979-04-14,2024-06-04,2024-09-12,2024-06-03
+4,18,YNT,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1965-06-24,2024-06-24,2024-10-04,2024-06-19
+4,19,KYN,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1951-09-23,2024-06-24,2024-09-26,2024-06-20
+4,20,UXU,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2003-06-18,2024-07-17,2024-10-28,2024-07-16
+5,1,VZT,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,2006-06-18,2024-09-08,2024-12-28,2024-09-04
+5,2,BXY,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1998-01-01,2024-08-03,2024-11-01,2024-08-01
+5,3,TRB,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1977-09-23,2024-09-29,2025-01-11,2024-09-26
+5,4,KFV,Male,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1981-06-28,2024-08-05,2024-11-21,2024-07-30
+5,5,KZC,Male,Black or African American,Not Hispanic or Latino,USA,Placebo,PLACEBO,1989-04-13,2024-07-05,2024-10-13,2024-06-29
+5,6,UQG,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,2005-04-15,2024-08-22,2024-11-26,2024-08-18
+5,7,EZZ,Female,Black or African American,Not Hispanic or Latino,USA,Placebo,PLACEBO,1999-07-01,2024-09-14,2024-12-25,2024-09-12
+5,8,YUL,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1973-01-15,2024-10-03,2024-12-28,2024-10-01
+5,9,WPR,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1955-10-29,2024-07-10,2024-10-26,2024-07-09
+5,10,YBY,Male,Black or African American,Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1951-12-06,2024-10-10,2025-01-07,2024-10-05
+5,11,TSY,Male,Asian,Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1954-08-03,2024-09-21,2024-12-23,2024-09-14
+5,12,LGE,Male,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1982-07-10,2024-09-08,2024-12-29,2024-09-08
+5,13,AGH,Female,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1955-06-03,2024-06-12,2024-09-29,2024-06-07
+5,14,OMM,Female,Black or African American,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1982-03-29,2024-08-12,2024-11-07,2024-08-06
+5,15,RBZ,Male,Black or African American,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1974-10-14,2024-09-09,2024-12-24,2024-09-08
+5,16,GDI,Female,White,Not Hispanic or Latino,USA,Treatment A - High Dose,TRT_A_H,1993-05-30,2024-10-29,2025-02-10,2024-10-29
+5,17,YZJ,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1976-10-19,2024-10-21,2025-02-04,2024-10-16
+5,18,EOB,Male,White,Not Hispanic or Latino,USA,Placebo,PLACEBO,1995-02-14,2024-09-11,2024-12-27,2024-09-07
+5,19,YXC,Female,Other,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1990-12-11,2024-07-09,2024-10-11,2024-07-02
+5,20,QLB,Female,White,Not Hispanic or Latino,USA,Treatment A - Low Dose,TRT_A_L,1955-02-22,2024-08-12,2024-11-18,2024-08-12

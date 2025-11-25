@@ -1,0 +1,2871 @@
+SITEID,SUBJID,VISIT,VISITNUM,VSDT,VSTEST,VSTESTCD,VSORRES,VSORRESU
+1,1,Screening,1,2024-06-25,Systolic Blood Pressure,SYSBP,100.8,mmHg
+1,1,Screening,1,2024-06-25,Diastolic Blood Pressure,DIABP,66.4,mmHg
+1,1,Screening,1,2024-06-25,Heart Rate,HR,73.8,beats/min
+1,1,Screening,1,2024-06-25,Temperature,TEMP,36.5,C
+1,1,Screening,1,2024-06-25,Weight,WEIGHT,53.4,kg
+1,1,Screening,1,2024-06-25,Height,HEIGHT,178.2,cm
+1,1,Baseline,2,2024-07-03,Systolic Blood Pressure,SYSBP,114.3,mmHg
+1,1,Baseline,2,2024-07-03,Diastolic Blood Pressure,DIABP,75.1,mmHg
+1,1,Baseline,2,2024-07-03,Heart Rate,HR,86.6,beats/min
+1,1,Baseline,2,2024-07-03,Temperature,TEMP,36.0,C
+1,1,Baseline,2,2024-07-03,Weight,WEIGHT,57.4,kg
+1,1,Week 4,3,2024-07-30,Systolic Blood Pressure,SYSBP,108.7,mmHg
+1,1,Week 4,3,2024-07-30,Diastolic Blood Pressure,DIABP,74.6,mmHg
+1,1,Week 4,3,2024-07-30,Heart Rate,HR,73.5,beats/min
+1,1,Week 4,3,2024-07-30,Temperature,TEMP,37.6,C
+1,1,Week 4,3,2024-07-30,Weight,WEIGHT,55.4,kg
+1,1,Week 8,4,2024-08-27,Systolic Blood Pressure,SYSBP,130.0,mmHg
+1,1,Week 8,4,2024-08-27,Diastolic Blood Pressure,DIABP,70.1,mmHg
+1,1,Week 8,4,2024-08-27,Heart Rate,HR,78.4,beats/min
+1,1,Week 8,4,2024-08-27,Temperature,TEMP,36.6,C
+1,1,Week 8,4,2024-08-27,Weight,WEIGHT,54.2,kg
+1,1,Week 12,5,2024-09-24,Systolic Blood Pressure,SYSBP,115.8,mmHg
+1,1,Week 12,5,2024-09-24,Diastolic Blood Pressure,DIABP,70.8,mmHg
+1,1,Week 12,5,2024-09-24,Heart Rate,HR,59.5,beats/min
+1,1,Week 12,5,2024-09-24,Temperature,TEMP,36.2,C
+1,1,Week 12,5,2024-09-24,Weight,WEIGHT,55.6,kg
+1,1,Follow-up,6,2024-10-08,Systolic Blood Pressure,SYSBP,100.7,mmHg
+1,1,Follow-up,6,2024-10-08,Diastolic Blood Pressure,DIABP,67.6,mmHg
+1,1,Follow-up,6,2024-10-08,Heart Rate,HR,71.7,beats/min
+1,1,Follow-up,6,2024-10-08,Temperature,TEMP,37.0,C
+1,1,Follow-up,6,2024-10-08,Weight,WEIGHT,57.6,kg
+1,2,Screening,1,2024-07-06,Systolic Blood Pressure,SYSBP,125.8,mmHg
+1,2,Screening,1,2024-07-06,Diastolic Blood Pressure,DIABP,67.4,mmHg
+1,2,Screening,1,2024-07-06,Heart Rate,HR,75.7,beats/min
+1,2,Screening,1,2024-07-06,Temperature,TEMP,37.0,C
+1,2,Screening,1,2024-07-06,Weight,WEIGHT,53.0,kg
+1,2,Screening,1,2024-07-06,Height,HEIGHT,159.8,cm
+1,2,Baseline,2,2024-07-14,Systolic Blood Pressure,SYSBP,106.0,mmHg
+1,2,Baseline,2,2024-07-14,Diastolic Blood Pressure,DIABP,71.1,mmHg
+1,2,Baseline,2,2024-07-14,Heart Rate,HR,70.5,beats/min
+1,2,Baseline,2,2024-07-14,Temperature,TEMP,36.8,C
+1,2,Baseline,2,2024-07-14,Weight,WEIGHT,52.9,kg
+1,2,Week 4,3,2024-08-10,Systolic Blood Pressure,SYSBP,87.5,mmHg
+1,2,Week 4,3,2024-08-10,Diastolic Blood Pressure,DIABP,64.2,mmHg
+1,2,Week 4,3,2024-08-10,Heart Rate,HR,74.8,beats/min
+1,2,Week 4,3,2024-08-10,Temperature,TEMP,36.9,C
+1,2,Week 4,3,2024-08-10,Weight,WEIGHT,55.6,kg
+1,2,Week 8,4,2024-09-07,Systolic Blood Pressure,SYSBP,108.6,mmHg
+1,2,Week 8,4,2024-09-07,Diastolic Blood Pressure,DIABP,70.5,mmHg
+1,2,Week 8,4,2024-09-07,Heart Rate,HR,67.1,beats/min
+1,2,Week 8,4,2024-09-07,Temperature,TEMP,36.3,C
+1,2,Week 8,4,2024-09-07,Weight,WEIGHT,56.1,kg
+1,2,Week 12,5,2024-10-05,Systolic Blood Pressure,SYSBP,97.8,mmHg
+1,2,Week 12,5,2024-10-05,Diastolic Blood Pressure,DIABP,61.0,mmHg
+1,2,Week 12,5,2024-10-05,Heart Rate,HR,85.1,beats/min
+1,2,Week 12,5,2024-10-05,Temperature,TEMP,37.0,C
+1,2,Week 12,5,2024-10-05,Weight,WEIGHT,57.1,kg
+1,3,Screening,1,2024-07-05,Systolic Blood Pressure,SYSBP,123.1,mmHg
+1,3,Screening,1,2024-07-05,Diastolic Blood Pressure,DIABP,67.8,mmHg
+1,3,Screening,1,2024-07-05,Heart Rate,HR,69.6,beats/min
+1,3,Screening,1,2024-07-05,Temperature,TEMP,36.7,C
+1,3,Screening,1,2024-07-05,Weight,WEIGHT,71.7,kg
+1,3,Screening,1,2024-07-05,Height,HEIGHT,183.2,cm
+1,3,Baseline,2,2024-07-13,Systolic Blood Pressure,SYSBP,115.1,mmHg
+1,3,Baseline,2,2024-07-13,Diastolic Blood Pressure,DIABP,66.7,mmHg
+1,3,Baseline,2,2024-07-13,Heart Rate,HR,73.5,beats/min
+1,3,Baseline,2,2024-07-13,Temperature,TEMP,36.3,C
+1,3,Baseline,2,2024-07-13,Weight,WEIGHT,72.8,kg
+1,3,Week 4,3,2024-08-09,Systolic Blood Pressure,SYSBP,109.8,mmHg
+1,3,Week 4,3,2024-08-09,Diastolic Blood Pressure,DIABP,73.4,mmHg
+1,3,Week 4,3,2024-08-09,Heart Rate,HR,77.1,beats/min
+1,3,Week 4,3,2024-08-09,Temperature,TEMP,36.1,C
+1,3,Week 4,3,2024-08-09,Weight,WEIGHT,74.8,kg
+1,3,Week 8,4,2024-09-06,Systolic Blood Pressure,SYSBP,107.0,mmHg
+1,3,Week 8,4,2024-09-06,Diastolic Blood Pressure,DIABP,61.6,mmHg
+1,3,Week 8,4,2024-09-06,Heart Rate,HR,75.4,beats/min
+1,3,Week 8,4,2024-09-06,Temperature,TEMP,35.7,C
+1,3,Week 8,4,2024-09-06,Weight,WEIGHT,72.6,kg
+1,3,Week 12,5,2024-10-04,Systolic Blood Pressure,SYSBP,120.5,mmHg
+1,3,Week 12,5,2024-10-04,Diastolic Blood Pressure,DIABP,76.1,mmHg
+1,3,Week 12,5,2024-10-04,Heart Rate,HR,70.0,beats/min
+1,3,Week 12,5,2024-10-04,Temperature,TEMP,36.3,C
+1,3,Week 12,5,2024-10-04,Weight,WEIGHT,73.1,kg
+1,3,Follow-up,6,2024-10-18,Systolic Blood Pressure,SYSBP,91.6,mmHg
+1,3,Follow-up,6,2024-10-18,Diastolic Blood Pressure,DIABP,80.3,mmHg
+1,3,Follow-up,6,2024-10-18,Heart Rate,HR,65.8,beats/min
+1,3,Follow-up,6,2024-10-18,Temperature,TEMP,37.2,C
+1,3,Follow-up,6,2024-10-18,Weight,WEIGHT,73.1,kg
+1,4,Screening,1,2024-08-17,Systolic Blood Pressure,SYSBP,129.2,mmHg
+1,4,Screening,1,2024-08-17,Diastolic Blood Pressure,DIABP,73.7,mmHg
+1,4,Screening,1,2024-08-17,Heart Rate,HR,89.8,beats/min
+1,4,Screening,1,2024-08-17,Temperature,TEMP,36.2,C
+1,4,Screening,1,2024-08-17,Weight,WEIGHT,84.9,kg
+1,4,Screening,1,2024-08-17,Height,HEIGHT,161.3,cm
+1,4,Baseline,2,2024-08-25,Systolic Blood Pressure,SYSBP,97.9,mmHg
+1,4,Baseline,2,2024-08-25,Diastolic Blood Pressure,DIABP,67.6,mmHg
+1,4,Baseline,2,2024-08-25,Heart Rate,HR,64.6,beats/min
+1,4,Baseline,2,2024-08-25,Temperature,TEMP,36.1,C
+1,4,Baseline,2,2024-08-25,Weight,WEIGHT,84.3,kg
+1,4,Week 4,3,2024-09-21,Systolic Blood Pressure,SYSBP,104.4,mmHg
+1,4,Week 4,3,2024-09-21,Diastolic Blood Pressure,DIABP,67.2,mmHg
+1,4,Week 4,3,2024-09-21,Heart Rate,HR,69.0,beats/min
+1,4,Week 4,3,2024-09-21,Temperature,TEMP,36.0,C
+1,4,Week 4,3,2024-09-21,Weight,WEIGHT,86.9,kg
+1,4,Week 8,4,2024-10-19,Systolic Blood Pressure,SYSBP,122.1,mmHg
+1,4,Week 8,4,2024-10-19,Diastolic Blood Pressure,DIABP,76.4,mmHg
+1,4,Week 8,4,2024-10-19,Heart Rate,HR,64.2,beats/min
+1,4,Week 8,4,2024-10-19,Temperature,TEMP,36.2,C
+1,4,Week 8,4,2024-10-19,Weight,WEIGHT,82.6,kg
+1,4,Week 12,5,2024-11-16,Systolic Blood Pressure,SYSBP,107.1,mmHg
+1,4,Week 12,5,2024-11-16,Diastolic Blood Pressure,DIABP,66.3,mmHg
+1,4,Week 12,5,2024-11-16,Heart Rate,HR,66.2,beats/min
+1,4,Week 12,5,2024-11-16,Temperature,TEMP,36.9,C
+1,4,Week 12,5,2024-11-16,Weight,WEIGHT,83.9,kg
+1,4,Follow-up,6,2024-11-30,Systolic Blood Pressure,SYSBP,117.2,mmHg
+1,4,Follow-up,6,2024-11-30,Diastolic Blood Pressure,DIABP,74.6,mmHg
+1,4,Follow-up,6,2024-11-30,Heart Rate,HR,63.8,beats/min
+1,4,Follow-up,6,2024-11-30,Temperature,TEMP,35.8,C
+1,4,Follow-up,6,2024-11-30,Weight,WEIGHT,86.0,kg
+1,5,Screening,1,2024-06-27,Systolic Blood Pressure,SYSBP,121.3,mmHg
+1,5,Screening,1,2024-06-27,Diastolic Blood Pressure,DIABP,67.2,mmHg
+1,5,Screening,1,2024-06-27,Heart Rate,HR,74.5,beats/min
+1,5,Screening,1,2024-06-27,Temperature,TEMP,36.2,C
+1,5,Screening,1,2024-06-27,Weight,WEIGHT,66.4,kg
+1,5,Screening,1,2024-06-27,Height,HEIGHT,161.7,cm
+1,5,Baseline,2,2024-07-05,Systolic Blood Pressure,SYSBP,83.6,mmHg
+1,5,Baseline,2,2024-07-05,Diastolic Blood Pressure,DIABP,69.2,mmHg
+1,5,Baseline,2,2024-07-05,Heart Rate,HR,66.0,beats/min
+1,5,Baseline,2,2024-07-05,Temperature,TEMP,36.4,C
+1,5,Baseline,2,2024-07-05,Weight,WEIGHT,71.7,kg
+1,5,Week 4,3,2024-08-01,Systolic Blood Pressure,SYSBP,116.1,mmHg
+1,5,Week 4,3,2024-08-01,Diastolic Blood Pressure,DIABP,67.5,mmHg
+1,5,Week 4,3,2024-08-01,Heart Rate,HR,81.9,beats/min
+1,5,Week 4,3,2024-08-01,Temperature,TEMP,36.4,C
+1,5,Week 4,3,2024-08-01,Weight,WEIGHT,71.6,kg
+1,5,Week 8,4,2024-08-29,Systolic Blood Pressure,SYSBP,101.5,mmHg
+1,5,Week 8,4,2024-08-29,Diastolic Blood Pressure,DIABP,73.0,mmHg
+1,5,Week 8,4,2024-08-29,Heart Rate,HR,82.1,beats/min
+1,5,Week 8,4,2024-08-29,Temperature,TEMP,36.4,C
+1,5,Week 8,4,2024-08-29,Weight,WEIGHT,67.9,kg
+1,5,Week 12,5,2024-09-26,Systolic Blood Pressure,SYSBP,114.7,mmHg
+1,5,Week 12,5,2024-09-26,Diastolic Blood Pressure,DIABP,65.2,mmHg
+1,5,Week 12,5,2024-09-26,Heart Rate,HR,57.4,beats/min
+1,5,Week 12,5,2024-09-26,Temperature,TEMP,36.8,C
+1,5,Week 12,5,2024-09-26,Weight,WEIGHT,70.8,kg
+1,6,Screening,1,2024-06-09,Systolic Blood Pressure,SYSBP,110.9,mmHg
+1,6,Screening,1,2024-06-09,Diastolic Blood Pressure,DIABP,68.2,mmHg
+1,6,Screening,1,2024-06-09,Heart Rate,HR,73.7,beats/min
+1,6,Screening,1,2024-06-09,Temperature,TEMP,36.1,C
+1,6,Screening,1,2024-06-09,Weight,WEIGHT,78.1,kg
+1,6,Screening,1,2024-06-09,Height,HEIGHT,159.5,cm
+1,6,Baseline,2,2024-06-17,Systolic Blood Pressure,SYSBP,124.4,mmHg
+1,6,Baseline,2,2024-06-17,Diastolic Blood Pressure,DIABP,67.1,mmHg
+1,6,Baseline,2,2024-06-17,Heart Rate,HR,52.6,beats/min
+1,6,Baseline,2,2024-06-17,Temperature,TEMP,36.0,C
+1,6,Baseline,2,2024-06-17,Weight,WEIGHT,82.1,kg
+1,6,Week 4,3,2024-07-14,Systolic Blood Pressure,SYSBP,110.0,mmHg
+1,6,Week 4,3,2024-07-14,Diastolic Blood Pressure,DIABP,70.3,mmHg
+1,6,Week 4,3,2024-07-14,Heart Rate,HR,61.1,beats/min
+1,6,Week 4,3,2024-07-14,Temperature,TEMP,36.5,C
+1,6,Week 4,3,2024-07-14,Weight,WEIGHT,83.5,kg
+1,6,Week 8,4,2024-08-11,Systolic Blood Pressure,SYSBP,103.6,mmHg
+1,6,Week 8,4,2024-08-11,Diastolic Blood Pressure,DIABP,75.2,mmHg
+1,6,Week 8,4,2024-08-11,Heart Rate,HR,63.3,beats/min
+1,6,Week 8,4,2024-08-11,Temperature,TEMP,36.7,C
+1,6,Week 8,4,2024-08-11,Weight,WEIGHT,81.1,kg
+1,6,Week 12,5,2024-09-08,Systolic Blood Pressure,SYSBP,116.4,mmHg
+1,6,Week 12,5,2024-09-08,Diastolic Blood Pressure,DIABP,68.3,mmHg
+1,6,Week 12,5,2024-09-08,Heart Rate,HR,83.2,beats/min
+1,6,Week 12,5,2024-09-08,Temperature,TEMP,36.0,C
+1,6,Week 12,5,2024-09-08,Weight,WEIGHT,81.2,kg
+1,6,Follow-up,6,2024-09-22,Systolic Blood Pressure,SYSBP,101.3,mmHg
+1,6,Follow-up,6,2024-09-22,Diastolic Blood Pressure,DIABP,72.1,mmHg
+1,6,Follow-up,6,2024-09-22,Heart Rate,HR,62.3,beats/min
+1,6,Follow-up,6,2024-09-22,Temperature,TEMP,36.4,C
+1,6,Follow-up,6,2024-09-22,Weight,WEIGHT,80.4,kg
+1,7,Screening,1,2024-09-25,Systolic Blood Pressure,SYSBP,114.6,mmHg
+1,7,Screening,1,2024-09-25,Diastolic Blood Pressure,DIABP,64.6,mmHg
+1,7,Screening,1,2024-09-25,Heart Rate,HR,78.4,beats/min
+1,7,Screening,1,2024-09-25,Temperature,TEMP,36.4,C
+1,7,Screening,1,2024-09-25,Weight,WEIGHT,50.1,kg
+1,7,Screening,1,2024-09-25,Height,HEIGHT,161.1,cm
+1,7,Baseline,2,2024-10-03,Systolic Blood Pressure,SYSBP,100.2,mmHg
+1,7,Baseline,2,2024-10-03,Diastolic Blood Pressure,DIABP,68.7,mmHg
+1,7,Baseline,2,2024-10-03,Heart Rate,HR,75.9,beats/min
+1,7,Baseline,2,2024-10-03,Temperature,TEMP,36.3,C
+1,7,Baseline,2,2024-10-03,Weight,WEIGHT,47.0,kg
+1,7,Week 4,3,2024-10-30,Systolic Blood Pressure,SYSBP,114.0,mmHg
+1,7,Week 4,3,2024-10-30,Diastolic Blood Pressure,DIABP,69.2,mmHg
+1,7,Week 4,3,2024-10-30,Heart Rate,HR,51.5,beats/min
+1,7,Week 4,3,2024-10-30,Temperature,TEMP,36.6,C
+1,7,Week 4,3,2024-10-30,Weight,WEIGHT,46.2,kg
+1,7,Week 8,4,2024-11-27,Systolic Blood Pressure,SYSBP,107.0,mmHg
+1,7,Week 8,4,2024-11-27,Diastolic Blood Pressure,DIABP,63.5,mmHg
+1,7,Week 8,4,2024-11-27,Heart Rate,HR,64.9,beats/min
+1,7,Week 8,4,2024-11-27,Temperature,TEMP,36.4,C
+1,7,Week 8,4,2024-11-27,Weight,WEIGHT,45.1,kg
+1,7,Week 12,5,2024-12-25,Systolic Blood Pressure,SYSBP,108.8,mmHg
+1,7,Week 12,5,2024-12-25,Diastolic Blood Pressure,DIABP,68.2,mmHg
+1,7,Week 12,5,2024-12-25,Heart Rate,HR,72.4,beats/min
+1,7,Week 12,5,2024-12-25,Temperature,TEMP,36.1,C
+1,7,Week 12,5,2024-12-25,Weight,WEIGHT,47.9,kg
+1,7,Follow-up,6,2025-01-08,Systolic Blood Pressure,SYSBP,98.5,mmHg
+1,7,Follow-up,6,2025-01-08,Diastolic Blood Pressure,DIABP,56.9,mmHg
+1,7,Follow-up,6,2025-01-08,Heart Rate,HR,81.1,beats/min
+1,7,Follow-up,6,2025-01-08,Temperature,TEMP,36.1,C
+1,7,Follow-up,6,2025-01-08,Weight,WEIGHT,46.9,kg
+1,8,Screening,1,2024-10-14,Systolic Blood Pressure,SYSBP,113.5,mmHg
+1,8,Screening,1,2024-10-14,Diastolic Blood Pressure,DIABP,63.8,mmHg
+1,8,Screening,1,2024-10-14,Heart Rate,HR,76.6,beats/min
+1,8,Screening,1,2024-10-14,Temperature,TEMP,36.5,C
+1,8,Screening,1,2024-10-14,Weight,WEIGHT,58.0,kg
+1,8,Screening,1,2024-10-14,Height,HEIGHT,183.5,cm
+1,8,Baseline,2,2024-10-22,Systolic Blood Pressure,SYSBP,123.5,mmHg
+1,8,Baseline,2,2024-10-22,Diastolic Blood Pressure,DIABP,68.1,mmHg
+1,8,Baseline,2,2024-10-22,Heart Rate,HR,78.9,beats/min
+1,8,Baseline,2,2024-10-22,Temperature,TEMP,37.4,C
+1,8,Baseline,2,2024-10-22,Weight,WEIGHT,55.6,kg
+1,8,Week 4,3,2024-11-18,Systolic Blood Pressure,SYSBP,106.2,mmHg
+1,8,Week 4,3,2024-11-18,Diastolic Blood Pressure,DIABP,68.3,mmHg
+1,8,Week 4,3,2024-11-18,Heart Rate,HR,75.0,beats/min
+1,8,Week 4,3,2024-11-18,Temperature,TEMP,36.6,C
+1,8,Week 4,3,2024-11-18,Weight,WEIGHT,61.1,kg
+1,8,Week 8,4,2024-12-16,Systolic Blood Pressure,SYSBP,87.4,mmHg
+1,8,Week 8,4,2024-12-16,Diastolic Blood Pressure,DIABP,65.4,mmHg
+1,8,Week 8,4,2024-12-16,Heart Rate,HR,68.2,beats/min
+1,8,Week 8,4,2024-12-16,Temperature,TEMP,37.0,C
+1,8,Week 8,4,2024-12-16,Weight,WEIGHT,60.3,kg
+1,8,Week 12,5,2025-01-13,Systolic Blood Pressure,SYSBP,108.9,mmHg
+1,8,Week 12,5,2025-01-13,Diastolic Blood Pressure,DIABP,72.0,mmHg
+1,8,Week 12,5,2025-01-13,Heart Rate,HR,74.3,beats/min
+1,8,Week 12,5,2025-01-13,Temperature,TEMP,36.3,C
+1,8,Week 12,5,2025-01-13,Weight,WEIGHT,59.2,kg
+1,9,Screening,1,2024-07-01,Systolic Blood Pressure,SYSBP,131.3,mmHg
+1,9,Screening,1,2024-07-01,Diastolic Blood Pressure,DIABP,77.0,mmHg
+1,9,Screening,1,2024-07-01,Heart Rate,HR,71.2,beats/min
+1,9,Screening,1,2024-07-01,Temperature,TEMP,36.9,C
+1,9,Screening,1,2024-07-01,Weight,WEIGHT,63.4,kg
+1,9,Screening,1,2024-07-01,Height,HEIGHT,168.6,cm
+1,9,Baseline,2,2024-07-09,Systolic Blood Pressure,SYSBP,100.7,mmHg
+1,9,Baseline,2,2024-07-09,Diastolic Blood Pressure,DIABP,71.6,mmHg
+1,9,Baseline,2,2024-07-09,Heart Rate,HR,82.4,beats/min
+1,9,Baseline,2,2024-07-09,Temperature,TEMP,35.8,C
+1,9,Baseline,2,2024-07-09,Weight,WEIGHT,58.9,kg
+1,9,Week 4,3,2024-08-05,Systolic Blood Pressure,SYSBP,102.8,mmHg
+1,9,Week 4,3,2024-08-05,Diastolic Blood Pressure,DIABP,70.5,mmHg
+1,9,Week 4,3,2024-08-05,Heart Rate,HR,60.0,beats/min
+1,9,Week 4,3,2024-08-05,Temperature,TEMP,35.9,C
+1,9,Week 4,3,2024-08-05,Weight,WEIGHT,64.4,kg
+1,9,Week 8,4,2024-09-02,Systolic Blood Pressure,SYSBP,103.1,mmHg
+1,9,Week 8,4,2024-09-02,Diastolic Blood Pressure,DIABP,66.2,mmHg
+1,9,Week 8,4,2024-09-02,Heart Rate,HR,77.1,beats/min
+1,9,Week 8,4,2024-09-02,Temperature,TEMP,35.9,C
+1,9,Week 8,4,2024-09-02,Weight,WEIGHT,60.4,kg
+1,9,Week 12,5,2024-09-30,Systolic Blood Pressure,SYSBP,120.2,mmHg
+1,9,Week 12,5,2024-09-30,Diastolic Blood Pressure,DIABP,73.3,mmHg
+1,9,Week 12,5,2024-09-30,Heart Rate,HR,65.5,beats/min
+1,9,Week 12,5,2024-09-30,Temperature,TEMP,36.0,C
+1,9,Week 12,5,2024-09-30,Weight,WEIGHT,62.2,kg
+1,10,Screening,1,2024-07-26,Systolic Blood Pressure,SYSBP,121.8,mmHg
+1,10,Screening,1,2024-07-26,Diastolic Blood Pressure,DIABP,73.2,mmHg
+1,10,Screening,1,2024-07-26,Heart Rate,HR,67.7,beats/min
+1,10,Screening,1,2024-07-26,Temperature,TEMP,36.5,C
+1,10,Screening,1,2024-07-26,Weight,WEIGHT,64.2,kg
+1,10,Screening,1,2024-07-26,Height,HEIGHT,168.3,cm
+1,10,Baseline,2,2024-08-03,Systolic Blood Pressure,SYSBP,98.4,mmHg
+1,10,Baseline,2,2024-08-03,Diastolic Blood Pressure,DIABP,75.5,mmHg
+1,10,Baseline,2,2024-08-03,Heart Rate,HR,77.1,beats/min
+1,10,Baseline,2,2024-08-03,Temperature,TEMP,37.1,C
+1,10,Baseline,2,2024-08-03,Weight,WEIGHT,68.4,kg
+1,10,Week 4,3,2024-08-30,Systolic Blood Pressure,SYSBP,105.7,mmHg
+1,10,Week 4,3,2024-08-30,Diastolic Blood Pressure,DIABP,65.6,mmHg
+1,10,Week 4,3,2024-08-30,Heart Rate,HR,66.4,beats/min
+1,10,Week 4,3,2024-08-30,Temperature,TEMP,37.1,C
+1,10,Week 4,3,2024-08-30,Weight,WEIGHT,67.3,kg
+1,10,Week 8,4,2024-09-27,Systolic Blood Pressure,SYSBP,111.2,mmHg
+1,10,Week 8,4,2024-09-27,Diastolic Blood Pressure,DIABP,75.1,mmHg
+1,10,Week 8,4,2024-09-27,Heart Rate,HR,62.9,beats/min
+1,10,Week 8,4,2024-09-27,Temperature,TEMP,36.4,C
+1,10,Week 8,4,2024-09-27,Weight,WEIGHT,69.0,kg
+1,10,Week 12,5,2024-10-25,Systolic Blood Pressure,SYSBP,93.9,mmHg
+1,10,Week 12,5,2024-10-25,Diastolic Blood Pressure,DIABP,64.9,mmHg
+1,10,Week 12,5,2024-10-25,Heart Rate,HR,81.9,beats/min
+1,10,Week 12,5,2024-10-25,Temperature,TEMP,36.4,C
+1,10,Week 12,5,2024-10-25,Weight,WEIGHT,61.5,kg
+1,10,Follow-up,6,2024-11-08,Systolic Blood Pressure,SYSBP,99.7,mmHg
+1,10,Follow-up,6,2024-11-08,Diastolic Blood Pressure,DIABP,78.0,mmHg
+1,10,Follow-up,6,2024-11-08,Heart Rate,HR,75.8,beats/min
+1,10,Follow-up,6,2024-11-08,Temperature,TEMP,36.6,C
+1,10,Follow-up,6,2024-11-08,Weight,WEIGHT,65.3,kg
+1,11,Screening,1,2024-09-08,Systolic Blood Pressure,SYSBP,111.1,mmHg
+1,11,Screening,1,2024-09-08,Diastolic Blood Pressure,DIABP,63.5,mmHg
+1,11,Screening,1,2024-09-08,Heart Rate,HR,89.4,beats/min
+1,11,Screening,1,2024-09-08,Temperature,TEMP,36.8,C
+1,11,Screening,1,2024-09-08,Weight,WEIGHT,57.5,kg
+1,11,Screening,1,2024-09-08,Height,HEIGHT,160.8,cm
+1,11,Baseline,2,2024-09-16,Systolic Blood Pressure,SYSBP,100.2,mmHg
+1,11,Baseline,2,2024-09-16,Diastolic Blood Pressure,DIABP,81.1,mmHg
+1,11,Baseline,2,2024-09-16,Heart Rate,HR,72.6,beats/min
+1,11,Baseline,2,2024-09-16,Temperature,TEMP,37.4,C
+1,11,Baseline,2,2024-09-16,Weight,WEIGHT,54.7,kg
+1,11,Week 4,3,2024-10-13,Systolic Blood Pressure,SYSBP,102.3,mmHg
+1,11,Week 4,3,2024-10-13,Diastolic Blood Pressure,DIABP,72.8,mmHg
+1,11,Week 4,3,2024-10-13,Heart Rate,HR,72.8,beats/min
+1,11,Week 4,3,2024-10-13,Temperature,TEMP,38.5,C
+1,11,Week 4,3,2024-10-13,Weight,WEIGHT,57.4,kg
+1,11,Week 8,4,2024-11-10,Systolic Blood Pressure,SYSBP,118.5,mmHg
+1,11,Week 8,4,2024-11-10,Diastolic Blood Pressure,DIABP,68.2,mmHg
+1,11,Week 8,4,2024-11-10,Heart Rate,HR,73.0,beats/min
+1,11,Week 8,4,2024-11-10,Temperature,TEMP,36.2,C
+1,11,Week 8,4,2024-11-10,Weight,WEIGHT,60.5,kg
+1,11,Week 12,5,2024-12-08,Systolic Blood Pressure,SYSBP,108.5,mmHg
+1,11,Week 12,5,2024-12-08,Diastolic Blood Pressure,DIABP,72.2,mmHg
+1,11,Week 12,5,2024-12-08,Heart Rate,HR,79.5,beats/min
+1,11,Week 12,5,2024-12-08,Temperature,TEMP,36.8,C
+1,11,Week 12,5,2024-12-08,Weight,WEIGHT,58.6,kg
+1,12,Screening,1,2024-08-07,Systolic Blood Pressure,SYSBP,124.2,mmHg
+1,12,Screening,1,2024-08-07,Diastolic Blood Pressure,DIABP,72.8,mmHg
+1,12,Screening,1,2024-08-07,Heart Rate,HR,75.7,beats/min
+1,12,Screening,1,2024-08-07,Temperature,TEMP,36.6,C
+1,12,Screening,1,2024-08-07,Weight,WEIGHT,63.5,kg
+1,12,Screening,1,2024-08-07,Height,HEIGHT,164.3,cm
+1,12,Baseline,2,2024-08-15,Systolic Blood Pressure,SYSBP,141.8,mmHg
+1,12,Baseline,2,2024-08-15,Diastolic Blood Pressure,DIABP,74.8,mmHg
+1,12,Baseline,2,2024-08-15,Heart Rate,HR,64.2,beats/min
+1,12,Baseline,2,2024-08-15,Temperature,TEMP,35.9,C
+1,12,Baseline,2,2024-08-15,Weight,WEIGHT,62.6,kg
+1,12,Week 4,3,2024-09-11,Systolic Blood Pressure,SYSBP,101.0,mmHg
+1,12,Week 4,3,2024-09-11,Diastolic Blood Pressure,DIABP,63.2,mmHg
+1,12,Week 4,3,2024-09-11,Heart Rate,HR,75.6,beats/min
+1,12,Week 4,3,2024-09-11,Temperature,TEMP,35.7,C
+1,12,Week 4,3,2024-09-11,Weight,WEIGHT,63.4,kg
+1,12,Week 8,4,2024-10-09,Systolic Blood Pressure,SYSBP,104.9,mmHg
+1,12,Week 8,4,2024-10-09,Diastolic Blood Pressure,DIABP,66.9,mmHg
+1,12,Week 8,4,2024-10-09,Heart Rate,HR,71.7,beats/min
+1,12,Week 8,4,2024-10-09,Temperature,TEMP,36.6,C
+1,12,Week 8,4,2024-10-09,Weight,WEIGHT,65.4,kg
+1,12,Week 12,5,2024-11-06,Systolic Blood Pressure,SYSBP,122.3,mmHg
+1,12,Week 12,5,2024-11-06,Diastolic Blood Pressure,DIABP,76.4,mmHg
+1,12,Week 12,5,2024-11-06,Heart Rate,HR,78.8,beats/min
+1,12,Week 12,5,2024-11-06,Temperature,TEMP,35.7,C
+1,12,Week 12,5,2024-11-06,Weight,WEIGHT,61.7,kg
+1,13,Screening,1,2024-06-03,Systolic Blood Pressure,SYSBP,113.4,mmHg
+1,13,Screening,1,2024-06-03,Diastolic Blood Pressure,DIABP,68.0,mmHg
+1,13,Screening,1,2024-06-03,Heart Rate,HR,75.4,beats/min
+1,13,Screening,1,2024-06-03,Temperature,TEMP,36.4,C
+1,13,Screening,1,2024-06-03,Weight,WEIGHT,65.0,kg
+1,13,Screening,1,2024-06-03,Height,HEIGHT,170.7,cm
+1,13,Baseline,2,2024-06-11,Systolic Blood Pressure,SYSBP,114.9,mmHg
+1,13,Baseline,2,2024-06-11,Diastolic Blood Pressure,DIABP,79.3,mmHg
+1,13,Baseline,2,2024-06-11,Heart Rate,HR,88.6,beats/min
+1,13,Baseline,2,2024-06-11,Temperature,TEMP,36.4,C
+1,13,Baseline,2,2024-06-11,Weight,WEIGHT,71.0,kg
+1,13,Week 4,3,2024-07-08,Systolic Blood Pressure,SYSBP,111.3,mmHg
+1,13,Week 4,3,2024-07-08,Diastolic Blood Pressure,DIABP,73.1,mmHg
+1,13,Week 4,3,2024-07-08,Heart Rate,HR,63.5,beats/min
+1,13,Week 4,3,2024-07-08,Temperature,TEMP,35.8,C
+1,13,Week 4,3,2024-07-08,Weight,WEIGHT,70.5,kg
+1,13,Week 8,4,2024-08-05,Systolic Blood Pressure,SYSBP,114.0,mmHg
+1,13,Week 8,4,2024-08-05,Diastolic Blood Pressure,DIABP,60.3,mmHg
+1,13,Week 8,4,2024-08-05,Heart Rate,HR,76.0,beats/min
+1,13,Week 8,4,2024-08-05,Temperature,TEMP,36.0,C
+1,13,Week 8,4,2024-08-05,Weight,WEIGHT,69.0,kg
+1,13,Week 12,5,2024-09-02,Systolic Blood Pressure,SYSBP,114.1,mmHg
+1,13,Week 12,5,2024-09-02,Diastolic Blood Pressure,DIABP,67.0,mmHg
+1,13,Week 12,5,2024-09-02,Heart Rate,HR,69.1,beats/min
+1,13,Week 12,5,2024-09-02,Temperature,TEMP,36.8,C
+1,13,Week 12,5,2024-09-02,Weight,WEIGHT,67.3,kg
+1,14,Screening,1,2024-08-21,Systolic Blood Pressure,SYSBP,92.4,mmHg
+1,14,Screening,1,2024-08-21,Diastolic Blood Pressure,DIABP,65.4,mmHg
+1,14,Screening,1,2024-08-21,Heart Rate,HR,77.3,beats/min
+1,14,Screening,1,2024-08-21,Temperature,TEMP,35.7,C
+1,14,Screening,1,2024-08-21,Weight,WEIGHT,86.8,kg
+1,14,Screening,1,2024-08-21,Height,HEIGHT,168.2,cm
+1,14,Baseline,2,2024-08-29,Systolic Blood Pressure,SYSBP,103.1,mmHg
+1,14,Baseline,2,2024-08-29,Diastolic Blood Pressure,DIABP,70.5,mmHg
+1,14,Baseline,2,2024-08-29,Heart Rate,HR,69.5,beats/min
+1,14,Baseline,2,2024-08-29,Temperature,TEMP,36.7,C
+1,14,Baseline,2,2024-08-29,Weight,WEIGHT,87.0,kg
+1,14,Week 4,3,2024-09-25,Systolic Blood Pressure,SYSBP,115.7,mmHg
+1,14,Week 4,3,2024-09-25,Diastolic Blood Pressure,DIABP,70.4,mmHg
+1,14,Week 4,3,2024-09-25,Heart Rate,HR,69.6,beats/min
+1,14,Week 4,3,2024-09-25,Temperature,TEMP,36.1,C
+1,14,Week 4,3,2024-09-25,Weight,WEIGHT,86.2,kg
+1,14,Week 8,4,2024-10-23,Systolic Blood Pressure,SYSBP,104.8,mmHg
+1,14,Week 8,4,2024-10-23,Diastolic Blood Pressure,DIABP,72.0,mmHg
+1,14,Week 8,4,2024-10-23,Heart Rate,HR,64.7,beats/min
+1,14,Week 8,4,2024-10-23,Temperature,TEMP,36.5,C
+1,14,Week 8,4,2024-10-23,Weight,WEIGHT,82.0,kg
+1,14,Week 12,5,2024-11-20,Systolic Blood Pressure,SYSBP,124.1,mmHg
+1,14,Week 12,5,2024-11-20,Diastolic Blood Pressure,DIABP,77.6,mmHg
+1,14,Week 12,5,2024-11-20,Heart Rate,HR,76.2,beats/min
+1,14,Week 12,5,2024-11-20,Temperature,TEMP,36.4,C
+1,14,Week 12,5,2024-11-20,Weight,WEIGHT,87.6,kg
+1,15,Screening,1,2024-08-22,Systolic Blood Pressure,SYSBP,91.3,mmHg
+1,15,Screening,1,2024-08-22,Diastolic Blood Pressure,DIABP,65.2,mmHg
+1,15,Screening,1,2024-08-22,Heart Rate,HR,72.6,beats/min
+1,15,Screening,1,2024-08-22,Temperature,TEMP,36.6,C
+1,15,Screening,1,2024-08-22,Weight,WEIGHT,65.3,kg
+1,15,Screening,1,2024-08-22,Height,HEIGHT,163.6,cm
+1,15,Baseline,2,2024-08-30,Systolic Blood Pressure,SYSBP,117.5,mmHg
+1,15,Baseline,2,2024-08-30,Diastolic Blood Pressure,DIABP,66.9,mmHg
+1,15,Baseline,2,2024-08-30,Heart Rate,HR,79.5,beats/min
+1,15,Baseline,2,2024-08-30,Temperature,TEMP,36.9,C
+1,15,Baseline,2,2024-08-30,Weight,WEIGHT,66.1,kg
+1,15,Week 4,3,2024-09-26,Systolic Blood Pressure,SYSBP,133.0,mmHg
+1,15,Week 4,3,2024-09-26,Diastolic Blood Pressure,DIABP,72.8,mmHg
+1,15,Week 4,3,2024-09-26,Heart Rate,HR,83.9,beats/min
+1,15,Week 4,3,2024-09-26,Temperature,TEMP,37.1,C
+1,15,Week 4,3,2024-09-26,Weight,WEIGHT,64.7,kg
+1,15,Week 8,4,2024-10-24,Systolic Blood Pressure,SYSBP,106.7,mmHg
+1,15,Week 8,4,2024-10-24,Diastolic Blood Pressure,DIABP,61.2,mmHg
+1,15,Week 8,4,2024-10-24,Heart Rate,HR,77.0,beats/min
+1,15,Week 8,4,2024-10-24,Temperature,TEMP,36.6,C
+1,15,Week 8,4,2024-10-24,Weight,WEIGHT,63.6,kg
+1,15,Week 12,5,2024-11-21,Systolic Blood Pressure,SYSBP,105.0,mmHg
+1,15,Week 12,5,2024-11-21,Diastolic Blood Pressure,DIABP,70.6,mmHg
+1,15,Week 12,5,2024-11-21,Heart Rate,HR,85.7,beats/min
+1,15,Week 12,5,2024-11-21,Temperature,TEMP,36.0,C
+1,15,Week 12,5,2024-11-21,Weight,WEIGHT,65.0,kg
+1,16,Screening,1,2024-08-11,Systolic Blood Pressure,SYSBP,122.2,mmHg
+1,16,Screening,1,2024-08-11,Diastolic Blood Pressure,DIABP,72.5,mmHg
+1,16,Screening,1,2024-08-11,Heart Rate,HR,60.9,beats/min
+1,16,Screening,1,2024-08-11,Temperature,TEMP,36.6,C
+1,16,Screening,1,2024-08-11,Weight,WEIGHT,55.3,kg
+1,16,Screening,1,2024-08-11,Height,HEIGHT,175.5,cm
+1,16,Baseline,2,2024-08-19,Systolic Blood Pressure,SYSBP,112.4,mmHg
+1,16,Baseline,2,2024-08-19,Diastolic Blood Pressure,DIABP,70.6,mmHg
+1,16,Baseline,2,2024-08-19,Heart Rate,HR,62.0,beats/min
+1,16,Baseline,2,2024-08-19,Temperature,TEMP,35.0,C
+1,16,Baseline,2,2024-08-19,Weight,WEIGHT,55.4,kg
+1,16,Week 4,3,2024-09-15,Systolic Blood Pressure,SYSBP,111.2,mmHg
+1,16,Week 4,3,2024-09-15,Diastolic Blood Pressure,DIABP,76.5,mmHg
+1,16,Week 4,3,2024-09-15,Heart Rate,HR,58.5,beats/min
+1,16,Week 4,3,2024-09-15,Temperature,TEMP,37.0,C
+1,16,Week 4,3,2024-09-15,Weight,WEIGHT,58.2,kg
+1,16,Week 8,4,2024-10-13,Systolic Blood Pressure,SYSBP,107.6,mmHg
+1,16,Week 8,4,2024-10-13,Diastolic Blood Pressure,DIABP,65.3,mmHg
+1,16,Week 8,4,2024-10-13,Heart Rate,HR,77.4,beats/min
+1,16,Week 8,4,2024-10-13,Temperature,TEMP,36.2,C
+1,16,Week 8,4,2024-10-13,Weight,WEIGHT,52.8,kg
+1,16,Week 12,5,2024-11-10,Systolic Blood Pressure,SYSBP,115.3,mmHg
+1,16,Week 12,5,2024-11-10,Diastolic Blood Pressure,DIABP,71.8,mmHg
+1,16,Week 12,5,2024-11-10,Heart Rate,HR,73.5,beats/min
+1,16,Week 12,5,2024-11-10,Temperature,TEMP,36.9,C
+1,16,Week 12,5,2024-11-10,Weight,WEIGHT,54.0,kg
+1,17,Screening,1,2024-09-26,Systolic Blood Pressure,SYSBP,109.0,mmHg
+1,17,Screening,1,2024-09-26,Diastolic Blood Pressure,DIABP,64.3,mmHg
+1,17,Screening,1,2024-09-26,Heart Rate,HR,68.0,beats/min
+1,17,Screening,1,2024-09-26,Temperature,TEMP,36.3,C
+1,17,Screening,1,2024-09-26,Weight,WEIGHT,53.3,kg
+1,17,Screening,1,2024-09-26,Height,HEIGHT,171.3,cm
+1,17,Baseline,2,2024-10-04,Systolic Blood Pressure,SYSBP,111.5,mmHg
+1,17,Baseline,2,2024-10-04,Diastolic Blood Pressure,DIABP,72.2,mmHg
+1,17,Baseline,2,2024-10-04,Heart Rate,HR,73.0,beats/min
+1,17,Baseline,2,2024-10-04,Temperature,TEMP,36.6,C
+1,17,Baseline,2,2024-10-04,Weight,WEIGHT,52.4,kg
+1,17,Week 4,3,2024-10-31,Systolic Blood Pressure,SYSBP,120.0,mmHg
+1,17,Week 4,3,2024-10-31,Diastolic Blood Pressure,DIABP,67.4,mmHg
+1,17,Week 4,3,2024-10-31,Heart Rate,HR,64.9,beats/min
+1,17,Week 4,3,2024-10-31,Temperature,TEMP,37.4,C
+1,17,Week 4,3,2024-10-31,Weight,WEIGHT,52.4,kg
+1,17,Week 8,4,2024-11-28,Systolic Blood Pressure,SYSBP,117.0,mmHg
+1,17,Week 8,4,2024-11-28,Diastolic Blood Pressure,DIABP,65.5,mmHg
+1,17,Week 8,4,2024-11-28,Heart Rate,HR,90.4,beats/min
+1,17,Week 8,4,2024-11-28,Temperature,TEMP,36.1,C
+1,17,Week 8,4,2024-11-28,Weight,WEIGHT,55.3,kg
+1,17,Week 12,5,2024-12-26,Systolic Blood Pressure,SYSBP,116.2,mmHg
+1,17,Week 12,5,2024-12-26,Diastolic Blood Pressure,DIABP,77.4,mmHg
+1,17,Week 12,5,2024-12-26,Heart Rate,HR,87.5,beats/min
+1,17,Week 12,5,2024-12-26,Temperature,TEMP,36.8,C
+1,17,Week 12,5,2024-12-26,Weight,WEIGHT,55.3,kg
+1,18,Screening,1,2024-10-01,Systolic Blood Pressure,SYSBP,98.1,mmHg
+1,18,Screening,1,2024-10-01,Diastolic Blood Pressure,DIABP,70.5,mmHg
+1,18,Screening,1,2024-10-01,Heart Rate,HR,67.7,beats/min
+1,18,Screening,1,2024-10-01,Temperature,TEMP,35.8,C
+1,18,Screening,1,2024-10-01,Weight,WEIGHT,90.3,kg
+1,18,Screening,1,2024-10-01,Height,HEIGHT,165.5,cm
+1,18,Baseline,2,2024-10-09,Systolic Blood Pressure,SYSBP,104.8,mmHg
+1,18,Baseline,2,2024-10-09,Diastolic Blood Pressure,DIABP,69.5,mmHg
+1,18,Baseline,2,2024-10-09,Heart Rate,HR,74.5,beats/min
+1,18,Baseline,2,2024-10-09,Temperature,TEMP,36.8,C
+1,18,Baseline,2,2024-10-09,Weight,WEIGHT,86.9,kg
+1,18,Week 4,3,2024-11-05,Systolic Blood Pressure,SYSBP,108.9,mmHg
+1,18,Week 4,3,2024-11-05,Diastolic Blood Pressure,DIABP,71.2,mmHg
+1,18,Week 4,3,2024-11-05,Heart Rate,HR,67.3,beats/min
+1,18,Week 4,3,2024-11-05,Temperature,TEMP,36.4,C
+1,18,Week 4,3,2024-11-05,Weight,WEIGHT,90.4,kg
+1,18,Week 8,4,2024-12-03,Systolic Blood Pressure,SYSBP,111.2,mmHg
+1,18,Week 8,4,2024-12-03,Diastolic Blood Pressure,DIABP,75.2,mmHg
+1,18,Week 8,4,2024-12-03,Heart Rate,HR,69.8,beats/min
+1,18,Week 8,4,2024-12-03,Temperature,TEMP,36.2,C
+1,18,Week 8,4,2024-12-03,Weight,WEIGHT,89.3,kg
+1,18,Week 12,5,2024-12-31,Systolic Blood Pressure,SYSBP,108.4,mmHg
+1,18,Week 12,5,2024-12-31,Diastolic Blood Pressure,DIABP,64.6,mmHg
+1,18,Week 12,5,2024-12-31,Heart Rate,HR,77.7,beats/min
+1,18,Week 12,5,2024-12-31,Temperature,TEMP,37.3,C
+1,18,Week 12,5,2024-12-31,Weight,WEIGHT,90.5,kg
+1,18,Follow-up,6,2025-01-14,Systolic Blood Pressure,SYSBP,103.2,mmHg
+1,18,Follow-up,6,2025-01-14,Diastolic Blood Pressure,DIABP,65.2,mmHg
+1,18,Follow-up,6,2025-01-14,Heart Rate,HR,75.2,beats/min
+1,18,Follow-up,6,2025-01-14,Temperature,TEMP,36.4,C
+1,18,Follow-up,6,2025-01-14,Weight,WEIGHT,90.7,kg
+1,19,Screening,1,2024-09-14,Systolic Blood Pressure,SYSBP,107.4,mmHg
+1,19,Screening,1,2024-09-14,Diastolic Blood Pressure,DIABP,67.7,mmHg
+1,19,Screening,1,2024-09-14,Heart Rate,HR,78.1,beats/min
+1,19,Screening,1,2024-09-14,Temperature,TEMP,36.2,C
+1,19,Screening,1,2024-09-14,Weight,WEIGHT,65.9,kg
+1,19,Screening,1,2024-09-14,Height,HEIGHT,179.0,cm
+1,19,Baseline,2,2024-09-22,Systolic Blood Pressure,SYSBP,100.3,mmHg
+1,19,Baseline,2,2024-09-22,Diastolic Blood Pressure,DIABP,79.2,mmHg
+1,19,Baseline,2,2024-09-22,Heart Rate,HR,73.2,beats/min
+1,19,Baseline,2,2024-09-22,Temperature,TEMP,36.4,C
+1,19,Baseline,2,2024-09-22,Weight,WEIGHT,63.6,kg
+1,19,Week 4,3,2024-10-19,Systolic Blood Pressure,SYSBP,119.8,mmHg
+1,19,Week 4,3,2024-10-19,Diastolic Blood Pressure,DIABP,65.6,mmHg
+1,19,Week 4,3,2024-10-19,Heart Rate,HR,63.9,beats/min
+1,19,Week 4,3,2024-10-19,Temperature,TEMP,36.3,C
+1,19,Week 4,3,2024-10-19,Weight,WEIGHT,70.1,kg
+1,19,Week 8,4,2024-11-16,Systolic Blood Pressure,SYSBP,99.9,mmHg
+1,19,Week 8,4,2024-11-16,Diastolic Blood Pressure,DIABP,65.5,mmHg
+1,19,Week 8,4,2024-11-16,Heart Rate,HR,78.0,beats/min
+1,19,Week 8,4,2024-11-16,Temperature,TEMP,36.3,C
+1,19,Week 8,4,2024-11-16,Weight,WEIGHT,66.1,kg
+1,19,Week 12,5,2024-12-14,Systolic Blood Pressure,SYSBP,103.0,mmHg
+1,19,Week 12,5,2024-12-14,Diastolic Blood Pressure,DIABP,71.8,mmHg
+1,19,Week 12,5,2024-12-14,Heart Rate,HR,72.5,beats/min
+1,19,Week 12,5,2024-12-14,Temperature,TEMP,36.0,C
+1,19,Week 12,5,2024-12-14,Weight,WEIGHT,68.8,kg
+1,20,Screening,1,2024-08-13,Systolic Blood Pressure,SYSBP,118.4,mmHg
+1,20,Screening,1,2024-08-13,Diastolic Blood Pressure,DIABP,79.3,mmHg
+1,20,Screening,1,2024-08-13,Heart Rate,HR,72.2,beats/min
+1,20,Screening,1,2024-08-13,Temperature,TEMP,35.8,C
+1,20,Screening,1,2024-08-13,Weight,WEIGHT,67.0,kg
+1,20,Screening,1,2024-08-13,Height,HEIGHT,170.1,cm
+1,20,Baseline,2,2024-08-21,Systolic Blood Pressure,SYSBP,109.3,mmHg
+1,20,Baseline,2,2024-08-21,Diastolic Blood Pressure,DIABP,69.8,mmHg
+1,20,Baseline,2,2024-08-21,Heart Rate,HR,81.9,beats/min
+1,20,Baseline,2,2024-08-21,Temperature,TEMP,36.3,C
+1,20,Baseline,2,2024-08-21,Weight,WEIGHT,68.0,kg
+1,20,Week 4,3,2024-09-17,Systolic Blood Pressure,SYSBP,118.2,mmHg
+1,20,Week 4,3,2024-09-17,Diastolic Blood Pressure,DIABP,68.8,mmHg
+1,20,Week 4,3,2024-09-17,Heart Rate,HR,74.4,beats/min
+1,20,Week 4,3,2024-09-17,Temperature,TEMP,36.8,C
+1,20,Week 4,3,2024-09-17,Weight,WEIGHT,63.4,kg
+1,20,Week 8,4,2024-10-15,Systolic Blood Pressure,SYSBP,97.3,mmHg
+1,20,Week 8,4,2024-10-15,Diastolic Blood Pressure,DIABP,74.7,mmHg
+1,20,Week 8,4,2024-10-15,Heart Rate,HR,66.2,beats/min
+1,20,Week 8,4,2024-10-15,Temperature,TEMP,35.7,C
+1,20,Week 8,4,2024-10-15,Weight,WEIGHT,64.5,kg
+1,20,Week 12,5,2024-11-12,Systolic Blood Pressure,SYSBP,100.4,mmHg
+1,20,Week 12,5,2024-11-12,Diastolic Blood Pressure,DIABP,74.0,mmHg
+1,20,Week 12,5,2024-11-12,Heart Rate,HR,59.2,beats/min
+1,20,Week 12,5,2024-11-12,Temperature,TEMP,36.8,C
+1,20,Week 12,5,2024-11-12,Weight,WEIGHT,67.1,kg
+2,1,Screening,1,2024-08-12,Systolic Blood Pressure,SYSBP,106.0,mmHg
+2,1,Screening,1,2024-08-12,Diastolic Blood Pressure,DIABP,77.1,mmHg
+2,1,Screening,1,2024-08-12,Heart Rate,HR,64.8,beats/min
+2,1,Screening,1,2024-08-12,Temperature,TEMP,37.4,C
+2,1,Screening,1,2024-08-12,Weight,WEIGHT,45.5,kg
+2,1,Screening,1,2024-08-12,Height,HEIGHT,155.1,cm
+2,1,Baseline,2,2024-08-20,Systolic Blood Pressure,SYSBP,109.7,mmHg
+2,1,Baseline,2,2024-08-20,Diastolic Blood Pressure,DIABP,76.9,mmHg
+2,1,Baseline,2,2024-08-20,Heart Rate,HR,71.8,beats/min
+2,1,Baseline,2,2024-08-20,Temperature,TEMP,36.2,C
+2,1,Baseline,2,2024-08-20,Weight,WEIGHT,37.2,kg
+2,1,Week 4,3,2024-09-16,Systolic Blood Pressure,SYSBP,112.1,mmHg
+2,1,Week 4,3,2024-09-16,Diastolic Blood Pressure,DIABP,76.4,mmHg
+2,1,Week 4,3,2024-09-16,Heart Rate,HR,67.4,beats/min
+2,1,Week 4,3,2024-09-16,Temperature,TEMP,36.7,C
+2,1,Week 4,3,2024-09-16,Weight,WEIGHT,43.7,kg
+2,1,Week 8,4,2024-10-14,Systolic Blood Pressure,SYSBP,115.9,mmHg
+2,1,Week 8,4,2024-10-14,Diastolic Blood Pressure,DIABP,63.6,mmHg
+2,1,Week 8,4,2024-10-14,Heart Rate,HR,88.2,beats/min
+2,1,Week 8,4,2024-10-14,Temperature,TEMP,36.2,C
+2,1,Week 8,4,2024-10-14,Weight,WEIGHT,42.6,kg
+2,1,Week 12,5,2024-11-11,Systolic Blood Pressure,SYSBP,95.0,mmHg
+2,1,Week 12,5,2024-11-11,Diastolic Blood Pressure,DIABP,70.1,mmHg
+2,1,Week 12,5,2024-11-11,Heart Rate,HR,75.4,beats/min
+2,1,Week 12,5,2024-11-11,Temperature,TEMP,37.5,C
+2,1,Week 12,5,2024-11-11,Weight,WEIGHT,42.2,kg
+2,1,Follow-up,6,2024-11-25,Systolic Blood Pressure,SYSBP,93.1,mmHg
+2,1,Follow-up,6,2024-11-25,Diastolic Blood Pressure,DIABP,70.7,mmHg
+2,1,Follow-up,6,2024-11-25,Heart Rate,HR,70.6,beats/min
+2,1,Follow-up,6,2024-11-25,Temperature,TEMP,36.6,C
+2,1,Follow-up,6,2024-11-25,Weight,WEIGHT,42.2,kg
+2,2,Screening,1,2024-10-11,Systolic Blood Pressure,SYSBP,101.8,mmHg
+2,2,Screening,1,2024-10-11,Diastolic Blood Pressure,DIABP,68.8,mmHg
+2,2,Screening,1,2024-10-11,Heart Rate,HR,81.8,beats/min
+2,2,Screening,1,2024-10-11,Temperature,TEMP,36.3,C
+2,2,Screening,1,2024-10-11,Weight,WEIGHT,60.7,kg
+2,2,Screening,1,2024-10-11,Height,HEIGHT,166.7,cm
+2,2,Baseline,2,2024-10-19,Systolic Blood Pressure,SYSBP,111.6,mmHg
+2,2,Baseline,2,2024-10-19,Diastolic Blood Pressure,DIABP,65.1,mmHg
+2,2,Baseline,2,2024-10-19,Heart Rate,HR,78.0,beats/min
+2,2,Baseline,2,2024-10-19,Temperature,TEMP,36.4,C
+2,2,Baseline,2,2024-10-19,Weight,WEIGHT,59.6,kg
+2,2,Week 4,3,2024-11-15,Systolic Blood Pressure,SYSBP,101.1,mmHg
+2,2,Week 4,3,2024-11-15,Diastolic Blood Pressure,DIABP,63.6,mmHg
+2,2,Week 4,3,2024-11-15,Heart Rate,HR,73.6,beats/min
+2,2,Week 4,3,2024-11-15,Temperature,TEMP,37.0,C
+2,2,Week 4,3,2024-11-15,Weight,WEIGHT,57.4,kg
+2,2,Week 8,4,2024-12-13,Systolic Blood Pressure,SYSBP,110.2,mmHg
+2,2,Week 8,4,2024-12-13,Diastolic Blood Pressure,DIABP,75.4,mmHg
+2,2,Week 8,4,2024-12-13,Heart Rate,HR,67.0,beats/min
+2,2,Week 8,4,2024-12-13,Temperature,TEMP,36.5,C
+2,2,Week 8,4,2024-12-13,Weight,WEIGHT,60.4,kg
+2,2,Week 12,5,2025-01-10,Systolic Blood Pressure,SYSBP,115.2,mmHg
+2,2,Week 12,5,2025-01-10,Diastolic Blood Pressure,DIABP,70.9,mmHg
+2,2,Week 12,5,2025-01-10,Heart Rate,HR,73.6,beats/min
+2,2,Week 12,5,2025-01-10,Temperature,TEMP,36.4,C
+2,2,Week 12,5,2025-01-10,Weight,WEIGHT,59.0,kg
+2,3,Screening,1,2024-05-28,Systolic Blood Pressure,SYSBP,101.8,mmHg
+2,3,Screening,1,2024-05-28,Diastolic Blood Pressure,DIABP,68.7,mmHg
+2,3,Screening,1,2024-05-28,Heart Rate,HR,76.2,beats/min
+2,3,Screening,1,2024-05-28,Temperature,TEMP,36.6,C
+2,3,Screening,1,2024-05-28,Weight,WEIGHT,83.4,kg
+2,3,Screening,1,2024-05-28,Height,HEIGHT,185.0,cm
+2,3,Baseline,2,2024-06-05,Systolic Blood Pressure,SYSBP,95.2,mmHg
+2,3,Baseline,2,2024-06-05,Diastolic Blood Pressure,DIABP,61.6,mmHg
+2,3,Baseline,2,2024-06-05,Heart Rate,HR,79.3,beats/min
+2,3,Baseline,2,2024-06-05,Temperature,TEMP,36.1,C
+2,3,Baseline,2,2024-06-05,Weight,WEIGHT,87.7,kg
+2,3,Week 4,3,2024-07-02,Systolic Blood Pressure,SYSBP,101.5,mmHg
+2,3,Week 4,3,2024-07-02,Diastolic Blood Pressure,DIABP,72.5,mmHg
+2,3,Week 4,3,2024-07-02,Heart Rate,HR,71.4,beats/min
+2,3,Week 4,3,2024-07-02,Temperature,TEMP,35.8,C
+2,3,Week 4,3,2024-07-02,Weight,WEIGHT,86.7,kg
+2,3,Week 8,4,2024-07-30,Systolic Blood Pressure,SYSBP,110.0,mmHg
+2,3,Week 8,4,2024-07-30,Diastolic Blood Pressure,DIABP,74.5,mmHg
+2,3,Week 8,4,2024-07-30,Heart Rate,HR,68.4,beats/min
+2,3,Week 8,4,2024-07-30,Temperature,TEMP,36.1,C
+2,3,Week 8,4,2024-07-30,Weight,WEIGHT,85.9,kg
+2,3,Week 12,5,2024-08-27,Systolic Blood Pressure,SYSBP,110.6,mmHg
+2,3,Week 12,5,2024-08-27,Diastolic Blood Pressure,DIABP,67.8,mmHg
+2,3,Week 12,5,2024-08-27,Heart Rate,HR,72.7,beats/min
+2,3,Week 12,5,2024-08-27,Temperature,TEMP,35.8,C
+2,3,Week 12,5,2024-08-27,Weight,WEIGHT,86.5,kg
+2,3,Follow-up,6,2024-09-10,Systolic Blood Pressure,SYSBP,108.2,mmHg
+2,3,Follow-up,6,2024-09-10,Diastolic Blood Pressure,DIABP,68.7,mmHg
+2,3,Follow-up,6,2024-09-10,Heart Rate,HR,61.9,beats/min
+2,3,Follow-up,6,2024-09-10,Temperature,TEMP,36.7,C
+2,3,Follow-up,6,2024-09-10,Weight,WEIGHT,81.9,kg
+2,4,Screening,1,2024-08-27,Systolic Blood Pressure,SYSBP,115.1,mmHg
+2,4,Screening,1,2024-08-27,Diastolic Blood Pressure,DIABP,78.2,mmHg
+2,4,Screening,1,2024-08-27,Heart Rate,HR,76.6,beats/min
+2,4,Screening,1,2024-08-27,Temperature,TEMP,35.6,C
+2,4,Screening,1,2024-08-27,Weight,WEIGHT,57.1,kg
+2,4,Screening,1,2024-08-27,Height,HEIGHT,161.7,cm
+2,4,Baseline,2,2024-09-04,Systolic Blood Pressure,SYSBP,122.9,mmHg
+2,4,Baseline,2,2024-09-04,Diastolic Blood Pressure,DIABP,68.0,mmHg
+2,4,Baseline,2,2024-09-04,Heart Rate,HR,73.3,beats/min
+2,4,Baseline,2,2024-09-04,Temperature,TEMP,36.5,C
+2,4,Baseline,2,2024-09-04,Weight,WEIGHT,59.4,kg
+2,4,Week 4,3,2024-10-01,Systolic Blood Pressure,SYSBP,117.4,mmHg
+2,4,Week 4,3,2024-10-01,Diastolic Blood Pressure,DIABP,67.6,mmHg
+2,4,Week 4,3,2024-10-01,Heart Rate,HR,87.4,beats/min
+2,4,Week 4,3,2024-10-01,Temperature,TEMP,36.2,C
+2,4,Week 4,3,2024-10-01,Weight,WEIGHT,57.1,kg
+2,4,Week 8,4,2024-10-29,Systolic Blood Pressure,SYSBP,106.4,mmHg
+2,4,Week 8,4,2024-10-29,Diastolic Blood Pressure,DIABP,68.1,mmHg
+2,4,Week 8,4,2024-10-29,Heart Rate,HR,61.6,beats/min
+2,4,Week 8,4,2024-10-29,Temperature,TEMP,36.8,C
+2,4,Week 8,4,2024-10-29,Weight,WEIGHT,57.3,kg
+2,4,Week 12,5,2024-11-26,Systolic Blood Pressure,SYSBP,114.0,mmHg
+2,4,Week 12,5,2024-11-26,Diastolic Blood Pressure,DIABP,69.5,mmHg
+2,4,Week 12,5,2024-11-26,Heart Rate,HR,72.2,beats/min
+2,4,Week 12,5,2024-11-26,Temperature,TEMP,37.8,C
+2,4,Week 12,5,2024-11-26,Weight,WEIGHT,55.9,kg
+2,4,Follow-up,6,2024-12-10,Systolic Blood Pressure,SYSBP,104.9,mmHg
+2,4,Follow-up,6,2024-12-10,Diastolic Blood Pressure,DIABP,59.9,mmHg
+2,4,Follow-up,6,2024-12-10,Heart Rate,HR,66.6,beats/min
+2,4,Follow-up,6,2024-12-10,Temperature,TEMP,37.8,C
+2,4,Follow-up,6,2024-12-10,Weight,WEIGHT,60.4,kg
+2,5,Screening,1,2024-08-27,Systolic Blood Pressure,SYSBP,105.0,mmHg
+2,5,Screening,1,2024-08-27,Diastolic Blood Pressure,DIABP,72.6,mmHg
+2,5,Screening,1,2024-08-27,Heart Rate,HR,86.1,beats/min
+2,5,Screening,1,2024-08-27,Temperature,TEMP,36.0,C
+2,5,Screening,1,2024-08-27,Weight,WEIGHT,75.9,kg
+2,5,Screening,1,2024-08-27,Height,HEIGHT,179.6,cm
+2,5,Baseline,2,2024-09-04,Systolic Blood Pressure,SYSBP,125.0,mmHg
+2,5,Baseline,2,2024-09-04,Diastolic Blood Pressure,DIABP,66.2,mmHg
+2,5,Baseline,2,2024-09-04,Heart Rate,HR,75.8,beats/min
+2,5,Baseline,2,2024-09-04,Temperature,TEMP,37.4,C
+2,5,Baseline,2,2024-09-04,Weight,WEIGHT,72.2,kg
+2,5,Week 4,3,2024-10-01,Systolic Blood Pressure,SYSBP,110.0,mmHg
+2,5,Week 4,3,2024-10-01,Diastolic Blood Pressure,DIABP,64.5,mmHg
+2,5,Week 4,3,2024-10-01,Heart Rate,HR,69.6,beats/min
+2,5,Week 4,3,2024-10-01,Temperature,TEMP,36.8,C
+2,5,Week 4,3,2024-10-01,Weight,WEIGHT,74.5,kg
+2,5,Week 8,4,2024-10-29,Systolic Blood Pressure,SYSBP,103.3,mmHg
+2,5,Week 8,4,2024-10-29,Diastolic Blood Pressure,DIABP,71.5,mmHg
+2,5,Week 8,4,2024-10-29,Heart Rate,HR,83.7,beats/min
+2,5,Week 8,4,2024-10-29,Temperature,TEMP,36.3,C
+2,5,Week 8,4,2024-10-29,Weight,WEIGHT,72.5,kg
+2,5,Week 12,5,2024-11-26,Systolic Blood Pressure,SYSBP,111.9,mmHg
+2,5,Week 12,5,2024-11-26,Diastolic Blood Pressure,DIABP,61.6,mmHg
+2,5,Week 12,5,2024-11-26,Heart Rate,HR,68.3,beats/min
+2,5,Week 12,5,2024-11-26,Temperature,TEMP,36.8,C
+2,5,Week 12,5,2024-11-26,Weight,WEIGHT,72.1,kg
+2,6,Screening,1,2024-08-31,Systolic Blood Pressure,SYSBP,121.8,mmHg
+2,6,Screening,1,2024-08-31,Diastolic Blood Pressure,DIABP,68.4,mmHg
+2,6,Screening,1,2024-08-31,Heart Rate,HR,84.6,beats/min
+2,6,Screening,1,2024-08-31,Temperature,TEMP,36.7,C
+2,6,Screening,1,2024-08-31,Weight,WEIGHT,55.7,kg
+2,6,Screening,1,2024-08-31,Height,HEIGHT,161.0,cm
+2,6,Baseline,2,2024-09-08,Systolic Blood Pressure,SYSBP,116.5,mmHg
+2,6,Baseline,2,2024-09-08,Diastolic Blood Pressure,DIABP,74.4,mmHg
+2,6,Baseline,2,2024-09-08,Heart Rate,HR,74.1,beats/min
+2,6,Baseline,2,2024-09-08,Temperature,TEMP,37.0,C
+2,6,Baseline,2,2024-09-08,Weight,WEIGHT,59.1,kg
+2,6,Week 4,3,2024-10-05,Systolic Blood Pressure,SYSBP,92.3,mmHg
+2,6,Week 4,3,2024-10-05,Diastolic Blood Pressure,DIABP,73.0,mmHg
+2,6,Week 4,3,2024-10-05,Heart Rate,HR,72.7,beats/min
+2,6,Week 4,3,2024-10-05,Temperature,TEMP,36.8,C
+2,6,Week 4,3,2024-10-05,Weight,WEIGHT,58.6,kg
+2,6,Week 8,4,2024-11-02,Systolic Blood Pressure,SYSBP,118.0,mmHg
+2,6,Week 8,4,2024-11-02,Diastolic Blood Pressure,DIABP,70.7,mmHg
+2,6,Week 8,4,2024-11-02,Heart Rate,HR,68.0,beats/min
+2,6,Week 8,4,2024-11-02,Temperature,TEMP,36.4,C
+2,6,Week 8,4,2024-11-02,Weight,WEIGHT,59.6,kg
+2,6,Week 12,5,2024-11-30,Systolic Blood Pressure,SYSBP,116.0,mmHg
+2,6,Week 12,5,2024-11-30,Diastolic Blood Pressure,DIABP,80.7,mmHg
+2,6,Week 12,5,2024-11-30,Heart Rate,HR,79.5,beats/min
+2,6,Week 12,5,2024-11-30,Temperature,TEMP,36.0,C
+2,6,Week 12,5,2024-11-30,Weight,WEIGHT,58.6,kg
+2,7,Screening,1,2024-08-10,Systolic Blood Pressure,SYSBP,111.8,mmHg
+2,7,Screening,1,2024-08-10,Diastolic Blood Pressure,DIABP,68.4,mmHg
+2,7,Screening,1,2024-08-10,Heart Rate,HR,59.2,beats/min
+2,7,Screening,1,2024-08-10,Temperature,TEMP,35.9,C
+2,7,Screening,1,2024-08-10,Weight,WEIGHT,71.0,kg
+2,7,Screening,1,2024-08-10,Height,HEIGHT,176.5,cm
+2,7,Baseline,2,2024-08-18,Systolic Blood Pressure,SYSBP,106.8,mmHg
+2,7,Baseline,2,2024-08-18,Diastolic Blood Pressure,DIABP,74.8,mmHg
+2,7,Baseline,2,2024-08-18,Heart Rate,HR,74.1,beats/min
+2,7,Baseline,2,2024-08-18,Temperature,TEMP,36.6,C
+2,7,Baseline,2,2024-08-18,Weight,WEIGHT,66.9,kg
+2,7,Week 4,3,2024-09-14,Systolic Blood Pressure,SYSBP,113.5,mmHg
+2,7,Week 4,3,2024-09-14,Diastolic Blood Pressure,DIABP,75.6,mmHg
+2,7,Week 4,3,2024-09-14,Heart Rate,HR,81.5,beats/min
+2,7,Week 4,3,2024-09-14,Temperature,TEMP,37.0,C
+2,7,Week 4,3,2024-09-14,Weight,WEIGHT,69.0,kg
+2,7,Week 8,4,2024-10-12,Systolic Blood Pressure,SYSBP,100.6,mmHg
+2,7,Week 8,4,2024-10-12,Diastolic Blood Pressure,DIABP,67.3,mmHg
+2,7,Week 8,4,2024-10-12,Heart Rate,HR,76.7,beats/min
+2,7,Week 8,4,2024-10-12,Temperature,TEMP,37.2,C
+2,7,Week 8,4,2024-10-12,Weight,WEIGHT,68.2,kg
+2,7,Week 12,5,2024-11-09,Systolic Blood Pressure,SYSBP,112.7,mmHg
+2,7,Week 12,5,2024-11-09,Diastolic Blood Pressure,DIABP,70.0,mmHg
+2,7,Week 12,5,2024-11-09,Heart Rate,HR,51.2,beats/min
+2,7,Week 12,5,2024-11-09,Temperature,TEMP,35.7,C
+2,7,Week 12,5,2024-11-09,Weight,WEIGHT,70.2,kg
+2,8,Screening,1,2024-10-16,Systolic Blood Pressure,SYSBP,97.1,mmHg
+2,8,Screening,1,2024-10-16,Diastolic Blood Pressure,DIABP,71.9,mmHg
+2,8,Screening,1,2024-10-16,Heart Rate,HR,58.3,beats/min
+2,8,Screening,1,2024-10-16,Temperature,TEMP,36.0,C
+2,8,Screening,1,2024-10-16,Weight,WEIGHT,73.4,kg
+2,8,Screening,1,2024-10-16,Height,HEIGHT,175.0,cm
+2,8,Baseline,2,2024-10-24,Systolic Blood Pressure,SYSBP,104.6,mmHg
+2,8,Baseline,2,2024-10-24,Diastolic Blood Pressure,DIABP,67.5,mmHg
+2,8,Baseline,2,2024-10-24,Heart Rate,HR,77.8,beats/min
+2,8,Baseline,2,2024-10-24,Temperature,TEMP,36.7,C
+2,8,Baseline,2,2024-10-24,Weight,WEIGHT,71.1,kg
+2,8,Week 4,3,2024-11-20,Systolic Blood Pressure,SYSBP,124.2,mmHg
+2,8,Week 4,3,2024-11-20,Diastolic Blood Pressure,DIABP,71.3,mmHg
+2,8,Week 4,3,2024-11-20,Heart Rate,HR,65.2,beats/min
+2,8,Week 4,3,2024-11-20,Temperature,TEMP,36.2,C
+2,8,Week 4,3,2024-11-20,Weight,WEIGHT,72.1,kg
+2,8,Week 8,4,2024-12-18,Systolic Blood Pressure,SYSBP,120.4,mmHg
+2,8,Week 8,4,2024-12-18,Diastolic Blood Pressure,DIABP,65.4,mmHg
+2,8,Week 8,4,2024-12-18,Heart Rate,HR,76.2,beats/min
+2,8,Week 8,4,2024-12-18,Temperature,TEMP,36.5,C
+2,8,Week 8,4,2024-12-18,Weight,WEIGHT,71.1,kg
+2,8,Week 12,5,2025-01-15,Systolic Blood Pressure,SYSBP,115.7,mmHg
+2,8,Week 12,5,2025-01-15,Diastolic Blood Pressure,DIABP,65.7,mmHg
+2,8,Week 12,5,2025-01-15,Heart Rate,HR,61.2,beats/min
+2,8,Week 12,5,2025-01-15,Temperature,TEMP,36.5,C
+2,8,Week 12,5,2025-01-15,Weight,WEIGHT,73.1,kg
+2,8,Follow-up,6,2025-01-29,Systolic Blood Pressure,SYSBP,126.5,mmHg
+2,8,Follow-up,6,2025-01-29,Diastolic Blood Pressure,DIABP,63.2,mmHg
+2,8,Follow-up,6,2025-01-29,Heart Rate,HR,67.6,beats/min
+2,8,Follow-up,6,2025-01-29,Temperature,TEMP,37.0,C
+2,8,Follow-up,6,2025-01-29,Weight,WEIGHT,77.7,kg
+2,9,Screening,1,2024-09-14,Systolic Blood Pressure,SYSBP,112.9,mmHg
+2,9,Screening,1,2024-09-14,Diastolic Blood Pressure,DIABP,73.1,mmHg
+2,9,Screening,1,2024-09-14,Heart Rate,HR,67.9,beats/min
+2,9,Screening,1,2024-09-14,Temperature,TEMP,36.1,C
+2,9,Screening,1,2024-09-14,Weight,WEIGHT,74.8,kg
+2,9,Screening,1,2024-09-14,Height,HEIGHT,167.0,cm
+2,9,Baseline,2,2024-09-22,Systolic Blood Pressure,SYSBP,125.7,mmHg
+2,9,Baseline,2,2024-09-22,Diastolic Blood Pressure,DIABP,72.3,mmHg
+2,9,Baseline,2,2024-09-22,Heart Rate,HR,66.6,beats/min
+2,9,Baseline,2,2024-09-22,Temperature,TEMP,35.9,C
+2,9,Baseline,2,2024-09-22,Weight,WEIGHT,69.0,kg
+2,9,Week 4,3,2024-10-19,Systolic Blood Pressure,SYSBP,98.4,mmHg
+2,9,Week 4,3,2024-10-19,Diastolic Blood Pressure,DIABP,68.4,mmHg
+2,9,Week 4,3,2024-10-19,Heart Rate,HR,80.7,beats/min
+2,9,Week 4,3,2024-10-19,Temperature,TEMP,36.0,C
+2,9,Week 4,3,2024-10-19,Weight,WEIGHT,70.5,kg
+2,9,Week 8,4,2024-11-16,Systolic Blood Pressure,SYSBP,104.9,mmHg
+2,9,Week 8,4,2024-11-16,Diastolic Blood Pressure,DIABP,78.1,mmHg
+2,9,Week 8,4,2024-11-16,Heart Rate,HR,65.5,beats/min
+2,9,Week 8,4,2024-11-16,Temperature,TEMP,36.6,C
+2,9,Week 8,4,2024-11-16,Weight,WEIGHT,68.8,kg
+2,9,Week 12,5,2024-12-14,Systolic Blood Pressure,SYSBP,113.9,mmHg
+2,9,Week 12,5,2024-12-14,Diastolic Blood Pressure,DIABP,78.0,mmHg
+2,9,Week 12,5,2024-12-14,Heart Rate,HR,79.0,beats/min
+2,9,Week 12,5,2024-12-14,Temperature,TEMP,36.7,C
+2,9,Week 12,5,2024-12-14,Weight,WEIGHT,72.7,kg
+2,9,Follow-up,6,2024-12-28,Systolic Blood Pressure,SYSBP,108.2,mmHg
+2,9,Follow-up,6,2024-12-28,Diastolic Blood Pressure,DIABP,72.5,mmHg
+2,9,Follow-up,6,2024-12-28,Heart Rate,HR,83.0,beats/min
+2,9,Follow-up,6,2024-12-28,Temperature,TEMP,36.9,C
+2,9,Follow-up,6,2024-12-28,Weight,WEIGHT,72.7,kg
+2,10,Screening,1,2024-06-19,Systolic Blood Pressure,SYSBP,104.2,mmHg
+2,10,Screening,1,2024-06-19,Diastolic Blood Pressure,DIABP,66.2,mmHg
+2,10,Screening,1,2024-06-19,Heart Rate,HR,80.6,beats/min
+2,10,Screening,1,2024-06-19,Temperature,TEMP,36.2,C
+2,10,Screening,1,2024-06-19,Weight,WEIGHT,60.2,kg
+2,10,Screening,1,2024-06-19,Height,HEIGHT,182.6,cm
+2,10,Baseline,2,2024-06-27,Systolic Blood Pressure,SYSBP,113.1,mmHg
+2,10,Baseline,2,2024-06-27,Diastolic Blood Pressure,DIABP,70.5,mmHg
+2,10,Baseline,2,2024-06-27,Heart Rate,HR,74.0,beats/min
+2,10,Baseline,2,2024-06-27,Temperature,TEMP,35.8,C
+2,10,Baseline,2,2024-06-27,Weight,WEIGHT,55.1,kg
+2,10,Week 4,3,2024-07-24,Systolic Blood Pressure,SYSBP,104.3,mmHg
+2,10,Week 4,3,2024-07-24,Diastolic Blood Pressure,DIABP,68.1,mmHg
+2,10,Week 4,3,2024-07-24,Heart Rate,HR,64.4,beats/min
+2,10,Week 4,3,2024-07-24,Temperature,TEMP,36.0,C
+2,10,Week 4,3,2024-07-24,Weight,WEIGHT,53.8,kg
+2,10,Week 8,4,2024-08-21,Systolic Blood Pressure,SYSBP,100.1,mmHg
+2,10,Week 8,4,2024-08-21,Diastolic Blood Pressure,DIABP,68.1,mmHg
+2,10,Week 8,4,2024-08-21,Heart Rate,HR,78.1,beats/min
+2,10,Week 8,4,2024-08-21,Temperature,TEMP,36.5,C
+2,10,Week 8,4,2024-08-21,Weight,WEIGHT,57.7,kg
+2,10,Week 12,5,2024-09-18,Systolic Blood Pressure,SYSBP,105.2,mmHg
+2,10,Week 12,5,2024-09-18,Diastolic Blood Pressure,DIABP,68.6,mmHg
+2,10,Week 12,5,2024-09-18,Heart Rate,HR,75.3,beats/min
+2,10,Week 12,5,2024-09-18,Temperature,TEMP,37.0,C
+2,10,Week 12,5,2024-09-18,Weight,WEIGHT,57.0,kg
+2,10,Follow-up,6,2024-10-02,Systolic Blood Pressure,SYSBP,110.9,mmHg
+2,10,Follow-up,6,2024-10-02,Diastolic Blood Pressure,DIABP,70.4,mmHg
+2,10,Follow-up,6,2024-10-02,Heart Rate,HR,67.4,beats/min
+2,10,Follow-up,6,2024-10-02,Temperature,TEMP,37.1,C
+2,10,Follow-up,6,2024-10-02,Weight,WEIGHT,54.6,kg
+2,11,Screening,1,2024-07-22,Systolic Blood Pressure,SYSBP,118.3,mmHg
+2,11,Screening,1,2024-07-22,Diastolic Blood Pressure,DIABP,74.6,mmHg
+2,11,Screening,1,2024-07-22,Heart Rate,HR,71.0,beats/min
+2,11,Screening,1,2024-07-22,Temperature,TEMP,36.8,C
+2,11,Screening,1,2024-07-22,Weight,WEIGHT,84.8,kg
+2,11,Screening,1,2024-07-22,Height,HEIGHT,157.1,cm
+2,11,Baseline,2,2024-07-30,Systolic Blood Pressure,SYSBP,104.7,mmHg
+2,11,Baseline,2,2024-07-30,Diastolic Blood Pressure,DIABP,64.3,mmHg
+2,11,Baseline,2,2024-07-30,Heart Rate,HR,68.0,beats/min
+2,11,Baseline,2,2024-07-30,Temperature,TEMP,36.1,C
+2,11,Baseline,2,2024-07-30,Weight,WEIGHT,86.7,kg
+2,11,Week 4,3,2024-08-26,Systolic Blood Pressure,SYSBP,113.3,mmHg
+2,11,Week 4,3,2024-08-26,Diastolic Blood Pressure,DIABP,65.9,mmHg
+2,11,Week 4,3,2024-08-26,Heart Rate,HR,67.7,beats/min
+2,11,Week 4,3,2024-08-26,Temperature,TEMP,36.2,C
+2,11,Week 4,3,2024-08-26,Weight,WEIGHT,89.7,kg
+2,11,Week 8,4,2024-09-23,Systolic Blood Pressure,SYSBP,109.2,mmHg
+2,11,Week 8,4,2024-09-23,Diastolic Blood Pressure,DIABP,68.6,mmHg
+2,11,Week 8,4,2024-09-23,Heart Rate,HR,71.0,beats/min
+2,11,Week 8,4,2024-09-23,Temperature,TEMP,35.8,C
+2,11,Week 8,4,2024-09-23,Weight,WEIGHT,87.4,kg
+2,11,Week 12,5,2024-10-21,Systolic Blood Pressure,SYSBP,118.3,mmHg
+2,11,Week 12,5,2024-10-21,Diastolic Blood Pressure,DIABP,71.2,mmHg
+2,11,Week 12,5,2024-10-21,Heart Rate,HR,64.7,beats/min
+2,11,Week 12,5,2024-10-21,Temperature,TEMP,35.4,C
+2,11,Week 12,5,2024-10-21,Weight,WEIGHT,86.6,kg
+2,11,Follow-up,6,2024-11-04,Systolic Blood Pressure,SYSBP,106.8,mmHg
+2,11,Follow-up,6,2024-11-04,Diastolic Blood Pressure,DIABP,72.5,mmHg
+2,11,Follow-up,6,2024-11-04,Heart Rate,HR,75.0,beats/min
+2,11,Follow-up,6,2024-11-04,Temperature,TEMP,36.0,C
+2,11,Follow-up,6,2024-11-04,Weight,WEIGHT,88.4,kg
+2,12,Screening,1,2024-08-13,Systolic Blood Pressure,SYSBP,103.7,mmHg
+2,12,Screening,1,2024-08-13,Diastolic Blood Pressure,DIABP,76.8,mmHg
+2,12,Screening,1,2024-08-13,Heart Rate,HR,64.2,beats/min
+2,12,Screening,1,2024-08-13,Temperature,TEMP,36.8,C
+2,12,Screening,1,2024-08-13,Weight,WEIGHT,94.3,kg
+2,12,Screening,1,2024-08-13,Height,HEIGHT,170.0,cm
+2,12,Baseline,2,2024-08-21,Systolic Blood Pressure,SYSBP,102.5,mmHg
+2,12,Baseline,2,2024-08-21,Diastolic Blood Pressure,DIABP,78.0,mmHg
+2,12,Baseline,2,2024-08-21,Heart Rate,HR,64.7,beats/min
+2,12,Baseline,2,2024-08-21,Temperature,TEMP,37.7,C
+2,12,Baseline,2,2024-08-21,Weight,WEIGHT,95.5,kg
+2,12,Week 4,3,2024-09-17,Systolic Blood Pressure,SYSBP,111.1,mmHg
+2,12,Week 4,3,2024-09-17,Diastolic Blood Pressure,DIABP,69.3,mmHg
+2,12,Week 4,3,2024-09-17,Heart Rate,HR,62.7,beats/min
+2,12,Week 4,3,2024-09-17,Temperature,TEMP,36.8,C
+2,12,Week 4,3,2024-09-17,Weight,WEIGHT,99.4,kg
+2,12,Week 8,4,2024-10-15,Systolic Blood Pressure,SYSBP,100.2,mmHg
+2,12,Week 8,4,2024-10-15,Diastolic Blood Pressure,DIABP,74.7,mmHg
+2,12,Week 8,4,2024-10-15,Heart Rate,HR,65.5,beats/min
+2,12,Week 8,4,2024-10-15,Temperature,TEMP,35.6,C
+2,12,Week 8,4,2024-10-15,Weight,WEIGHT,96.4,kg
+2,12,Week 12,5,2024-11-12,Systolic Blood Pressure,SYSBP,113.3,mmHg
+2,12,Week 12,5,2024-11-12,Diastolic Blood Pressure,DIABP,72.4,mmHg
+2,12,Week 12,5,2024-11-12,Heart Rate,HR,70.6,beats/min
+2,12,Week 12,5,2024-11-12,Temperature,TEMP,37.6,C
+2,12,Week 12,5,2024-11-12,Weight,WEIGHT,96.8,kg
+2,13,Screening,1,2024-10-17,Systolic Blood Pressure,SYSBP,103.9,mmHg
+2,13,Screening,1,2024-10-17,Diastolic Blood Pressure,DIABP,69.6,mmHg
+2,13,Screening,1,2024-10-17,Heart Rate,HR,76.4,beats/min
+2,13,Screening,1,2024-10-17,Temperature,TEMP,36.7,C
+2,13,Screening,1,2024-10-17,Weight,WEIGHT,74.9,kg
+2,13,Screening,1,2024-10-17,Height,HEIGHT,175.3,cm
+2,13,Baseline,2,2024-10-25,Systolic Blood Pressure,SYSBP,128.6,mmHg
+2,13,Baseline,2,2024-10-25,Diastolic Blood Pressure,DIABP,67.3,mmHg
+2,13,Baseline,2,2024-10-25,Heart Rate,HR,69.8,beats/min
+2,13,Baseline,2,2024-10-25,Temperature,TEMP,36.5,C
+2,13,Baseline,2,2024-10-25,Weight,WEIGHT,77.7,kg
+2,13,Week 4,3,2024-11-21,Systolic Blood Pressure,SYSBP,110.9,mmHg
+2,13,Week 4,3,2024-11-21,Diastolic Blood Pressure,DIABP,72.6,mmHg
+2,13,Week 4,3,2024-11-21,Heart Rate,HR,76.6,beats/min
+2,13,Week 4,3,2024-11-21,Temperature,TEMP,35.6,C
+2,13,Week 4,3,2024-11-21,Weight,WEIGHT,80.5,kg
+2,13,Week 8,4,2024-12-19,Systolic Blood Pressure,SYSBP,125.7,mmHg
+2,13,Week 8,4,2024-12-19,Diastolic Blood Pressure,DIABP,68.3,mmHg
+2,13,Week 8,4,2024-12-19,Heart Rate,HR,71.9,beats/min
+2,13,Week 8,4,2024-12-19,Temperature,TEMP,36.5,C
+2,13,Week 8,4,2024-12-19,Weight,WEIGHT,78.2,kg
+2,13,Week 12,5,2025-01-16,Systolic Blood Pressure,SYSBP,93.1,mmHg
+2,13,Week 12,5,2025-01-16,Diastolic Blood Pressure,DIABP,68.2,mmHg
+2,13,Week 12,5,2025-01-16,Heart Rate,HR,81.0,beats/min
+2,13,Week 12,5,2025-01-16,Temperature,TEMP,37.6,C
+2,13,Week 12,5,2025-01-16,Weight,WEIGHT,75.9,kg
+2,13,Follow-up,6,2025-01-30,Systolic Blood Pressure,SYSBP,113.3,mmHg
+2,13,Follow-up,6,2025-01-30,Diastolic Blood Pressure,DIABP,64.9,mmHg
+2,13,Follow-up,6,2025-01-30,Heart Rate,HR,70.7,beats/min
+2,13,Follow-up,6,2025-01-30,Temperature,TEMP,36.0,C
+2,13,Follow-up,6,2025-01-30,Weight,WEIGHT,75.2,kg
+2,14,Screening,1,2024-08-20,Systolic Blood Pressure,SYSBP,99.0,mmHg
+2,14,Screening,1,2024-08-20,Diastolic Blood Pressure,DIABP,72.0,mmHg
+2,14,Screening,1,2024-08-20,Heart Rate,HR,70.2,beats/min
+2,14,Screening,1,2024-08-20,Temperature,TEMP,35.8,C
+2,14,Screening,1,2024-08-20,Weight,WEIGHT,46.0,kg
+2,14,Screening,1,2024-08-20,Height,HEIGHT,158.8,cm
+2,14,Baseline,2,2024-08-28,Systolic Blood Pressure,SYSBP,112.2,mmHg
+2,14,Baseline,2,2024-08-28,Diastolic Blood Pressure,DIABP,67.7,mmHg
+2,14,Baseline,2,2024-08-28,Heart Rate,HR,74.7,beats/min
+2,14,Baseline,2,2024-08-28,Temperature,TEMP,36.4,C
+2,14,Baseline,2,2024-08-28,Weight,WEIGHT,47.9,kg
+2,14,Week 4,3,2024-09-24,Systolic Blood Pressure,SYSBP,97.4,mmHg
+2,14,Week 4,3,2024-09-24,Diastolic Blood Pressure,DIABP,75.8,mmHg
+2,14,Week 4,3,2024-09-24,Heart Rate,HR,67.0,beats/min
+2,14,Week 4,3,2024-09-24,Temperature,TEMP,36.1,C
+2,14,Week 4,3,2024-09-24,Weight,WEIGHT,50.4,kg
+2,14,Week 8,4,2024-10-22,Systolic Blood Pressure,SYSBP,103.9,mmHg
+2,14,Week 8,4,2024-10-22,Diastolic Blood Pressure,DIABP,71.6,mmHg
+2,14,Week 8,4,2024-10-22,Heart Rate,HR,78.7,beats/min
+2,14,Week 8,4,2024-10-22,Temperature,TEMP,36.0,C
+2,14,Week 8,4,2024-10-22,Weight,WEIGHT,49.7,kg
+2,14,Week 12,5,2024-11-19,Systolic Blood Pressure,SYSBP,87.9,mmHg
+2,14,Week 12,5,2024-11-19,Diastolic Blood Pressure,DIABP,73.8,mmHg
+2,14,Week 12,5,2024-11-19,Heart Rate,HR,76.4,beats/min
+2,14,Week 12,5,2024-11-19,Temperature,TEMP,36.7,C
+2,14,Week 12,5,2024-11-19,Weight,WEIGHT,47.4,kg
+2,14,Follow-up,6,2024-12-03,Systolic Blood Pressure,SYSBP,101.8,mmHg
+2,14,Follow-up,6,2024-12-03,Diastolic Blood Pressure,DIABP,68.3,mmHg
+2,14,Follow-up,6,2024-12-03,Heart Rate,HR,91.3,beats/min
+2,14,Follow-up,6,2024-12-03,Temperature,TEMP,35.8,C
+2,14,Follow-up,6,2024-12-03,Weight,WEIGHT,47.5,kg
+2,15,Screening,1,2024-06-25,Systolic Blood Pressure,SYSBP,106.0,mmHg
+2,15,Screening,1,2024-06-25,Diastolic Blood Pressure,DIABP,69.1,mmHg
+2,15,Screening,1,2024-06-25,Heart Rate,HR,82.7,beats/min
+2,15,Screening,1,2024-06-25,Temperature,TEMP,36.3,C
+2,15,Screening,1,2024-06-25,Weight,WEIGHT,77.4,kg
+2,15,Screening,1,2024-06-25,Height,HEIGHT,162.7,cm
+2,15,Baseline,2,2024-07-03,Systolic Blood Pressure,SYSBP,111.4,mmHg
+2,15,Baseline,2,2024-07-03,Diastolic Blood Pressure,DIABP,66.4,mmHg
+2,15,Baseline,2,2024-07-03,Heart Rate,HR,87.4,beats/min
+2,15,Baseline,2,2024-07-03,Temperature,TEMP,36.3,C
+2,15,Baseline,2,2024-07-03,Weight,WEIGHT,73.0,kg
+2,15,Week 4,3,2024-07-30,Systolic Blood Pressure,SYSBP,105.7,mmHg
+2,15,Week 4,3,2024-07-30,Diastolic Blood Pressure,DIABP,69.9,mmHg
+2,15,Week 4,3,2024-07-30,Heart Rate,HR,58.2,beats/min
+2,15,Week 4,3,2024-07-30,Temperature,TEMP,36.5,C
+2,15,Week 4,3,2024-07-30,Weight,WEIGHT,78.4,kg
+2,15,Week 8,4,2024-08-27,Systolic Blood Pressure,SYSBP,105.1,mmHg
+2,15,Week 8,4,2024-08-27,Diastolic Blood Pressure,DIABP,79.2,mmHg
+2,15,Week 8,4,2024-08-27,Heart Rate,HR,85.3,beats/min
+2,15,Week 8,4,2024-08-27,Temperature,TEMP,36.7,C
+2,15,Week 8,4,2024-08-27,Weight,WEIGHT,76.3,kg
+2,15,Week 12,5,2024-09-24,Systolic Blood Pressure,SYSBP,100.2,mmHg
+2,15,Week 12,5,2024-09-24,Diastolic Blood Pressure,DIABP,68.5,mmHg
+2,15,Week 12,5,2024-09-24,Heart Rate,HR,67.3,beats/min
+2,15,Week 12,5,2024-09-24,Temperature,TEMP,36.5,C
+2,15,Week 12,5,2024-09-24,Weight,WEIGHT,76.6,kg
+2,15,Follow-up,6,2024-10-08,Systolic Blood Pressure,SYSBP,121.9,mmHg
+2,15,Follow-up,6,2024-10-08,Diastolic Blood Pressure,DIABP,64.5,mmHg
+2,15,Follow-up,6,2024-10-08,Heart Rate,HR,66.9,beats/min
+2,15,Follow-up,6,2024-10-08,Temperature,TEMP,36.9,C
+2,15,Follow-up,6,2024-10-08,Weight,WEIGHT,76.6,kg
+2,16,Screening,1,2024-10-18,Systolic Blood Pressure,SYSBP,119.2,mmHg
+2,16,Screening,1,2024-10-18,Diastolic Blood Pressure,DIABP,79.8,mmHg
+2,16,Screening,1,2024-10-18,Heart Rate,HR,75.0,beats/min
+2,16,Screening,1,2024-10-18,Temperature,TEMP,36.6,C
+2,16,Screening,1,2024-10-18,Weight,WEIGHT,60.4,kg
+2,16,Screening,1,2024-10-18,Height,HEIGHT,175.3,cm
+2,16,Baseline,2,2024-10-26,Systolic Blood Pressure,SYSBP,115.9,mmHg
+2,16,Baseline,2,2024-10-26,Diastolic Blood Pressure,DIABP,75.7,mmHg
+2,16,Baseline,2,2024-10-26,Heart Rate,HR,72.4,beats/min
+2,16,Baseline,2,2024-10-26,Temperature,TEMP,36.8,C
+2,16,Baseline,2,2024-10-26,Weight,WEIGHT,63.0,kg
+2,16,Week 4,3,2024-11-22,Systolic Blood Pressure,SYSBP,111.6,mmHg
+2,16,Week 4,3,2024-11-22,Diastolic Blood Pressure,DIABP,66.4,mmHg
+2,16,Week 4,3,2024-11-22,Heart Rate,HR,69.5,beats/min
+2,16,Week 4,3,2024-11-22,Temperature,TEMP,36.7,C
+2,16,Week 4,3,2024-11-22,Weight,WEIGHT,67.6,kg
+2,16,Week 8,4,2024-12-20,Systolic Blood Pressure,SYSBP,101.2,mmHg
+2,16,Week 8,4,2024-12-20,Diastolic Blood Pressure,DIABP,74.3,mmHg
+2,16,Week 8,4,2024-12-20,Heart Rate,HR,73.6,beats/min
+2,16,Week 8,4,2024-12-20,Temperature,TEMP,36.7,C
+2,16,Week 8,4,2024-12-20,Weight,WEIGHT,62.2,kg
+2,16,Week 12,5,2025-01-17,Systolic Blood Pressure,SYSBP,129.1,mmHg
+2,16,Week 12,5,2025-01-17,Diastolic Blood Pressure,DIABP,77.5,mmHg
+2,16,Week 12,5,2025-01-17,Heart Rate,HR,73.1,beats/min
+2,16,Week 12,5,2025-01-17,Temperature,TEMP,36.2,C
+2,16,Week 12,5,2025-01-17,Weight,WEIGHT,61.5,kg
+2,17,Screening,1,2024-06-09,Systolic Blood Pressure,SYSBP,120.1,mmHg
+2,17,Screening,1,2024-06-09,Diastolic Blood Pressure,DIABP,74.7,mmHg
+2,17,Screening,1,2024-06-09,Heart Rate,HR,70.6,beats/min
+2,17,Screening,1,2024-06-09,Temperature,TEMP,36.2,C
+2,17,Screening,1,2024-06-09,Weight,WEIGHT,64.8,kg
+2,17,Screening,1,2024-06-09,Height,HEIGHT,157.5,cm
+2,17,Baseline,2,2024-06-17,Systolic Blood Pressure,SYSBP,99.2,mmHg
+2,17,Baseline,2,2024-06-17,Diastolic Blood Pressure,DIABP,67.0,mmHg
+2,17,Baseline,2,2024-06-17,Heart Rate,HR,72.9,beats/min
+2,17,Baseline,2,2024-06-17,Temperature,TEMP,36.5,C
+2,17,Baseline,2,2024-06-17,Weight,WEIGHT,64.8,kg
+2,17,Week 4,3,2024-07-14,Systolic Blood Pressure,SYSBP,112.7,mmHg
+2,17,Week 4,3,2024-07-14,Diastolic Blood Pressure,DIABP,60.8,mmHg
+2,17,Week 4,3,2024-07-14,Heart Rate,HR,63.4,beats/min
+2,17,Week 4,3,2024-07-14,Temperature,TEMP,36.5,C
+2,17,Week 4,3,2024-07-14,Weight,WEIGHT,64.4,kg
+2,17,Week 8,4,2024-08-11,Systolic Blood Pressure,SYSBP,99.0,mmHg
+2,17,Week 8,4,2024-08-11,Diastolic Blood Pressure,DIABP,72.9,mmHg
+2,17,Week 8,4,2024-08-11,Heart Rate,HR,74.7,beats/min
+2,17,Week 8,4,2024-08-11,Temperature,TEMP,35.9,C
+2,17,Week 8,4,2024-08-11,Weight,WEIGHT,64.3,kg
+2,17,Week 12,5,2024-09-08,Systolic Blood Pressure,SYSBP,104.9,mmHg
+2,17,Week 12,5,2024-09-08,Diastolic Blood Pressure,DIABP,62.6,mmHg
+2,17,Week 12,5,2024-09-08,Heart Rate,HR,77.3,beats/min
+2,17,Week 12,5,2024-09-08,Temperature,TEMP,35.6,C
+2,17,Week 12,5,2024-09-08,Weight,WEIGHT,67.4,kg
+2,17,Follow-up,6,2024-09-22,Systolic Blood Pressure,SYSBP,114.0,mmHg
+2,17,Follow-up,6,2024-09-22,Diastolic Blood Pressure,DIABP,65.0,mmHg
+2,17,Follow-up,6,2024-09-22,Heart Rate,HR,79.0,beats/min
+2,17,Follow-up,6,2024-09-22,Temperature,TEMP,36.2,C
+2,17,Follow-up,6,2024-09-22,Weight,WEIGHT,66.4,kg
+2,18,Screening,1,2024-07-23,Systolic Blood Pressure,SYSBP,106.6,mmHg
+2,18,Screening,1,2024-07-23,Diastolic Blood Pressure,DIABP,68.4,mmHg
+2,18,Screening,1,2024-07-23,Heart Rate,HR,68.7,beats/min
+2,18,Screening,1,2024-07-23,Temperature,TEMP,35.3,C
+2,18,Screening,1,2024-07-23,Weight,WEIGHT,50.8,kg
+2,18,Screening,1,2024-07-23,Height,HEIGHT,164.9,cm
+2,18,Baseline,2,2024-07-31,Systolic Blood Pressure,SYSBP,105.3,mmHg
+2,18,Baseline,2,2024-07-31,Diastolic Blood Pressure,DIABP,66.0,mmHg
+2,18,Baseline,2,2024-07-31,Heart Rate,HR,59.0,beats/min
+2,18,Baseline,2,2024-07-31,Temperature,TEMP,36.4,C
+2,18,Baseline,2,2024-07-31,Weight,WEIGHT,48.6,kg
+2,18,Week 4,3,2024-08-27,Systolic Blood Pressure,SYSBP,130.1,mmHg
+2,18,Week 4,3,2024-08-27,Diastolic Blood Pressure,DIABP,67.3,mmHg
+2,18,Week 4,3,2024-08-27,Heart Rate,HR,66.8,beats/min
+2,18,Week 4,3,2024-08-27,Temperature,TEMP,36.3,C
+2,18,Week 4,3,2024-08-27,Weight,WEIGHT,49.6,kg
+2,18,Week 8,4,2024-09-24,Systolic Blood Pressure,SYSBP,122.1,mmHg
+2,18,Week 8,4,2024-09-24,Diastolic Blood Pressure,DIABP,75.3,mmHg
+2,18,Week 8,4,2024-09-24,Heart Rate,HR,55.4,beats/min
+2,18,Week 8,4,2024-09-24,Temperature,TEMP,36.6,C
+2,18,Week 8,4,2024-09-24,Weight,WEIGHT,46.4,kg
+2,18,Week 12,5,2024-10-22,Systolic Blood Pressure,SYSBP,115.0,mmHg
+2,18,Week 12,5,2024-10-22,Diastolic Blood Pressure,DIABP,63.1,mmHg
+2,18,Week 12,5,2024-10-22,Heart Rate,HR,73.3,beats/min
+2,18,Week 12,5,2024-10-22,Temperature,TEMP,35.9,C
+2,18,Week 12,5,2024-10-22,Weight,WEIGHT,49.2,kg
+2,18,Follow-up,6,2024-11-05,Systolic Blood Pressure,SYSBP,106.3,mmHg
+2,18,Follow-up,6,2024-11-05,Diastolic Blood Pressure,DIABP,76.2,mmHg
+2,18,Follow-up,6,2024-11-05,Heart Rate,HR,54.1,beats/min
+2,18,Follow-up,6,2024-11-05,Temperature,TEMP,36.2,C
+2,18,Follow-up,6,2024-11-05,Weight,WEIGHT,52.5,kg
+2,19,Screening,1,2024-06-30,Systolic Blood Pressure,SYSBP,116.1,mmHg
+2,19,Screening,1,2024-06-30,Diastolic Blood Pressure,DIABP,71.3,mmHg
+2,19,Screening,1,2024-06-30,Heart Rate,HR,74.8,beats/min
+2,19,Screening,1,2024-06-30,Temperature,TEMP,36.7,C
+2,19,Screening,1,2024-06-30,Weight,WEIGHT,82.3,kg
+2,19,Screening,1,2024-06-30,Height,HEIGHT,165.0,cm
+2,19,Baseline,2,2024-07-08,Systolic Blood Pressure,SYSBP,102.8,mmHg
+2,19,Baseline,2,2024-07-08,Diastolic Blood Pressure,DIABP,69.2,mmHg
+2,19,Baseline,2,2024-07-08,Heart Rate,HR,68.8,beats/min
+2,19,Baseline,2,2024-07-08,Temperature,TEMP,36.1,C
+2,19,Baseline,2,2024-07-08,Weight,WEIGHT,82.7,kg
+2,19,Week 4,3,2024-08-04,Systolic Blood Pressure,SYSBP,108.9,mmHg
+2,19,Week 4,3,2024-08-04,Diastolic Blood Pressure,DIABP,63.2,mmHg
+2,19,Week 4,3,2024-08-04,Heart Rate,HR,65.4,beats/min
+2,19,Week 4,3,2024-08-04,Temperature,TEMP,36.7,C
+2,19,Week 4,3,2024-08-04,Weight,WEIGHT,81.3,kg
+2,19,Week 8,4,2024-09-01,Systolic Blood Pressure,SYSBP,119.8,mmHg
+2,19,Week 8,4,2024-09-01,Diastolic Blood Pressure,DIABP,68.7,mmHg
+2,19,Week 8,4,2024-09-01,Heart Rate,HR,76.1,beats/min
+2,19,Week 8,4,2024-09-01,Temperature,TEMP,36.9,C
+2,19,Week 8,4,2024-09-01,Weight,WEIGHT,83.2,kg
+2,19,Week 12,5,2024-09-29,Systolic Blood Pressure,SYSBP,120.0,mmHg
+2,19,Week 12,5,2024-09-29,Diastolic Blood Pressure,DIABP,58.4,mmHg
+2,19,Week 12,5,2024-09-29,Heart Rate,HR,75.7,beats/min
+2,19,Week 12,5,2024-09-29,Temperature,TEMP,36.5,C
+2,19,Week 12,5,2024-09-29,Weight,WEIGHT,75.6,kg
+2,19,Follow-up,6,2024-10-13,Systolic Blood Pressure,SYSBP,100.3,mmHg
+2,19,Follow-up,6,2024-10-13,Diastolic Blood Pressure,DIABP,66.6,mmHg
+2,19,Follow-up,6,2024-10-13,Heart Rate,HR,66.8,beats/min
+2,19,Follow-up,6,2024-10-13,Temperature,TEMP,36.5,C
+2,19,Follow-up,6,2024-10-13,Weight,WEIGHT,80.4,kg
+2,20,Screening,1,2024-08-08,Systolic Blood Pressure,SYSBP,105.6,mmHg
+2,20,Screening,1,2024-08-08,Diastolic Blood Pressure,DIABP,76.1,mmHg
+2,20,Screening,1,2024-08-08,Heart Rate,HR,66.9,beats/min
+2,20,Screening,1,2024-08-08,Temperature,TEMP,36.3,C
+2,20,Screening,1,2024-08-08,Weight,WEIGHT,63.1,kg
+2,20,Screening,1,2024-08-08,Height,HEIGHT,169.0,cm
+2,20,Baseline,2,2024-08-16,Systolic Blood Pressure,SYSBP,113.9,mmHg
+2,20,Baseline,2,2024-08-16,Diastolic Blood Pressure,DIABP,69.3,mmHg
+2,20,Baseline,2,2024-08-16,Heart Rate,HR,67.8,beats/min
+2,20,Baseline,2,2024-08-16,Temperature,TEMP,36.7,C
+2,20,Baseline,2,2024-08-16,Weight,WEIGHT,61.4,kg
+2,20,Week 4,3,2024-09-12,Systolic Blood Pressure,SYSBP,108.3,mmHg
+2,20,Week 4,3,2024-09-12,Diastolic Blood Pressure,DIABP,73.2,mmHg
+2,20,Week 4,3,2024-09-12,Heart Rate,HR,62.0,beats/min
+2,20,Week 4,3,2024-09-12,Temperature,TEMP,36.6,C
+2,20,Week 4,3,2024-09-12,Weight,WEIGHT,64.9,kg
+2,20,Week 8,4,2024-10-10,Systolic Blood Pressure,SYSBP,120.8,mmHg
+2,20,Week 8,4,2024-10-10,Diastolic Blood Pressure,DIABP,68.0,mmHg
+2,20,Week 8,4,2024-10-10,Heart Rate,HR,83.9,beats/min
+2,20,Week 8,4,2024-10-10,Temperature,TEMP,36.8,C
+2,20,Week 8,4,2024-10-10,Weight,WEIGHT,64.4,kg
+2,20,Week 12,5,2024-11-07,Systolic Blood Pressure,SYSBP,114.3,mmHg
+2,20,Week 12,5,2024-11-07,Diastolic Blood Pressure,DIABP,68.6,mmHg
+2,20,Week 12,5,2024-11-07,Heart Rate,HR,77.9,beats/min
+2,20,Week 12,5,2024-11-07,Temperature,TEMP,36.2,C
+2,20,Week 12,5,2024-11-07,Weight,WEIGHT,65.8,kg
+3,1,Screening,1,2024-07-29,Systolic Blood Pressure,SYSBP,115.7,mmHg
+3,1,Screening,1,2024-07-29,Diastolic Blood Pressure,DIABP,71.0,mmHg
+3,1,Screening,1,2024-07-29,Heart Rate,HR,75.5,beats/min
+3,1,Screening,1,2024-07-29,Temperature,TEMP,37.1,C
+3,1,Screening,1,2024-07-29,Weight,WEIGHT,72.8,kg
+3,1,Screening,1,2024-07-29,Height,HEIGHT,174.3,cm
+3,1,Baseline,2,2024-08-06,Systolic Blood Pressure,SYSBP,102.3,mmHg
+3,1,Baseline,2,2024-08-06,Diastolic Blood Pressure,DIABP,63.8,mmHg
+3,1,Baseline,2,2024-08-06,Heart Rate,HR,67.7,beats/min
+3,1,Baseline,2,2024-08-06,Temperature,TEMP,37.4,C
+3,1,Baseline,2,2024-08-06,Weight,WEIGHT,69.8,kg
+3,1,Week 4,3,2024-09-02,Systolic Blood Pressure,SYSBP,108.9,mmHg
+3,1,Week 4,3,2024-09-02,Diastolic Blood Pressure,DIABP,70.8,mmHg
+3,1,Week 4,3,2024-09-02,Heart Rate,HR,79.5,beats/min
+3,1,Week 4,3,2024-09-02,Temperature,TEMP,36.0,C
+3,1,Week 4,3,2024-09-02,Weight,WEIGHT,71.4,kg
+3,1,Week 8,4,2024-09-30,Systolic Blood Pressure,SYSBP,129.6,mmHg
+3,1,Week 8,4,2024-09-30,Diastolic Blood Pressure,DIABP,68.5,mmHg
+3,1,Week 8,4,2024-09-30,Heart Rate,HR,72.8,beats/min
+3,1,Week 8,4,2024-09-30,Temperature,TEMP,36.6,C
+3,1,Week 8,4,2024-09-30,Weight,WEIGHT,71.1,kg
+3,1,Week 12,5,2024-10-28,Systolic Blood Pressure,SYSBP,102.9,mmHg
+3,1,Week 12,5,2024-10-28,Diastolic Blood Pressure,DIABP,82.3,mmHg
+3,1,Week 12,5,2024-10-28,Heart Rate,HR,73.7,beats/min
+3,1,Week 12,5,2024-10-28,Temperature,TEMP,36.5,C
+3,1,Week 12,5,2024-10-28,Weight,WEIGHT,71.7,kg
+3,2,Screening,1,2024-07-15,Systolic Blood Pressure,SYSBP,107.2,mmHg
+3,2,Screening,1,2024-07-15,Diastolic Blood Pressure,DIABP,66.5,mmHg
+3,2,Screening,1,2024-07-15,Heart Rate,HR,67.5,beats/min
+3,2,Screening,1,2024-07-15,Temperature,TEMP,37.9,C
+3,2,Screening,1,2024-07-15,Weight,WEIGHT,74.2,kg
+3,2,Screening,1,2024-07-15,Height,HEIGHT,185.1,cm
+3,2,Baseline,2,2024-07-23,Systolic Blood Pressure,SYSBP,115.4,mmHg
+3,2,Baseline,2,2024-07-23,Diastolic Blood Pressure,DIABP,76.4,mmHg
+3,2,Baseline,2,2024-07-23,Heart Rate,HR,77.3,beats/min
+3,2,Baseline,2,2024-07-23,Temperature,TEMP,36.0,C
+3,2,Baseline,2,2024-07-23,Weight,WEIGHT,75.7,kg
+3,2,Week 4,3,2024-08-19,Systolic Blood Pressure,SYSBP,101.8,mmHg
+3,2,Week 4,3,2024-08-19,Diastolic Blood Pressure,DIABP,70.3,mmHg
+3,2,Week 4,3,2024-08-19,Heart Rate,HR,87.6,beats/min
+3,2,Week 4,3,2024-08-19,Temperature,TEMP,38.1,C
+3,2,Week 4,3,2024-08-19,Weight,WEIGHT,74.3,kg
+3,2,Week 8,4,2024-09-16,Systolic Blood Pressure,SYSBP,122.0,mmHg
+3,2,Week 8,4,2024-09-16,Diastolic Blood Pressure,DIABP,60.7,mmHg
+3,2,Week 8,4,2024-09-16,Heart Rate,HR,91.3,beats/min
+3,2,Week 8,4,2024-09-16,Temperature,TEMP,36.9,C
+3,2,Week 8,4,2024-09-16,Weight,WEIGHT,70.9,kg
+3,2,Week 12,5,2024-10-14,Systolic Blood Pressure,SYSBP,80.1,mmHg
+3,2,Week 12,5,2024-10-14,Diastolic Blood Pressure,DIABP,63.5,mmHg
+3,2,Week 12,5,2024-10-14,Heart Rate,HR,58.5,beats/min
+3,2,Week 12,5,2024-10-14,Temperature,TEMP,37.8,C
+3,2,Week 12,5,2024-10-14,Weight,WEIGHT,71.5,kg
+3,3,Screening,1,2024-06-21,Systolic Blood Pressure,SYSBP,109.9,mmHg
+3,3,Screening,1,2024-06-21,Diastolic Blood Pressure,DIABP,67.5,mmHg
+3,3,Screening,1,2024-06-21,Heart Rate,HR,79.7,beats/min
+3,3,Screening,1,2024-06-21,Temperature,TEMP,36.1,C
+3,3,Screening,1,2024-06-21,Weight,WEIGHT,48.7,kg
+3,3,Screening,1,2024-06-21,Height,HEIGHT,160.7,cm
+3,3,Baseline,2,2024-06-29,Systolic Blood Pressure,SYSBP,106.0,mmHg
+3,3,Baseline,2,2024-06-29,Diastolic Blood Pressure,DIABP,69.3,mmHg
+3,3,Baseline,2,2024-06-29,Heart Rate,HR,68.6,beats/min
+3,3,Baseline,2,2024-06-29,Temperature,TEMP,35.5,C
+3,3,Baseline,2,2024-06-29,Weight,WEIGHT,44.6,kg
+3,3,Week 4,3,2024-07-26,Systolic Blood Pressure,SYSBP,114.4,mmHg
+3,3,Week 4,3,2024-07-26,Diastolic Blood Pressure,DIABP,64.9,mmHg
+3,3,Week 4,3,2024-07-26,Heart Rate,HR,76.5,beats/min
+3,3,Week 4,3,2024-07-26,Temperature,TEMP,36.5,C
+3,3,Week 4,3,2024-07-26,Weight,WEIGHT,48.2,kg
+3,3,Week 8,4,2024-08-23,Systolic Blood Pressure,SYSBP,118.7,mmHg
+3,3,Week 8,4,2024-08-23,Diastolic Blood Pressure,DIABP,67.8,mmHg
+3,3,Week 8,4,2024-08-23,Heart Rate,HR,76.1,beats/min
+3,3,Week 8,4,2024-08-23,Temperature,TEMP,35.9,C
+3,3,Week 8,4,2024-08-23,Weight,WEIGHT,44.3,kg
+3,3,Week 12,5,2024-09-20,Systolic Blood Pressure,SYSBP,117.2,mmHg
+3,3,Week 12,5,2024-09-20,Diastolic Blood Pressure,DIABP,60.4,mmHg
+3,3,Week 12,5,2024-09-20,Heart Rate,HR,92.2,beats/min
+3,3,Week 12,5,2024-09-20,Temperature,TEMP,36.9,C
+3,3,Week 12,5,2024-09-20,Weight,WEIGHT,46.8,kg
+3,4,Screening,1,2024-07-09,Systolic Blood Pressure,SYSBP,114.0,mmHg
+3,4,Screening,1,2024-07-09,Diastolic Blood Pressure,DIABP,68.1,mmHg
+3,4,Screening,1,2024-07-09,Heart Rate,HR,57.8,beats/min
+3,4,Screening,1,2024-07-09,Temperature,TEMP,36.4,C
+3,4,Screening,1,2024-07-09,Weight,WEIGHT,35.9,kg
+3,4,Screening,1,2024-07-09,Height,HEIGHT,174.0,cm
+3,4,Baseline,2,2024-07-17,Systolic Blood Pressure,SYSBP,125.5,mmHg
+3,4,Baseline,2,2024-07-17,Diastolic Blood Pressure,DIABP,73.8,mmHg
+3,4,Baseline,2,2024-07-17,Heart Rate,HR,82.9,beats/min
+3,4,Baseline,2,2024-07-17,Temperature,TEMP,35.9,C
+3,4,Baseline,2,2024-07-17,Weight,WEIGHT,35.7,kg
+3,4,Week 4,3,2024-08-13,Systolic Blood Pressure,SYSBP,95.3,mmHg
+3,4,Week 4,3,2024-08-13,Diastolic Blood Pressure,DIABP,73.1,mmHg
+3,4,Week 4,3,2024-08-13,Heart Rate,HR,75.5,beats/min
+3,4,Week 4,3,2024-08-13,Temperature,TEMP,35.8,C
+3,4,Week 4,3,2024-08-13,Weight,WEIGHT,39.8,kg
+3,4,Week 8,4,2024-09-10,Systolic Blood Pressure,SYSBP,108.8,mmHg
+3,4,Week 8,4,2024-09-10,Diastolic Blood Pressure,DIABP,74.7,mmHg
+3,4,Week 8,4,2024-09-10,Heart Rate,HR,69.2,beats/min
+3,4,Week 8,4,2024-09-10,Temperature,TEMP,36.8,C
+3,4,Week 8,4,2024-09-10,Weight,WEIGHT,37.0,kg
+3,4,Week 12,5,2024-10-08,Systolic Blood Pressure,SYSBP,112.3,mmHg
+3,4,Week 12,5,2024-10-08,Diastolic Blood Pressure,DIABP,69.7,mmHg
+3,4,Week 12,5,2024-10-08,Heart Rate,HR,70.0,beats/min
+3,4,Week 12,5,2024-10-08,Temperature,TEMP,36.2,C
+3,4,Week 12,5,2024-10-08,Weight,WEIGHT,35.9,kg
+3,4,Follow-up,6,2024-10-22,Systolic Blood Pressure,SYSBP,120.6,mmHg
+3,4,Follow-up,6,2024-10-22,Diastolic Blood Pressure,DIABP,74.8,mmHg
+3,4,Follow-up,6,2024-10-22,Heart Rate,HR,67.9,beats/min
+3,4,Follow-up,6,2024-10-22,Temperature,TEMP,35.8,C
+3,4,Follow-up,6,2024-10-22,Weight,WEIGHT,39.5,kg
+3,5,Screening,1,2024-07-18,Systolic Blood Pressure,SYSBP,125.3,mmHg
+3,5,Screening,1,2024-07-18,Diastolic Blood Pressure,DIABP,71.4,mmHg
+3,5,Screening,1,2024-07-18,Heart Rate,HR,77.7,beats/min
+3,5,Screening,1,2024-07-18,Temperature,TEMP,36.3,C
+3,5,Screening,1,2024-07-18,Weight,WEIGHT,48.5,kg
+3,5,Screening,1,2024-07-18,Height,HEIGHT,158.8,cm
+3,5,Baseline,2,2024-07-26,Systolic Blood Pressure,SYSBP,94.6,mmHg
+3,5,Baseline,2,2024-07-26,Diastolic Blood Pressure,DIABP,78.6,mmHg
+3,5,Baseline,2,2024-07-26,Heart Rate,HR,70.6,beats/min
+3,5,Baseline,2,2024-07-26,Temperature,TEMP,36.1,C
+3,5,Baseline,2,2024-07-26,Weight,WEIGHT,48.3,kg
+3,5,Week 4,3,2024-08-22,Systolic Blood Pressure,SYSBP,103.3,mmHg
+3,5,Week 4,3,2024-08-22,Diastolic Blood Pressure,DIABP,61.4,mmHg
+3,5,Week 4,3,2024-08-22,Heart Rate,HR,66.1,beats/min
+3,5,Week 4,3,2024-08-22,Temperature,TEMP,36.7,C
+3,5,Week 4,3,2024-08-22,Weight,WEIGHT,51.1,kg
+3,5,Week 8,4,2024-09-19,Systolic Blood Pressure,SYSBP,109.5,mmHg
+3,5,Week 8,4,2024-09-19,Diastolic Blood Pressure,DIABP,66.7,mmHg
+3,5,Week 8,4,2024-09-19,Heart Rate,HR,59.6,beats/min
+3,5,Week 8,4,2024-09-19,Temperature,TEMP,36.5,C
+3,5,Week 8,4,2024-09-19,Weight,WEIGHT,48.9,kg
+3,5,Week 12,5,2024-10-17,Systolic Blood Pressure,SYSBP,100.5,mmHg
+3,5,Week 12,5,2024-10-17,Diastolic Blood Pressure,DIABP,60.7,mmHg
+3,5,Week 12,5,2024-10-17,Heart Rate,HR,75.6,beats/min
+3,5,Week 12,5,2024-10-17,Temperature,TEMP,36.5,C
+3,5,Week 12,5,2024-10-17,Weight,WEIGHT,50.0,kg
+3,6,Screening,1,2024-07-20,Systolic Blood Pressure,SYSBP,96.9,mmHg
+3,6,Screening,1,2024-07-20,Diastolic Blood Pressure,DIABP,62.3,mmHg
+3,6,Screening,1,2024-07-20,Heart Rate,HR,76.3,beats/min
+3,6,Screening,1,2024-07-20,Temperature,TEMP,37.5,C
+3,6,Screening,1,2024-07-20,Weight,WEIGHT,76.5,kg
+3,6,Screening,1,2024-07-20,Height,HEIGHT,167.8,cm
+3,6,Baseline,2,2024-07-28,Systolic Blood Pressure,SYSBP,110.9,mmHg
+3,6,Baseline,2,2024-07-28,Diastolic Blood Pressure,DIABP,73.6,mmHg
+3,6,Baseline,2,2024-07-28,Heart Rate,HR,77.3,beats/min
+3,6,Baseline,2,2024-07-28,Temperature,TEMP,36.5,C
+3,6,Baseline,2,2024-07-28,Weight,WEIGHT,77.3,kg
+3,6,Week 4,3,2024-08-24,Systolic Blood Pressure,SYSBP,108.8,mmHg
+3,6,Week 4,3,2024-08-24,Diastolic Blood Pressure,DIABP,67.4,mmHg
+3,6,Week 4,3,2024-08-24,Heart Rate,HR,71.1,beats/min
+3,6,Week 4,3,2024-08-24,Temperature,TEMP,37.7,C
+3,6,Week 4,3,2024-08-24,Weight,WEIGHT,73.7,kg
+3,6,Week 8,4,2024-09-21,Systolic Blood Pressure,SYSBP,107.7,mmHg
+3,6,Week 8,4,2024-09-21,Diastolic Blood Pressure,DIABP,64.3,mmHg
+3,6,Week 8,4,2024-09-21,Heart Rate,HR,75.5,beats/min
+3,6,Week 8,4,2024-09-21,Temperature,TEMP,36.1,C
+3,6,Week 8,4,2024-09-21,Weight,WEIGHT,74.5,kg
+3,6,Week 12,5,2024-10-19,Systolic Blood Pressure,SYSBP,113.5,mmHg
+3,6,Week 12,5,2024-10-19,Diastolic Blood Pressure,DIABP,71.0,mmHg
+3,6,Week 12,5,2024-10-19,Heart Rate,HR,73.1,beats/min
+3,6,Week 12,5,2024-10-19,Temperature,TEMP,36.7,C
+3,6,Week 12,5,2024-10-19,Weight,WEIGHT,75.7,kg
+3,6,Follow-up,6,2024-11-02,Systolic Blood Pressure,SYSBP,111.3,mmHg
+3,6,Follow-up,6,2024-11-02,Diastolic Blood Pressure,DIABP,63.5,mmHg
+3,6,Follow-up,6,2024-11-02,Heart Rate,HR,80.0,beats/min
+3,6,Follow-up,6,2024-11-02,Temperature,TEMP,36.9,C
+3,6,Follow-up,6,2024-11-02,Weight,WEIGHT,73.6,kg
+3,7,Screening,1,2024-10-13,Systolic Blood Pressure,SYSBP,122.7,mmHg
+3,7,Screening,1,2024-10-13,Diastolic Blood Pressure,DIABP,69.0,mmHg
+3,7,Screening,1,2024-10-13,Heart Rate,HR,72.4,beats/min
+3,7,Screening,1,2024-10-13,Temperature,TEMP,36.8,C
+3,7,Screening,1,2024-10-13,Weight,WEIGHT,68.5,kg
+3,7,Screening,1,2024-10-13,Height,HEIGHT,162.0,cm
+3,7,Baseline,2,2024-10-21,Systolic Blood Pressure,SYSBP,114.7,mmHg
+3,7,Baseline,2,2024-10-21,Diastolic Blood Pressure,DIABP,72.6,mmHg
+3,7,Baseline,2,2024-10-21,Heart Rate,HR,67.6,beats/min
+3,7,Baseline,2,2024-10-21,Temperature,TEMP,36.1,C
+3,7,Baseline,2,2024-10-21,Weight,WEIGHT,69.9,kg
+3,7,Week 4,3,2024-11-17,Systolic Blood Pressure,SYSBP,110.2,mmHg
+3,7,Week 4,3,2024-11-17,Diastolic Blood Pressure,DIABP,71.8,mmHg
+3,7,Week 4,3,2024-11-17,Heart Rate,HR,64.6,beats/min
+3,7,Week 4,3,2024-11-17,Temperature,TEMP,36.7,C
+3,7,Week 4,3,2024-11-17,Weight,WEIGHT,65.0,kg
+3,7,Week 8,4,2024-12-15,Systolic Blood Pressure,SYSBP,106.7,mmHg
+3,7,Week 8,4,2024-12-15,Diastolic Blood Pressure,DIABP,67.4,mmHg
+3,7,Week 8,4,2024-12-15,Heart Rate,HR,67.5,beats/min
+3,7,Week 8,4,2024-12-15,Temperature,TEMP,36.1,C
+3,7,Week 8,4,2024-12-15,Weight,WEIGHT,63.7,kg
+3,7,Week 12,5,2025-01-12,Systolic Blood Pressure,SYSBP,108.3,mmHg
+3,7,Week 12,5,2025-01-12,Diastolic Blood Pressure,DIABP,73.4,mmHg
+3,7,Week 12,5,2025-01-12,Heart Rate,HR,84.9,beats/min
+3,7,Week 12,5,2025-01-12,Temperature,TEMP,36.6,C
+3,7,Week 12,5,2025-01-12,Weight,WEIGHT,65.6,kg
+3,8,Screening,1,2024-10-08,Systolic Blood Pressure,SYSBP,126.6,mmHg
+3,8,Screening,1,2024-10-08,Diastolic Blood Pressure,DIABP,65.0,mmHg
+3,8,Screening,1,2024-10-08,Heart Rate,HR,84.2,beats/min
+3,8,Screening,1,2024-10-08,Temperature,TEMP,36.6,C
+3,8,Screening,1,2024-10-08,Weight,WEIGHT,61.3,kg
+3,8,Screening,1,2024-10-08,Height,HEIGHT,163.5,cm
+3,8,Baseline,2,2024-10-16,Systolic Blood Pressure,SYSBP,130.9,mmHg
+3,8,Baseline,2,2024-10-16,Diastolic Blood Pressure,DIABP,69.7,mmHg
+3,8,Baseline,2,2024-10-16,Heart Rate,HR,70.7,beats/min
+3,8,Baseline,2,2024-10-16,Temperature,TEMP,36.8,C
+3,8,Baseline,2,2024-10-16,Weight,WEIGHT,57.3,kg
+3,8,Week 4,3,2024-11-12,Systolic Blood Pressure,SYSBP,94.8,mmHg
+3,8,Week 4,3,2024-11-12,Diastolic Blood Pressure,DIABP,75.5,mmHg
+3,8,Week 4,3,2024-11-12,Heart Rate,HR,82.0,beats/min
+3,8,Week 4,3,2024-11-12,Temperature,TEMP,36.5,C
+3,8,Week 4,3,2024-11-12,Weight,WEIGHT,56.4,kg
+3,8,Week 8,4,2024-12-10,Systolic Blood Pressure,SYSBP,107.3,mmHg
+3,8,Week 8,4,2024-12-10,Diastolic Blood Pressure,DIABP,61.5,mmHg
+3,8,Week 8,4,2024-12-10,Heart Rate,HR,83.4,beats/min
+3,8,Week 8,4,2024-12-10,Temperature,TEMP,36.3,C
+3,8,Week 8,4,2024-12-10,Weight,WEIGHT,62.0,kg
+3,8,Week 12,5,2025-01-07,Systolic Blood Pressure,SYSBP,97.1,mmHg
+3,8,Week 12,5,2025-01-07,Diastolic Blood Pressure,DIABP,74.3,mmHg
+3,8,Week 12,5,2025-01-07,Heart Rate,HR,76.6,beats/min
+3,8,Week 12,5,2025-01-07,Temperature,TEMP,36.7,C
+3,8,Week 12,5,2025-01-07,Weight,WEIGHT,64.1,kg
+3,9,Screening,1,2024-06-12,Systolic Blood Pressure,SYSBP,93.5,mmHg
+3,9,Screening,1,2024-06-12,Diastolic Blood Pressure,DIABP,68.0,mmHg
+3,9,Screening,1,2024-06-12,Heart Rate,HR,70.0,beats/min
+3,9,Screening,1,2024-06-12,Temperature,TEMP,36.1,C
+3,9,Screening,1,2024-06-12,Weight,WEIGHT,91.4,kg
+3,9,Screening,1,2024-06-12,Height,HEIGHT,153.5,cm
+3,9,Baseline,2,2024-06-20,Systolic Blood Pressure,SYSBP,107.4,mmHg
+3,9,Baseline,2,2024-06-20,Diastolic Blood Pressure,DIABP,65.1,mmHg
+3,9,Baseline,2,2024-06-20,Heart Rate,HR,60.1,beats/min
+3,9,Baseline,2,2024-06-20,Temperature,TEMP,37.1,C
+3,9,Baseline,2,2024-06-20,Weight,WEIGHT,91.5,kg
+3,9,Week 4,3,2024-07-17,Systolic Blood Pressure,SYSBP,84.6,mmHg
+3,9,Week 4,3,2024-07-17,Diastolic Blood Pressure,DIABP,71.8,mmHg
+3,9,Week 4,3,2024-07-17,Heart Rate,HR,62.4,beats/min
+3,9,Week 4,3,2024-07-17,Temperature,TEMP,37.3,C
+3,9,Week 4,3,2024-07-17,Weight,WEIGHT,90.0,kg
+3,9,Week 8,4,2024-08-14,Systolic Blood Pressure,SYSBP,126.2,mmHg
+3,9,Week 8,4,2024-08-14,Diastolic Blood Pressure,DIABP,68.8,mmHg
+3,9,Week 8,4,2024-08-14,Heart Rate,HR,73.3,beats/min
+3,9,Week 8,4,2024-08-14,Temperature,TEMP,36.2,C
+3,9,Week 8,4,2024-08-14,Weight,WEIGHT,90.4,kg
+3,9,Week 12,5,2024-09-11,Systolic Blood Pressure,SYSBP,114.3,mmHg
+3,9,Week 12,5,2024-09-11,Diastolic Blood Pressure,DIABP,75.9,mmHg
+3,9,Week 12,5,2024-09-11,Heart Rate,HR,69.2,beats/min
+3,9,Week 12,5,2024-09-11,Temperature,TEMP,37.2,C
+3,9,Week 12,5,2024-09-11,Weight,WEIGHT,93.6,kg
+3,10,Screening,1,2024-09-12,Systolic Blood Pressure,SYSBP,106.1,mmHg
+3,10,Screening,1,2024-09-12,Diastolic Blood Pressure,DIABP,69.0,mmHg
+3,10,Screening,1,2024-09-12,Heart Rate,HR,62.2,beats/min
+3,10,Screening,1,2024-09-12,Temperature,TEMP,36.5,C
+3,10,Screening,1,2024-09-12,Weight,WEIGHT,39.2,kg
+3,10,Screening,1,2024-09-12,Height,HEIGHT,164.2,cm
+3,10,Baseline,2,2024-09-20,Systolic Blood Pressure,SYSBP,118.2,mmHg
+3,10,Baseline,2,2024-09-20,Diastolic Blood Pressure,DIABP,66.1,mmHg
+3,10,Baseline,2,2024-09-20,Heart Rate,HR,61.3,beats/min
+3,10,Baseline,2,2024-09-20,Temperature,TEMP,36.3,C
+3,10,Baseline,2,2024-09-20,Weight,WEIGHT,38.8,kg
+3,10,Week 4,3,2024-10-17,Systolic Blood Pressure,SYSBP,121.3,mmHg
+3,10,Week 4,3,2024-10-17,Diastolic Blood Pressure,DIABP,68.1,mmHg
+3,10,Week 4,3,2024-10-17,Heart Rate,HR,71.9,beats/min
+3,10,Week 4,3,2024-10-17,Temperature,TEMP,36.6,C
+3,10,Week 4,3,2024-10-17,Weight,WEIGHT,37.6,kg
+3,10,Week 8,4,2024-11-14,Systolic Blood Pressure,SYSBP,115.7,mmHg
+3,10,Week 8,4,2024-11-14,Diastolic Blood Pressure,DIABP,69.0,mmHg
+3,10,Week 8,4,2024-11-14,Heart Rate,HR,73.6,beats/min
+3,10,Week 8,4,2024-11-14,Temperature,TEMP,36.2,C
+3,10,Week 8,4,2024-11-14,Weight,WEIGHT,44.7,kg
+3,10,Week 12,5,2024-12-12,Systolic Blood Pressure,SYSBP,83.7,mmHg
+3,10,Week 12,5,2024-12-12,Diastolic Blood Pressure,DIABP,68.2,mmHg
+3,10,Week 12,5,2024-12-12,Heart Rate,HR,68.2,beats/min
+3,10,Week 12,5,2024-12-12,Temperature,TEMP,36.6,C
+3,10,Week 12,5,2024-12-12,Weight,WEIGHT,42.1,kg
+3,10,Follow-up,6,2024-12-26,Systolic Blood Pressure,SYSBP,118.2,mmHg
+3,10,Follow-up,6,2024-12-26,Diastolic Blood Pressure,DIABP,66.7,mmHg
+3,10,Follow-up,6,2024-12-26,Heart Rate,HR,75.7,beats/min
+3,10,Follow-up,6,2024-12-26,Temperature,TEMP,37.0,C
+3,10,Follow-up,6,2024-12-26,Weight,WEIGHT,39.8,kg
+3,11,Screening,1,2024-08-02,Systolic Blood Pressure,SYSBP,110.3,mmHg
+3,11,Screening,1,2024-08-02,Diastolic Blood Pressure,DIABP,68.9,mmHg
+3,11,Screening,1,2024-08-02,Heart Rate,HR,72.8,beats/min
+3,11,Screening,1,2024-08-02,Temperature,TEMP,36.7,C
+3,11,Screening,1,2024-08-02,Weight,WEIGHT,62.8,kg
+3,11,Screening,1,2024-08-02,Height,HEIGHT,177.6,cm
+3,11,Baseline,2,2024-08-10,Systolic Blood Pressure,SYSBP,105.5,mmHg
+3,11,Baseline,2,2024-08-10,Diastolic Blood Pressure,DIABP,75.2,mmHg
+3,11,Baseline,2,2024-08-10,Heart Rate,HR,84.6,beats/min
+3,11,Baseline,2,2024-08-10,Temperature,TEMP,37.1,C
+3,11,Baseline,2,2024-08-10,Weight,WEIGHT,63.8,kg
+3,11,Week 4,3,2024-09-06,Systolic Blood Pressure,SYSBP,101.1,mmHg
+3,11,Week 4,3,2024-09-06,Diastolic Blood Pressure,DIABP,72.6,mmHg
+3,11,Week 4,3,2024-09-06,Heart Rate,HR,71.9,beats/min
+3,11,Week 4,3,2024-09-06,Temperature,TEMP,35.7,C
+3,11,Week 4,3,2024-09-06,Weight,WEIGHT,66.0,kg
+3,11,Week 8,4,2024-10-04,Systolic Blood Pressure,SYSBP,127.6,mmHg
+3,11,Week 8,4,2024-10-04,Diastolic Blood Pressure,DIABP,73.1,mmHg
+3,11,Week 8,4,2024-10-04,Heart Rate,HR,68.6,beats/min
+3,11,Week 8,4,2024-10-04,Temperature,TEMP,36.9,C
+3,11,Week 8,4,2024-10-04,Weight,WEIGHT,65.1,kg
+3,11,Week 12,5,2024-11-01,Systolic Blood Pressure,SYSBP,87.5,mmHg
+3,11,Week 12,5,2024-11-01,Diastolic Blood Pressure,DIABP,61.1,mmHg
+3,11,Week 12,5,2024-11-01,Heart Rate,HR,64.8,beats/min
+3,11,Week 12,5,2024-11-01,Temperature,TEMP,36.8,C
+3,11,Week 12,5,2024-11-01,Weight,WEIGHT,63.3,kg
+3,12,Screening,1,2024-07-01,Systolic Blood Pressure,SYSBP,109.5,mmHg
+3,12,Screening,1,2024-07-01,Diastolic Blood Pressure,DIABP,74.6,mmHg
+3,12,Screening,1,2024-07-01,Heart Rate,HR,75.9,beats/min
+3,12,Screening,1,2024-07-01,Temperature,TEMP,36.1,C
+3,12,Screening,1,2024-07-01,Weight,WEIGHT,67.3,kg
+3,12,Screening,1,2024-07-01,Height,HEIGHT,168.4,cm
+3,12,Baseline,2,2024-07-09,Systolic Blood Pressure,SYSBP,124.0,mmHg
+3,12,Baseline,2,2024-07-09,Diastolic Blood Pressure,DIABP,77.5,mmHg
+3,12,Baseline,2,2024-07-09,Heart Rate,HR,62.6,beats/min
+3,12,Baseline,2,2024-07-09,Temperature,TEMP,36.7,C
+3,12,Baseline,2,2024-07-09,Weight,WEIGHT,69.1,kg
+3,12,Week 4,3,2024-08-05,Systolic Blood Pressure,SYSBP,104.7,mmHg
+3,12,Week 4,3,2024-08-05,Diastolic Blood Pressure,DIABP,73.9,mmHg
+3,12,Week 4,3,2024-08-05,Heart Rate,HR,74.0,beats/min
+3,12,Week 4,3,2024-08-05,Temperature,TEMP,36.9,C
+3,12,Week 4,3,2024-08-05,Weight,WEIGHT,68.8,kg
+3,12,Week 8,4,2024-09-02,Systolic Blood Pressure,SYSBP,123.0,mmHg
+3,12,Week 8,4,2024-09-02,Diastolic Blood Pressure,DIABP,68.6,mmHg
+3,12,Week 8,4,2024-09-02,Heart Rate,HR,71.6,beats/min
+3,12,Week 8,4,2024-09-02,Temperature,TEMP,36.3,C
+3,12,Week 8,4,2024-09-02,Weight,WEIGHT,64.2,kg
+3,12,Week 12,5,2024-09-30,Systolic Blood Pressure,SYSBP,114.3,mmHg
+3,12,Week 12,5,2024-09-30,Diastolic Blood Pressure,DIABP,71.6,mmHg
+3,12,Week 12,5,2024-09-30,Heart Rate,HR,63.1,beats/min
+3,12,Week 12,5,2024-09-30,Temperature,TEMP,37.1,C
+3,12,Week 12,5,2024-09-30,Weight,WEIGHT,62.5,kg
+3,13,Screening,1,2024-09-01,Systolic Blood Pressure,SYSBP,109.9,mmHg
+3,13,Screening,1,2024-09-01,Diastolic Blood Pressure,DIABP,75.5,mmHg
+3,13,Screening,1,2024-09-01,Heart Rate,HR,80.1,beats/min
+3,13,Screening,1,2024-09-01,Temperature,TEMP,37.6,C
+3,13,Screening,1,2024-09-01,Weight,WEIGHT,40.4,kg
+3,13,Screening,1,2024-09-01,Height,HEIGHT,175.1,cm
+3,13,Baseline,2,2024-09-09,Systolic Blood Pressure,SYSBP,108.0,mmHg
+3,13,Baseline,2,2024-09-09,Diastolic Blood Pressure,DIABP,51.3,mmHg
+3,13,Baseline,2,2024-09-09,Heart Rate,HR,59.8,beats/min
+3,13,Baseline,2,2024-09-09,Temperature,TEMP,36.3,C
+3,13,Baseline,2,2024-09-09,Weight,WEIGHT,38.7,kg
+3,13,Week 4,3,2024-10-06,Systolic Blood Pressure,SYSBP,123.1,mmHg
+3,13,Week 4,3,2024-10-06,Diastolic Blood Pressure,DIABP,66.6,mmHg
+3,13,Week 4,3,2024-10-06,Heart Rate,HR,80.8,beats/min
+3,13,Week 4,3,2024-10-06,Temperature,TEMP,36.3,C
+3,13,Week 4,3,2024-10-06,Weight,WEIGHT,42.5,kg
+3,13,Week 8,4,2024-11-03,Systolic Blood Pressure,SYSBP,127.9,mmHg
+3,13,Week 8,4,2024-11-03,Diastolic Blood Pressure,DIABP,76.5,mmHg
+3,13,Week 8,4,2024-11-03,Heart Rate,HR,78.5,beats/min
+3,13,Week 8,4,2024-11-03,Temperature,TEMP,36.3,C
+3,13,Week 8,4,2024-11-03,Weight,WEIGHT,36.9,kg
+3,13,Week 12,5,2024-12-01,Systolic Blood Pressure,SYSBP,124.2,mmHg
+3,13,Week 12,5,2024-12-01,Diastolic Blood Pressure,DIABP,74.2,mmHg
+3,13,Week 12,5,2024-12-01,Heart Rate,HR,60.2,beats/min
+3,13,Week 12,5,2024-12-01,Temperature,TEMP,36.9,C
+3,13,Week 12,5,2024-12-01,Weight,WEIGHT,39.4,kg
+3,14,Screening,1,2024-06-06,Systolic Blood Pressure,SYSBP,113.0,mmHg
+3,14,Screening,1,2024-06-06,Diastolic Blood Pressure,DIABP,62.7,mmHg
+3,14,Screening,1,2024-06-06,Heart Rate,HR,75.9,beats/min
+3,14,Screening,1,2024-06-06,Temperature,TEMP,36.8,C
+3,14,Screening,1,2024-06-06,Weight,WEIGHT,79.8,kg
+3,14,Screening,1,2024-06-06,Height,HEIGHT,152.5,cm
+3,14,Baseline,2,2024-06-14,Systolic Blood Pressure,SYSBP,118.4,mmHg
+3,14,Baseline,2,2024-06-14,Diastolic Blood Pressure,DIABP,67.4,mmHg
+3,14,Baseline,2,2024-06-14,Heart Rate,HR,70.7,beats/min
+3,14,Baseline,2,2024-06-14,Temperature,TEMP,37.1,C
+3,14,Baseline,2,2024-06-14,Weight,WEIGHT,77.1,kg
+3,14,Week 4,3,2024-07-11,Systolic Blood Pressure,SYSBP,124.6,mmHg
+3,14,Week 4,3,2024-07-11,Diastolic Blood Pressure,DIABP,81.9,mmHg
+3,14,Week 4,3,2024-07-11,Heart Rate,HR,64.4,beats/min
+3,14,Week 4,3,2024-07-11,Temperature,TEMP,36.4,C
+3,14,Week 4,3,2024-07-11,Weight,WEIGHT,77.3,kg
+3,14,Week 8,4,2024-08-08,Systolic Blood Pressure,SYSBP,107.3,mmHg
+3,14,Week 8,4,2024-08-08,Diastolic Blood Pressure,DIABP,71.0,mmHg
+3,14,Week 8,4,2024-08-08,Heart Rate,HR,78.9,beats/min
+3,14,Week 8,4,2024-08-08,Temperature,TEMP,36.4,C
+3,14,Week 8,4,2024-08-08,Weight,WEIGHT,80.8,kg
+3,14,Week 12,5,2024-09-05,Systolic Blood Pressure,SYSBP,109.0,mmHg
+3,14,Week 12,5,2024-09-05,Diastolic Blood Pressure,DIABP,69.6,mmHg
+3,14,Week 12,5,2024-09-05,Heart Rate,HR,73.0,beats/min
+3,14,Week 12,5,2024-09-05,Temperature,TEMP,37.0,C
+3,14,Week 12,5,2024-09-05,Weight,WEIGHT,79.3,kg
+3,14,Follow-up,6,2024-09-19,Systolic Blood Pressure,SYSBP,110.6,mmHg
+3,14,Follow-up,6,2024-09-19,Diastolic Blood Pressure,DIABP,68.1,mmHg
+3,14,Follow-up,6,2024-09-19,Heart Rate,HR,72.4,beats/min
+3,14,Follow-up,6,2024-09-19,Temperature,TEMP,36.7,C
+3,14,Follow-up,6,2024-09-19,Weight,WEIGHT,81.6,kg
+3,15,Screening,1,2024-10-17,Systolic Blood Pressure,SYSBP,101.8,mmHg
+3,15,Screening,1,2024-10-17,Diastolic Blood Pressure,DIABP,69.1,mmHg
+3,15,Screening,1,2024-10-17,Heart Rate,HR,70.7,beats/min
+3,15,Screening,1,2024-10-17,Temperature,TEMP,36.7,C
+3,15,Screening,1,2024-10-17,Weight,WEIGHT,63.2,kg
+3,15,Screening,1,2024-10-17,Height,HEIGHT,163.5,cm
+3,15,Baseline,2,2024-10-25,Systolic Blood Pressure,SYSBP,86.9,mmHg
+3,15,Baseline,2,2024-10-25,Diastolic Blood Pressure,DIABP,78.1,mmHg
+3,15,Baseline,2,2024-10-25,Heart Rate,HR,65.5,beats/min
+3,15,Baseline,2,2024-10-25,Temperature,TEMP,36.8,C
+3,15,Baseline,2,2024-10-25,Weight,WEIGHT,65.4,kg
+3,15,Week 4,3,2024-11-21,Systolic Blood Pressure,SYSBP,97.9,mmHg
+3,15,Week 4,3,2024-11-21,Diastolic Blood Pressure,DIABP,70.1,mmHg
+3,15,Week 4,3,2024-11-21,Heart Rate,HR,76.0,beats/min
+3,15,Week 4,3,2024-11-21,Temperature,TEMP,37.3,C
+3,15,Week 4,3,2024-11-21,Weight,WEIGHT,66.1,kg
+3,15,Week 8,4,2024-12-19,Systolic Blood Pressure,SYSBP,89.6,mmHg
+3,15,Week 8,4,2024-12-19,Diastolic Blood Pressure,DIABP,66.0,mmHg
+3,15,Week 8,4,2024-12-19,Heart Rate,HR,68.5,beats/min
+3,15,Week 8,4,2024-12-19,Temperature,TEMP,37.6,C
+3,15,Week 8,4,2024-12-19,Weight,WEIGHT,62.1,kg
+3,15,Week 12,5,2025-01-16,Systolic Blood Pressure,SYSBP,132.1,mmHg
+3,15,Week 12,5,2025-01-16,Diastolic Blood Pressure,DIABP,72.2,mmHg
+3,15,Week 12,5,2025-01-16,Heart Rate,HR,71.2,beats/min
+3,15,Week 12,5,2025-01-16,Temperature,TEMP,36.2,C
+3,15,Week 12,5,2025-01-16,Weight,WEIGHT,67.7,kg
+3,15,Follow-up,6,2025-01-30,Systolic Blood Pressure,SYSBP,106.5,mmHg
+3,15,Follow-up,6,2025-01-30,Diastolic Blood Pressure,DIABP,73.1,mmHg
+3,15,Follow-up,6,2025-01-30,Heart Rate,HR,70.5,beats/min
+3,15,Follow-up,6,2025-01-30,Temperature,TEMP,36.0,C
+3,15,Follow-up,6,2025-01-30,Weight,WEIGHT,60.8,kg
+3,16,Screening,1,2024-07-09,Systolic Blood Pressure,SYSBP,106.2,mmHg
+3,16,Screening,1,2024-07-09,Diastolic Blood Pressure,DIABP,64.0,mmHg
+3,16,Screening,1,2024-07-09,Heart Rate,HR,56.6,beats/min
+3,16,Screening,1,2024-07-09,Temperature,TEMP,36.5,C
+3,16,Screening,1,2024-07-09,Weight,WEIGHT,65.1,kg
+3,16,Screening,1,2024-07-09,Height,HEIGHT,174.1,cm
+3,16,Baseline,2,2024-07-17,Systolic Blood Pressure,SYSBP,125.9,mmHg
+3,16,Baseline,2,2024-07-17,Diastolic Blood Pressure,DIABP,79.5,mmHg
+3,16,Baseline,2,2024-07-17,Heart Rate,HR,86.0,beats/min
+3,16,Baseline,2,2024-07-17,Temperature,TEMP,36.4,C
+3,16,Baseline,2,2024-07-17,Weight,WEIGHT,70.3,kg
+3,16,Week 4,3,2024-08-13,Systolic Blood Pressure,SYSBP,107.7,mmHg
+3,16,Week 4,3,2024-08-13,Diastolic Blood Pressure,DIABP,72.1,mmHg
+3,16,Week 4,3,2024-08-13,Heart Rate,HR,66.2,beats/min
+3,16,Week 4,3,2024-08-13,Temperature,TEMP,36.7,C
+3,16,Week 4,3,2024-08-13,Weight,WEIGHT,71.1,kg
+3,16,Week 8,4,2024-09-10,Systolic Blood Pressure,SYSBP,118.7,mmHg
+3,16,Week 8,4,2024-09-10,Diastolic Blood Pressure,DIABP,64.1,mmHg
+3,16,Week 8,4,2024-09-10,Heart Rate,HR,70.3,beats/min
+3,16,Week 8,4,2024-09-10,Temperature,TEMP,36.2,C
+3,16,Week 8,4,2024-09-10,Weight,WEIGHT,65.2,kg
+3,16,Week 12,5,2024-10-08,Systolic Blood Pressure,SYSBP,97.2,mmHg
+3,16,Week 12,5,2024-10-08,Diastolic Blood Pressure,DIABP,79.4,mmHg
+3,16,Week 12,5,2024-10-08,Heart Rate,HR,80.9,beats/min
+3,16,Week 12,5,2024-10-08,Temperature,TEMP,35.6,C
+3,16,Week 12,5,2024-10-08,Weight,WEIGHT,65.8,kg
+3,16,Follow-up,6,2024-10-22,Systolic Blood Pressure,SYSBP,119.1,mmHg
+3,16,Follow-up,6,2024-10-22,Diastolic Blood Pressure,DIABP,67.5,mmHg
+3,16,Follow-up,6,2024-10-22,Heart Rate,HR,63.8,beats/min
+3,16,Follow-up,6,2024-10-22,Temperature,TEMP,36.3,C
+3,16,Follow-up,6,2024-10-22,Weight,WEIGHT,65.6,kg
+3,17,Screening,1,2024-10-13,Systolic Blood Pressure,SYSBP,112.2,mmHg
+3,17,Screening,1,2024-10-13,Diastolic Blood Pressure,DIABP,74.7,mmHg
+3,17,Screening,1,2024-10-13,Heart Rate,HR,77.6,beats/min
+3,17,Screening,1,2024-10-13,Temperature,TEMP,35.8,C
+3,17,Screening,1,2024-10-13,Weight,WEIGHT,58.3,kg
+3,17,Screening,1,2024-10-13,Height,HEIGHT,168.4,cm
+3,17,Baseline,2,2024-10-21,Systolic Blood Pressure,SYSBP,103.7,mmHg
+3,17,Baseline,2,2024-10-21,Diastolic Blood Pressure,DIABP,73.1,mmHg
+3,17,Baseline,2,2024-10-21,Heart Rate,HR,60.4,beats/min
+3,17,Baseline,2,2024-10-21,Temperature,TEMP,37.0,C
+3,17,Baseline,2,2024-10-21,Weight,WEIGHT,54.8,kg
+3,17,Week 4,3,2024-11-17,Systolic Blood Pressure,SYSBP,118.6,mmHg
+3,17,Week 4,3,2024-11-17,Diastolic Blood Pressure,DIABP,78.3,mmHg
+3,17,Week 4,3,2024-11-17,Heart Rate,HR,65.2,beats/min
+3,17,Week 4,3,2024-11-17,Temperature,TEMP,36.6,C
+3,17,Week 4,3,2024-11-17,Weight,WEIGHT,55.7,kg
+3,17,Week 8,4,2024-12-15,Systolic Blood Pressure,SYSBP,112.8,mmHg
+3,17,Week 8,4,2024-12-15,Diastolic Blood Pressure,DIABP,73.6,mmHg
+3,17,Week 8,4,2024-12-15,Heart Rate,HR,67.7,beats/min
+3,17,Week 8,4,2024-12-15,Temperature,TEMP,36.1,C
+3,17,Week 8,4,2024-12-15,Weight,WEIGHT,55.2,kg
+3,17,Week 12,5,2025-01-12,Systolic Blood Pressure,SYSBP,98.4,mmHg
+3,17,Week 12,5,2025-01-12,Diastolic Blood Pressure,DIABP,69.4,mmHg
+3,17,Week 12,5,2025-01-12,Heart Rate,HR,60.8,beats/min
+3,17,Week 12,5,2025-01-12,Temperature,TEMP,37.7,C
+3,17,Week 12,5,2025-01-12,Weight,WEIGHT,52.1,kg
+3,17,Follow-up,6,2025-01-26,Systolic Blood Pressure,SYSBP,101.0,mmHg
+3,17,Follow-up,6,2025-01-26,Diastolic Blood Pressure,DIABP,74.9,mmHg
+3,17,Follow-up,6,2025-01-26,Heart Rate,HR,80.8,beats/min
+3,17,Follow-up,6,2025-01-26,Temperature,TEMP,36.7,C
+3,17,Follow-up,6,2025-01-26,Weight,WEIGHT,53.9,kg
+3,18,Screening,1,2024-10-19,Systolic Blood Pressure,SYSBP,114.1,mmHg
+3,18,Screening,1,2024-10-19,Diastolic Blood Pressure,DIABP,76.5,mmHg
+3,18,Screening,1,2024-10-19,Heart Rate,HR,75.8,beats/min
+3,18,Screening,1,2024-10-19,Temperature,TEMP,35.4,C
+3,18,Screening,1,2024-10-19,Weight,WEIGHT,96.1,kg
+3,18,Screening,1,2024-10-19,Height,HEIGHT,179.6,cm
+3,18,Baseline,2,2024-10-27,Systolic Blood Pressure,SYSBP,111.1,mmHg
+3,18,Baseline,2,2024-10-27,Diastolic Blood Pressure,DIABP,63.7,mmHg
+3,18,Baseline,2,2024-10-27,Heart Rate,HR,67.7,beats/min
+3,18,Baseline,2,2024-10-27,Temperature,TEMP,37.0,C
+3,18,Baseline,2,2024-10-27,Weight,WEIGHT,97.0,kg
+3,18,Week 4,3,2024-11-23,Systolic Blood Pressure,SYSBP,109.9,mmHg
+3,18,Week 4,3,2024-11-23,Diastolic Blood Pressure,DIABP,70.9,mmHg
+3,18,Week 4,3,2024-11-23,Heart Rate,HR,86.7,beats/min
+3,18,Week 4,3,2024-11-23,Temperature,TEMP,35.6,C
+3,18,Week 4,3,2024-11-23,Weight,WEIGHT,97.8,kg
+3,18,Week 8,4,2024-12-21,Systolic Blood Pressure,SYSBP,127.7,mmHg
+3,18,Week 8,4,2024-12-21,Diastolic Blood Pressure,DIABP,68.9,mmHg
+3,18,Week 8,4,2024-12-21,Heart Rate,HR,69.5,beats/min
+3,18,Week 8,4,2024-12-21,Temperature,TEMP,36.7,C
+3,18,Week 8,4,2024-12-21,Weight,WEIGHT,100.1,kg
+3,18,Week 12,5,2025-01-18,Systolic Blood Pressure,SYSBP,107.0,mmHg
+3,18,Week 12,5,2025-01-18,Diastolic Blood Pressure,DIABP,67.5,mmHg
+3,18,Week 12,5,2025-01-18,Heart Rate,HR,73.9,beats/min
+3,18,Week 12,5,2025-01-18,Temperature,TEMP,36.6,C
+3,18,Week 12,5,2025-01-18,Weight,WEIGHT,96.3,kg
+3,19,Screening,1,2024-08-23,Systolic Blood Pressure,SYSBP,112.2,mmHg
+3,19,Screening,1,2024-08-23,Diastolic Blood Pressure,DIABP,63.2,mmHg
+3,19,Screening,1,2024-08-23,Heart Rate,HR,80.8,beats/min
+3,19,Screening,1,2024-08-23,Temperature,TEMP,35.9,C
+3,19,Screening,1,2024-08-23,Weight,WEIGHT,64.9,kg
+3,19,Screening,1,2024-08-23,Height,HEIGHT,176.5,cm
+3,19,Baseline,2,2024-08-31,Systolic Blood Pressure,SYSBP,122.3,mmHg
+3,19,Baseline,2,2024-08-31,Diastolic Blood Pressure,DIABP,72.0,mmHg
+3,19,Baseline,2,2024-08-31,Heart Rate,HR,68.7,beats/min
+3,19,Baseline,2,2024-08-31,Temperature,TEMP,37.6,C
+3,19,Baseline,2,2024-08-31,Weight,WEIGHT,66.8,kg
+3,19,Week 4,3,2024-09-27,Systolic Blood Pressure,SYSBP,104.2,mmHg
+3,19,Week 4,3,2024-09-27,Diastolic Blood Pressure,DIABP,66.6,mmHg
+3,19,Week 4,3,2024-09-27,Heart Rate,HR,70.3,beats/min
+3,19,Week 4,3,2024-09-27,Temperature,TEMP,36.2,C
+3,19,Week 4,3,2024-09-27,Weight,WEIGHT,71.0,kg
+3,19,Week 8,4,2024-10-25,Systolic Blood Pressure,SYSBP,101.4,mmHg
+3,19,Week 8,4,2024-10-25,Diastolic Blood Pressure,DIABP,75.6,mmHg
+3,19,Week 8,4,2024-10-25,Heart Rate,HR,83.4,beats/min
+3,19,Week 8,4,2024-10-25,Temperature,TEMP,36.5,C
+3,19,Week 8,4,2024-10-25,Weight,WEIGHT,72.0,kg
+3,19,Week 12,5,2024-11-22,Systolic Blood Pressure,SYSBP,104.2,mmHg
+3,19,Week 12,5,2024-11-22,Diastolic Blood Pressure,DIABP,78.2,mmHg
+3,19,Week 12,5,2024-11-22,Heart Rate,HR,86.5,beats/min
+3,19,Week 12,5,2024-11-22,Temperature,TEMP,36.1,C
+3,19,Week 12,5,2024-11-22,Weight,WEIGHT,69.7,kg
+3,19,Follow-up,6,2024-12-06,Systolic Blood Pressure,SYSBP,113.9,mmHg
+3,19,Follow-up,6,2024-12-06,Diastolic Blood Pressure,DIABP,75.3,mmHg
+3,19,Follow-up,6,2024-12-06,Heart Rate,HR,79.6,beats/min
+3,19,Follow-up,6,2024-12-06,Temperature,TEMP,36.2,C
+3,19,Follow-up,6,2024-12-06,Weight,WEIGHT,73.4,kg
+3,20,Screening,1,2024-05-31,Systolic Blood Pressure,SYSBP,89.2,mmHg
+3,20,Screening,1,2024-05-31,Diastolic Blood Pressure,DIABP,70.9,mmHg
+3,20,Screening,1,2024-05-31,Heart Rate,HR,73.0,beats/min
+3,20,Screening,1,2024-05-31,Temperature,TEMP,36.9,C
+3,20,Screening,1,2024-05-31,Weight,WEIGHT,68.3,kg
+3,20,Screening,1,2024-05-31,Height,HEIGHT,153.4,cm
+3,20,Baseline,2,2024-06-08,Systolic Blood Pressure,SYSBP,131.4,mmHg
+3,20,Baseline,2,2024-06-08,Diastolic Blood Pressure,DIABP,66.4,mmHg
+3,20,Baseline,2,2024-06-08,Heart Rate,HR,80.5,beats/min
+3,20,Baseline,2,2024-06-08,Temperature,TEMP,37.1,C
+3,20,Baseline,2,2024-06-08,Weight,WEIGHT,67.7,kg
+3,20,Week 4,3,2024-07-05,Systolic Blood Pressure,SYSBP,104.5,mmHg
+3,20,Week 4,3,2024-07-05,Diastolic Blood Pressure,DIABP,76.2,mmHg
+3,20,Week 4,3,2024-07-05,Heart Rate,HR,70.1,beats/min
+3,20,Week 4,3,2024-07-05,Temperature,TEMP,37.1,C
+3,20,Week 4,3,2024-07-05,Weight,WEIGHT,66.8,kg
+3,20,Week 8,4,2024-08-02,Systolic Blood Pressure,SYSBP,95.9,mmHg
+3,20,Week 8,4,2024-08-02,Diastolic Blood Pressure,DIABP,70.0,mmHg
+3,20,Week 8,4,2024-08-02,Heart Rate,HR,67.5,beats/min
+3,20,Week 8,4,2024-08-02,Temperature,TEMP,36.3,C
+3,20,Week 8,4,2024-08-02,Weight,WEIGHT,63.4,kg
+3,20,Week 12,5,2024-08-30,Systolic Blood Pressure,SYSBP,126.7,mmHg
+3,20,Week 12,5,2024-08-30,Diastolic Blood Pressure,DIABP,60.4,mmHg
+3,20,Week 12,5,2024-08-30,Heart Rate,HR,73.0,beats/min
+3,20,Week 12,5,2024-08-30,Temperature,TEMP,36.1,C
+3,20,Week 12,5,2024-08-30,Weight,WEIGHT,68.9,kg
+4,1,Screening,1,2024-09-21,Systolic Blood Pressure,SYSBP,111.7,mmHg
+4,1,Screening,1,2024-09-21,Diastolic Blood Pressure,DIABP,68.9,mmHg
+4,1,Screening,1,2024-09-21,Heart Rate,HR,61.2,beats/min
+4,1,Screening,1,2024-09-21,Temperature,TEMP,36.8,C
+4,1,Screening,1,2024-09-21,Weight,WEIGHT,70.3,kg
+4,1,Screening,1,2024-09-21,Height,HEIGHT,180.2,cm
+4,1,Baseline,2,2024-09-29,Systolic Blood Pressure,SYSBP,112.1,mmHg
+4,1,Baseline,2,2024-09-29,Diastolic Blood Pressure,DIABP,68.1,mmHg
+4,1,Baseline,2,2024-09-29,Heart Rate,HR,78.8,beats/min
+4,1,Baseline,2,2024-09-29,Temperature,TEMP,36.3,C
+4,1,Baseline,2,2024-09-29,Weight,WEIGHT,70.4,kg
+4,1,Week 4,3,2024-10-26,Systolic Blood Pressure,SYSBP,117.2,mmHg
+4,1,Week 4,3,2024-10-26,Diastolic Blood Pressure,DIABP,72.5,mmHg
+4,1,Week 4,3,2024-10-26,Heart Rate,HR,80.7,beats/min
+4,1,Week 4,3,2024-10-26,Temperature,TEMP,36.4,C
+4,1,Week 4,3,2024-10-26,Weight,WEIGHT,73.4,kg
+4,1,Week 8,4,2024-11-23,Systolic Blood Pressure,SYSBP,106.0,mmHg
+4,1,Week 8,4,2024-11-23,Diastolic Blood Pressure,DIABP,69.3,mmHg
+4,1,Week 8,4,2024-11-23,Heart Rate,HR,68.2,beats/min
+4,1,Week 8,4,2024-11-23,Temperature,TEMP,36.1,C
+4,1,Week 8,4,2024-11-23,Weight,WEIGHT,70.7,kg
+4,1,Week 12,5,2024-12-21,Systolic Blood Pressure,SYSBP,108.3,mmHg
+4,1,Week 12,5,2024-12-21,Diastolic Blood Pressure,DIABP,67.8,mmHg
+4,1,Week 12,5,2024-12-21,Heart Rate,HR,61.0,beats/min
+4,1,Week 12,5,2024-12-21,Temperature,TEMP,36.4,C
+4,1,Week 12,5,2024-12-21,Weight,WEIGHT,71.2,kg
+4,1,Follow-up,6,2025-01-04,Systolic Blood Pressure,SYSBP,126.1,mmHg
+4,1,Follow-up,6,2025-01-04,Diastolic Blood Pressure,DIABP,68.6,mmHg
+4,1,Follow-up,6,2025-01-04,Heart Rate,HR,61.4,beats/min
+4,1,Follow-up,6,2025-01-04,Temperature,TEMP,36.7,C
+4,1,Follow-up,6,2025-01-04,Weight,WEIGHT,74.9,kg
+4,2,Screening,1,2024-09-21,Systolic Blood Pressure,SYSBP,107.3,mmHg
+4,2,Screening,1,2024-09-21,Diastolic Blood Pressure,DIABP,73.9,mmHg
+4,2,Screening,1,2024-09-21,Heart Rate,HR,75.3,beats/min
+4,2,Screening,1,2024-09-21,Temperature,TEMP,36.4,C
+4,2,Screening,1,2024-09-21,Weight,WEIGHT,67.3,kg
+4,2,Screening,1,2024-09-21,Height,HEIGHT,169.0,cm
+4,2,Baseline,2,2024-09-29,Systolic Blood Pressure,SYSBP,105.5,mmHg
+4,2,Baseline,2,2024-09-29,Diastolic Blood Pressure,DIABP,72.0,mmHg
+4,2,Baseline,2,2024-09-29,Heart Rate,HR,87.9,beats/min
+4,2,Baseline,2,2024-09-29,Temperature,TEMP,36.1,C
+4,2,Baseline,2,2024-09-29,Weight,WEIGHT,63.8,kg
+4,2,Week 4,3,2024-10-26,Systolic Blood Pressure,SYSBP,114.6,mmHg
+4,2,Week 4,3,2024-10-26,Diastolic Blood Pressure,DIABP,80.4,mmHg
+4,2,Week 4,3,2024-10-26,Heart Rate,HR,80.4,beats/min
+4,2,Week 4,3,2024-10-26,Temperature,TEMP,37.2,C
+4,2,Week 4,3,2024-10-26,Weight,WEIGHT,64.2,kg
+4,2,Week 8,4,2024-11-23,Systolic Blood Pressure,SYSBP,125.1,mmHg
+4,2,Week 8,4,2024-11-23,Diastolic Blood Pressure,DIABP,59.7,mmHg
+4,2,Week 8,4,2024-11-23,Heart Rate,HR,74.9,beats/min
+4,2,Week 8,4,2024-11-23,Temperature,TEMP,35.9,C
+4,2,Week 8,4,2024-11-23,Weight,WEIGHT,66.2,kg
+4,2,Week 12,5,2024-12-21,Systolic Blood Pressure,SYSBP,122.3,mmHg
+4,2,Week 12,5,2024-12-21,Diastolic Blood Pressure,DIABP,76.9,mmHg
+4,2,Week 12,5,2024-12-21,Heart Rate,HR,69.2,beats/min
+4,2,Week 12,5,2024-12-21,Temperature,TEMP,36.7,C
+4,2,Week 12,5,2024-12-21,Weight,WEIGHT,67.2,kg
+4,3,Screening,1,2024-06-24,Systolic Blood Pressure,SYSBP,103.0,mmHg
+4,3,Screening,1,2024-06-24,Diastolic Blood Pressure,DIABP,77.7,mmHg
+4,3,Screening,1,2024-06-24,Heart Rate,HR,70.0,beats/min
+4,3,Screening,1,2024-06-24,Temperature,TEMP,37.0,C
+4,3,Screening,1,2024-06-24,Weight,WEIGHT,60.8,kg
+4,3,Screening,1,2024-06-24,Height,HEIGHT,168.5,cm
+4,3,Baseline,2,2024-07-02,Systolic Blood Pressure,SYSBP,118.9,mmHg
+4,3,Baseline,2,2024-07-02,Diastolic Blood Pressure,DIABP,64.1,mmHg
+4,3,Baseline,2,2024-07-02,Heart Rate,HR,80.9,beats/min
+4,3,Baseline,2,2024-07-02,Temperature,TEMP,36.8,C
+4,3,Baseline,2,2024-07-02,Weight,WEIGHT,61.3,kg
+4,3,Week 4,3,2024-07-29,Systolic Blood Pressure,SYSBP,114.3,mmHg
+4,3,Week 4,3,2024-07-29,Diastolic Blood Pressure,DIABP,63.6,mmHg
+4,3,Week 4,3,2024-07-29,Heart Rate,HR,77.0,beats/min
+4,3,Week 4,3,2024-07-29,Temperature,TEMP,36.4,C
+4,3,Week 4,3,2024-07-29,Weight,WEIGHT,63.4,kg
+4,3,Week 8,4,2024-08-26,Systolic Blood Pressure,SYSBP,120.2,mmHg
+4,3,Week 8,4,2024-08-26,Diastolic Blood Pressure,DIABP,72.1,mmHg
+4,3,Week 8,4,2024-08-26,Heart Rate,HR,65.9,beats/min
+4,3,Week 8,4,2024-08-26,Temperature,TEMP,36.1,C
+4,3,Week 8,4,2024-08-26,Weight,WEIGHT,62.7,kg
+4,3,Week 12,5,2024-09-23,Systolic Blood Pressure,SYSBP,111.7,mmHg
+4,3,Week 12,5,2024-09-23,Diastolic Blood Pressure,DIABP,77.5,mmHg
+4,3,Week 12,5,2024-09-23,Heart Rate,HR,74.1,beats/min
+4,3,Week 12,5,2024-09-23,Temperature,TEMP,36.4,C
+4,3,Week 12,5,2024-09-23,Weight,WEIGHT,62.1,kg
+4,4,Screening,1,2024-07-04,Systolic Blood Pressure,SYSBP,107.1,mmHg
+4,4,Screening,1,2024-07-04,Diastolic Blood Pressure,DIABP,72.6,mmHg
+4,4,Screening,1,2024-07-04,Heart Rate,HR,64.8,beats/min
+4,4,Screening,1,2024-07-04,Temperature,TEMP,36.6,C
+4,4,Screening,1,2024-07-04,Weight,WEIGHT,73.0,kg
+4,4,Screening,1,2024-07-04,Height,HEIGHT,174.1,cm
+4,4,Baseline,2,2024-07-12,Systolic Blood Pressure,SYSBP,118.1,mmHg
+4,4,Baseline,2,2024-07-12,Diastolic Blood Pressure,DIABP,73.3,mmHg
+4,4,Baseline,2,2024-07-12,Heart Rate,HR,76.8,beats/min
+4,4,Baseline,2,2024-07-12,Temperature,TEMP,36.7,C
+4,4,Baseline,2,2024-07-12,Weight,WEIGHT,74.9,kg
+4,4,Week 4,3,2024-08-08,Systolic Blood Pressure,SYSBP,95.6,mmHg
+4,4,Week 4,3,2024-08-08,Diastolic Blood Pressure,DIABP,72.0,mmHg
+4,4,Week 4,3,2024-08-08,Heart Rate,HR,73.8,beats/min
+4,4,Week 4,3,2024-08-08,Temperature,TEMP,36.4,C
+4,4,Week 4,3,2024-08-08,Weight,WEIGHT,75.8,kg
+4,4,Week 8,4,2024-09-05,Systolic Blood Pressure,SYSBP,121.0,mmHg
+4,4,Week 8,4,2024-09-05,Diastolic Blood Pressure,DIABP,67.5,mmHg
+4,4,Week 8,4,2024-09-05,Heart Rate,HR,68.5,beats/min
+4,4,Week 8,4,2024-09-05,Temperature,TEMP,36.7,C
+4,4,Week 8,4,2024-09-05,Weight,WEIGHT,74.5,kg
+4,4,Week 12,5,2024-10-03,Systolic Blood Pressure,SYSBP,106.7,mmHg
+4,4,Week 12,5,2024-10-03,Diastolic Blood Pressure,DIABP,64.3,mmHg
+4,4,Week 12,5,2024-10-03,Heart Rate,HR,66.3,beats/min
+4,4,Week 12,5,2024-10-03,Temperature,TEMP,36.2,C
+4,4,Week 12,5,2024-10-03,Weight,WEIGHT,75.1,kg
+4,4,Follow-up,6,2024-10-17,Systolic Blood Pressure,SYSBP,118.3,mmHg
+4,4,Follow-up,6,2024-10-17,Diastolic Blood Pressure,DIABP,73.6,mmHg
+4,4,Follow-up,6,2024-10-17,Heart Rate,HR,75.3,beats/min
+4,4,Follow-up,6,2024-10-17,Temperature,TEMP,36.8,C
+4,4,Follow-up,6,2024-10-17,Weight,WEIGHT,72.8,kg
+4,5,Screening,1,2024-10-17,Systolic Blood Pressure,SYSBP,132.4,mmHg
+4,5,Screening,1,2024-10-17,Diastolic Blood Pressure,DIABP,64.8,mmHg
+4,5,Screening,1,2024-10-17,Heart Rate,HR,77.6,beats/min
+4,5,Screening,1,2024-10-17,Temperature,TEMP,35.8,C
+4,5,Screening,1,2024-10-17,Weight,WEIGHT,90.2,kg
+4,5,Screening,1,2024-10-17,Height,HEIGHT,173.3,cm
+4,5,Baseline,2,2024-10-25,Systolic Blood Pressure,SYSBP,121.5,mmHg
+4,5,Baseline,2,2024-10-25,Diastolic Blood Pressure,DIABP,70.0,mmHg
+4,5,Baseline,2,2024-10-25,Heart Rate,HR,80.5,beats/min
+4,5,Baseline,2,2024-10-25,Temperature,TEMP,35.7,C
+4,5,Baseline,2,2024-10-25,Weight,WEIGHT,89.1,kg
+4,5,Week 4,3,2024-11-21,Systolic Blood Pressure,SYSBP,105.8,mmHg
+4,5,Week 4,3,2024-11-21,Diastolic Blood Pressure,DIABP,60.9,mmHg
+4,5,Week 4,3,2024-11-21,Heart Rate,HR,77.4,beats/min
+4,5,Week 4,3,2024-11-21,Temperature,TEMP,36.5,C
+4,5,Week 4,3,2024-11-21,Weight,WEIGHT,91.3,kg
+4,5,Week 8,4,2024-12-19,Systolic Blood Pressure,SYSBP,119.5,mmHg
+4,5,Week 8,4,2024-12-19,Diastolic Blood Pressure,DIABP,67.0,mmHg
+4,5,Week 8,4,2024-12-19,Heart Rate,HR,76.2,beats/min
+4,5,Week 8,4,2024-12-19,Temperature,TEMP,35.5,C
+4,5,Week 8,4,2024-12-19,Weight,WEIGHT,88.2,kg
+4,5,Week 12,5,2025-01-16,Systolic Blood Pressure,SYSBP,122.7,mmHg
+4,5,Week 12,5,2025-01-16,Diastolic Blood Pressure,DIABP,70.1,mmHg
+4,5,Week 12,5,2025-01-16,Heart Rate,HR,69.8,beats/min
+4,5,Week 12,5,2025-01-16,Temperature,TEMP,35.5,C
+4,5,Week 12,5,2025-01-16,Weight,WEIGHT,84.6,kg
+4,5,Follow-up,6,2025-01-30,Systolic Blood Pressure,SYSBP,116.3,mmHg
+4,5,Follow-up,6,2025-01-30,Diastolic Blood Pressure,DIABP,62.8,mmHg
+4,5,Follow-up,6,2025-01-30,Heart Rate,HR,86.7,beats/min
+4,5,Follow-up,6,2025-01-30,Temperature,TEMP,36.7,C
+4,5,Follow-up,6,2025-01-30,Weight,WEIGHT,92.4,kg
+4,6,Screening,1,2024-05-31,Systolic Blood Pressure,SYSBP,119.5,mmHg
+4,6,Screening,1,2024-05-31,Diastolic Blood Pressure,DIABP,64.8,mmHg
+4,6,Screening,1,2024-05-31,Heart Rate,HR,84.3,beats/min
+4,6,Screening,1,2024-05-31,Temperature,TEMP,35.6,C
+4,6,Screening,1,2024-05-31,Weight,WEIGHT,52.4,kg
+4,6,Screening,1,2024-05-31,Height,HEIGHT,168.8,cm
+4,6,Baseline,2,2024-06-08,Systolic Blood Pressure,SYSBP,116.5,mmHg
+4,6,Baseline,2,2024-06-08,Diastolic Blood Pressure,DIABP,76.3,mmHg
+4,6,Baseline,2,2024-06-08,Heart Rate,HR,61.3,beats/min
+4,6,Baseline,2,2024-06-08,Temperature,TEMP,36.4,C
+4,6,Baseline,2,2024-06-08,Weight,WEIGHT,52.2,kg
+4,6,Week 4,3,2024-07-05,Systolic Blood Pressure,SYSBP,79.4,mmHg
+4,6,Week 4,3,2024-07-05,Diastolic Blood Pressure,DIABP,79.6,mmHg
+4,6,Week 4,3,2024-07-05,Heart Rate,HR,67.4,beats/min
+4,6,Week 4,3,2024-07-05,Temperature,TEMP,37.4,C
+4,6,Week 4,3,2024-07-05,Weight,WEIGHT,53.6,kg
+4,6,Week 8,4,2024-08-02,Systolic Blood Pressure,SYSBP,107.0,mmHg
+4,6,Week 8,4,2024-08-02,Diastolic Blood Pressure,DIABP,77.0,mmHg
+4,6,Week 8,4,2024-08-02,Heart Rate,HR,81.7,beats/min
+4,6,Week 8,4,2024-08-02,Temperature,TEMP,35.7,C
+4,6,Week 8,4,2024-08-02,Weight,WEIGHT,51.6,kg
+4,6,Week 12,5,2024-08-30,Systolic Blood Pressure,SYSBP,114.2,mmHg
+4,6,Week 12,5,2024-08-30,Diastolic Blood Pressure,DIABP,76.3,mmHg
+4,6,Week 12,5,2024-08-30,Heart Rate,HR,63.5,beats/min
+4,6,Week 12,5,2024-08-30,Temperature,TEMP,36.6,C
+4,6,Week 12,5,2024-08-30,Weight,WEIGHT,56.1,kg
+4,6,Follow-up,6,2024-09-13,Systolic Blood Pressure,SYSBP,103.2,mmHg
+4,6,Follow-up,6,2024-09-13,Diastolic Blood Pressure,DIABP,69.4,mmHg
+4,6,Follow-up,6,2024-09-13,Heart Rate,HR,56.6,beats/min
+4,6,Follow-up,6,2024-09-13,Temperature,TEMP,36.2,C
+4,6,Follow-up,6,2024-09-13,Weight,WEIGHT,52.3,kg
+4,7,Screening,1,2024-06-02,Systolic Blood Pressure,SYSBP,114.2,mmHg
+4,7,Screening,1,2024-06-02,Diastolic Blood Pressure,DIABP,80.0,mmHg
+4,7,Screening,1,2024-06-02,Heart Rate,HR,83.1,beats/min
+4,7,Screening,1,2024-06-02,Temperature,TEMP,35.9,C
+4,7,Screening,1,2024-06-02,Weight,WEIGHT,35.2,kg
+4,7,Screening,1,2024-06-02,Height,HEIGHT,175.6,cm
+4,7,Baseline,2,2024-06-10,Systolic Blood Pressure,SYSBP,101.8,mmHg
+4,7,Baseline,2,2024-06-10,Diastolic Blood Pressure,DIABP,75.0,mmHg
+4,7,Baseline,2,2024-06-10,Heart Rate,HR,74.9,beats/min
+4,7,Baseline,2,2024-06-10,Temperature,TEMP,36.3,C
+4,7,Baseline,2,2024-06-10,Weight,WEIGHT,34.8,kg
+4,7,Week 4,3,2024-07-07,Systolic Blood Pressure,SYSBP,101.3,mmHg
+4,7,Week 4,3,2024-07-07,Diastolic Blood Pressure,DIABP,73.3,mmHg
+4,7,Week 4,3,2024-07-07,Heart Rate,HR,56.3,beats/min
+4,7,Week 4,3,2024-07-07,Temperature,TEMP,36.4,C
+4,7,Week 4,3,2024-07-07,Weight,WEIGHT,32.4,kg
+4,7,Week 8,4,2024-08-04,Systolic Blood Pressure,SYSBP,97.5,mmHg
+4,7,Week 8,4,2024-08-04,Diastolic Blood Pressure,DIABP,69.2,mmHg
+4,7,Week 8,4,2024-08-04,Heart Rate,HR,73.7,beats/min
+4,7,Week 8,4,2024-08-04,Temperature,TEMP,35.5,C
+4,7,Week 8,4,2024-08-04,Weight,WEIGHT,31.2,kg
+4,7,Week 12,5,2024-09-01,Systolic Blood Pressure,SYSBP,113.7,mmHg
+4,7,Week 12,5,2024-09-01,Diastolic Blood Pressure,DIABP,77.1,mmHg
+4,7,Week 12,5,2024-09-01,Heart Rate,HR,67.3,beats/min
+4,7,Week 12,5,2024-09-01,Temperature,TEMP,36.3,C
+4,7,Week 12,5,2024-09-01,Weight,WEIGHT,33.9,kg
+4,8,Screening,1,2024-10-14,Systolic Blood Pressure,SYSBP,105.6,mmHg
+4,8,Screening,1,2024-10-14,Diastolic Blood Pressure,DIABP,69.2,mmHg
+4,8,Screening,1,2024-10-14,Heart Rate,HR,75.2,beats/min
+4,8,Screening,1,2024-10-14,Temperature,TEMP,35.4,C
+4,8,Screening,1,2024-10-14,Weight,WEIGHT,65.9,kg
+4,8,Screening,1,2024-10-14,Height,HEIGHT,177.9,cm
+4,8,Baseline,2,2024-10-22,Systolic Blood Pressure,SYSBP,96.1,mmHg
+4,8,Baseline,2,2024-10-22,Diastolic Blood Pressure,DIABP,71.8,mmHg
+4,8,Baseline,2,2024-10-22,Heart Rate,HR,81.4,beats/min
+4,8,Baseline,2,2024-10-22,Temperature,TEMP,36.8,C
+4,8,Baseline,2,2024-10-22,Weight,WEIGHT,66.8,kg
+4,8,Week 4,3,2024-11-18,Systolic Blood Pressure,SYSBP,111.5,mmHg
+4,8,Week 4,3,2024-11-18,Diastolic Blood Pressure,DIABP,65.6,mmHg
+4,8,Week 4,3,2024-11-18,Heart Rate,HR,67.0,beats/min
+4,8,Week 4,3,2024-11-18,Temperature,TEMP,36.6,C
+4,8,Week 4,3,2024-11-18,Weight,WEIGHT,68.9,kg
+4,8,Week 8,4,2024-12-16,Systolic Blood Pressure,SYSBP,88.5,mmHg
+4,8,Week 8,4,2024-12-16,Diastolic Blood Pressure,DIABP,68.2,mmHg
+4,8,Week 8,4,2024-12-16,Heart Rate,HR,69.0,beats/min
+4,8,Week 8,4,2024-12-16,Temperature,TEMP,36.7,C
+4,8,Week 8,4,2024-12-16,Weight,WEIGHT,69.0,kg
+4,8,Week 12,5,2025-01-13,Systolic Blood Pressure,SYSBP,121.1,mmHg
+4,8,Week 12,5,2025-01-13,Diastolic Blood Pressure,DIABP,61.9,mmHg
+4,8,Week 12,5,2025-01-13,Heart Rate,HR,84.5,beats/min
+4,8,Week 12,5,2025-01-13,Temperature,TEMP,36.7,C
+4,8,Week 12,5,2025-01-13,Weight,WEIGHT,67.8,kg
+4,8,Follow-up,6,2025-01-27,Systolic Blood Pressure,SYSBP,103.9,mmHg
+4,8,Follow-up,6,2025-01-27,Diastolic Blood Pressure,DIABP,61.5,mmHg
+4,8,Follow-up,6,2025-01-27,Heart Rate,HR,78.1,beats/min
+4,8,Follow-up,6,2025-01-27,Temperature,TEMP,36.2,C
+4,8,Follow-up,6,2025-01-27,Weight,WEIGHT,65.0,kg
+4,9,Screening,1,2024-09-21,Systolic Blood Pressure,SYSBP,104.0,mmHg
+4,9,Screening,1,2024-09-21,Diastolic Blood Pressure,DIABP,69.2,mmHg
+4,9,Screening,1,2024-09-21,Heart Rate,HR,68.7,beats/min
+4,9,Screening,1,2024-09-21,Temperature,TEMP,37.1,C
+4,9,Screening,1,2024-09-21,Weight,WEIGHT,70.4,kg
+4,9,Screening,1,2024-09-21,Height,HEIGHT,171.3,cm
+4,9,Baseline,2,2024-09-29,Systolic Blood Pressure,SYSBP,112.0,mmHg
+4,9,Baseline,2,2024-09-29,Diastolic Blood Pressure,DIABP,65.6,mmHg
+4,9,Baseline,2,2024-09-29,Heart Rate,HR,71.8,beats/min
+4,9,Baseline,2,2024-09-29,Temperature,TEMP,36.7,C
+4,9,Baseline,2,2024-09-29,Weight,WEIGHT,76.5,kg
+4,9,Week 4,3,2024-10-26,Systolic Blood Pressure,SYSBP,116.8,mmHg
+4,9,Week 4,3,2024-10-26,Diastolic Blood Pressure,DIABP,71.6,mmHg
+4,9,Week 4,3,2024-10-26,Heart Rate,HR,75.4,beats/min
+4,9,Week 4,3,2024-10-26,Temperature,TEMP,34.8,C
+4,9,Week 4,3,2024-10-26,Weight,WEIGHT,73.9,kg
+4,9,Week 8,4,2024-11-23,Systolic Blood Pressure,SYSBP,105.6,mmHg
+4,9,Week 8,4,2024-11-23,Diastolic Blood Pressure,DIABP,65.7,mmHg
+4,9,Week 8,4,2024-11-23,Heart Rate,HR,71.2,beats/min
+4,9,Week 8,4,2024-11-23,Temperature,TEMP,37.0,C
+4,9,Week 8,4,2024-11-23,Weight,WEIGHT,72.0,kg
+4,9,Week 12,5,2024-12-21,Systolic Blood Pressure,SYSBP,111.7,mmHg
+4,9,Week 12,5,2024-12-21,Diastolic Blood Pressure,DIABP,70.7,mmHg
+4,9,Week 12,5,2024-12-21,Heart Rate,HR,77.4,beats/min
+4,9,Week 12,5,2024-12-21,Temperature,TEMP,36.8,C
+4,9,Week 12,5,2024-12-21,Weight,WEIGHT,76.1,kg
+4,10,Screening,1,2024-09-11,Systolic Blood Pressure,SYSBP,96.7,mmHg
+4,10,Screening,1,2024-09-11,Diastolic Blood Pressure,DIABP,77.8,mmHg
+4,10,Screening,1,2024-09-11,Heart Rate,HR,59.2,beats/min
+4,10,Screening,1,2024-09-11,Temperature,TEMP,35.9,C
+4,10,Screening,1,2024-09-11,Weight,WEIGHT,49.9,kg
+4,10,Screening,1,2024-09-11,Height,HEIGHT,175.9,cm
+4,10,Baseline,2,2024-09-19,Systolic Blood Pressure,SYSBP,117.3,mmHg
+4,10,Baseline,2,2024-09-19,Diastolic Blood Pressure,DIABP,70.4,mmHg
+4,10,Baseline,2,2024-09-19,Heart Rate,HR,71.5,beats/min
+4,10,Baseline,2,2024-09-19,Temperature,TEMP,35.7,C
+4,10,Baseline,2,2024-09-19,Weight,WEIGHT,53.5,kg
+4,10,Week 4,3,2024-10-16,Systolic Blood Pressure,SYSBP,92.5,mmHg
+4,10,Week 4,3,2024-10-16,Diastolic Blood Pressure,DIABP,76.5,mmHg
+4,10,Week 4,3,2024-10-16,Heart Rate,HR,69.2,beats/min
+4,10,Week 4,3,2024-10-16,Temperature,TEMP,36.9,C
+4,10,Week 4,3,2024-10-16,Weight,WEIGHT,53.1,kg
+4,10,Week 8,4,2024-11-13,Systolic Blood Pressure,SYSBP,115.0,mmHg
+4,10,Week 8,4,2024-11-13,Diastolic Blood Pressure,DIABP,64.1,mmHg
+4,10,Week 8,4,2024-11-13,Heart Rate,HR,72.5,beats/min
+4,10,Week 8,4,2024-11-13,Temperature,TEMP,36.7,C
+4,10,Week 8,4,2024-11-13,Weight,WEIGHT,49.3,kg
+4,10,Week 12,5,2024-12-11,Systolic Blood Pressure,SYSBP,124.6,mmHg
+4,10,Week 12,5,2024-12-11,Diastolic Blood Pressure,DIABP,70.5,mmHg
+4,10,Week 12,5,2024-12-11,Heart Rate,HR,70.4,beats/min
+4,10,Week 12,5,2024-12-11,Temperature,TEMP,36.6,C
+4,10,Week 12,5,2024-12-11,Weight,WEIGHT,52.9,kg
+4,10,Follow-up,6,2024-12-25,Systolic Blood Pressure,SYSBP,98.0,mmHg
+4,10,Follow-up,6,2024-12-25,Diastolic Blood Pressure,DIABP,72.5,mmHg
+4,10,Follow-up,6,2024-12-25,Heart Rate,HR,71.3,beats/min
+4,10,Follow-up,6,2024-12-25,Temperature,TEMP,36.4,C
+4,10,Follow-up,6,2024-12-25,Weight,WEIGHT,52.1,kg
+4,11,Screening,1,2024-10-03,Systolic Blood Pressure,SYSBP,136.5,mmHg
+4,11,Screening,1,2024-10-03,Diastolic Blood Pressure,DIABP,64.5,mmHg
+4,11,Screening,1,2024-10-03,Heart Rate,HR,67.1,beats/min
+4,11,Screening,1,2024-10-03,Temperature,TEMP,36.3,C
+4,11,Screening,1,2024-10-03,Weight,WEIGHT,74.2,kg
+4,11,Screening,1,2024-10-03,Height,HEIGHT,181.3,cm
+4,11,Baseline,2,2024-10-11,Systolic Blood Pressure,SYSBP,99.2,mmHg
+4,11,Baseline,2,2024-10-11,Diastolic Blood Pressure,DIABP,71.3,mmHg
+4,11,Baseline,2,2024-10-11,Heart Rate,HR,75.8,beats/min
+4,11,Baseline,2,2024-10-11,Temperature,TEMP,36.0,C
+4,11,Baseline,2,2024-10-11,Weight,WEIGHT,76.3,kg
+4,11,Week 4,3,2024-11-07,Systolic Blood Pressure,SYSBP,101.5,mmHg
+4,11,Week 4,3,2024-11-07,Diastolic Blood Pressure,DIABP,73.7,mmHg
+4,11,Week 4,3,2024-11-07,Heart Rate,HR,74.7,beats/min
+4,11,Week 4,3,2024-11-07,Temperature,TEMP,36.1,C
+4,11,Week 4,3,2024-11-07,Weight,WEIGHT,73.9,kg
+4,11,Week 8,4,2024-12-05,Systolic Blood Pressure,SYSBP,94.1,mmHg
+4,11,Week 8,4,2024-12-05,Diastolic Blood Pressure,DIABP,76.1,mmHg
+4,11,Week 8,4,2024-12-05,Heart Rate,HR,68.1,beats/min
+4,11,Week 8,4,2024-12-05,Temperature,TEMP,36.7,C
+4,11,Week 8,4,2024-12-05,Weight,WEIGHT,73.7,kg
+4,11,Week 12,5,2025-01-02,Systolic Blood Pressure,SYSBP,105.5,mmHg
+4,11,Week 12,5,2025-01-02,Diastolic Blood Pressure,DIABP,67.2,mmHg
+4,11,Week 12,5,2025-01-02,Heart Rate,HR,74.0,beats/min
+4,11,Week 12,5,2025-01-02,Temperature,TEMP,36.6,C
+4,11,Week 12,5,2025-01-02,Weight,WEIGHT,73.6,kg
+4,12,Screening,1,2024-05-26,Systolic Blood Pressure,SYSBP,96.0,mmHg
+4,12,Screening,1,2024-05-26,Diastolic Blood Pressure,DIABP,72.0,mmHg
+4,12,Screening,1,2024-05-26,Heart Rate,HR,71.6,beats/min
+4,12,Screening,1,2024-05-26,Temperature,TEMP,37.3,C
+4,12,Screening,1,2024-05-26,Weight,WEIGHT,71.3,kg
+4,12,Screening,1,2024-05-26,Height,HEIGHT,180.0,cm
+4,12,Baseline,2,2024-06-03,Systolic Blood Pressure,SYSBP,100.5,mmHg
+4,12,Baseline,2,2024-06-03,Diastolic Blood Pressure,DIABP,71.4,mmHg
+4,12,Baseline,2,2024-06-03,Heart Rate,HR,67.3,beats/min
+4,12,Baseline,2,2024-06-03,Temperature,TEMP,36.5,C
+4,12,Baseline,2,2024-06-03,Weight,WEIGHT,71.3,kg
+4,12,Week 4,3,2024-06-30,Systolic Blood Pressure,SYSBP,105.2,mmHg
+4,12,Week 4,3,2024-06-30,Diastolic Blood Pressure,DIABP,69.1,mmHg
+4,12,Week 4,3,2024-06-30,Heart Rate,HR,67.5,beats/min
+4,12,Week 4,3,2024-06-30,Temperature,TEMP,36.2,C
+4,12,Week 4,3,2024-06-30,Weight,WEIGHT,69.8,kg
+4,12,Week 8,4,2024-07-28,Systolic Blood Pressure,SYSBP,93.7,mmHg
+4,12,Week 8,4,2024-07-28,Diastolic Blood Pressure,DIABP,70.8,mmHg
+4,12,Week 8,4,2024-07-28,Heart Rate,HR,68.4,beats/min
+4,12,Week 8,4,2024-07-28,Temperature,TEMP,36.4,C
+4,12,Week 8,4,2024-07-28,Weight,WEIGHT,69.9,kg
+4,12,Week 12,5,2024-08-25,Systolic Blood Pressure,SYSBP,114.1,mmHg
+4,12,Week 12,5,2024-08-25,Diastolic Blood Pressure,DIABP,77.3,mmHg
+4,12,Week 12,5,2024-08-25,Heart Rate,HR,73.2,beats/min
+4,12,Week 12,5,2024-08-25,Temperature,TEMP,36.1,C
+4,12,Week 12,5,2024-08-25,Weight,WEIGHT,70.0,kg
+4,12,Follow-up,6,2024-09-08,Systolic Blood Pressure,SYSBP,120.8,mmHg
+4,12,Follow-up,6,2024-09-08,Diastolic Blood Pressure,DIABP,67.0,mmHg
+4,12,Follow-up,6,2024-09-08,Heart Rate,HR,80.7,beats/min
+4,12,Follow-up,6,2024-09-08,Temperature,TEMP,35.8,C
+4,12,Follow-up,6,2024-09-08,Weight,WEIGHT,72.3,kg
+4,13,Screening,1,2024-06-15,Systolic Blood Pressure,SYSBP,113.2,mmHg
+4,13,Screening,1,2024-06-15,Diastolic Blood Pressure,DIABP,67.2,mmHg
+4,13,Screening,1,2024-06-15,Heart Rate,HR,73.6,beats/min
+4,13,Screening,1,2024-06-15,Temperature,TEMP,35.5,C
+4,13,Screening,1,2024-06-15,Weight,WEIGHT,51.8,kg
+4,13,Screening,1,2024-06-15,Height,HEIGHT,179.9,cm
+4,13,Baseline,2,2024-06-23,Systolic Blood Pressure,SYSBP,121.6,mmHg
+4,13,Baseline,2,2024-06-23,Diastolic Blood Pressure,DIABP,66.9,mmHg
+4,13,Baseline,2,2024-06-23,Heart Rate,HR,71.5,beats/min
+4,13,Baseline,2,2024-06-23,Temperature,TEMP,35.8,C
+4,13,Baseline,2,2024-06-23,Weight,WEIGHT,53.6,kg
+4,13,Week 4,3,2024-07-20,Systolic Blood Pressure,SYSBP,124.5,mmHg
+4,13,Week 4,3,2024-07-20,Diastolic Blood Pressure,DIABP,76.2,mmHg
+4,13,Week 4,3,2024-07-20,Heart Rate,HR,74.9,beats/min
+4,13,Week 4,3,2024-07-20,Temperature,TEMP,36.9,C
+4,13,Week 4,3,2024-07-20,Weight,WEIGHT,53.2,kg
+4,13,Week 8,4,2024-08-17,Systolic Blood Pressure,SYSBP,105.5,mmHg
+4,13,Week 8,4,2024-08-17,Diastolic Blood Pressure,DIABP,71.9,mmHg
+4,13,Week 8,4,2024-08-17,Heart Rate,HR,71.4,beats/min
+4,13,Week 8,4,2024-08-17,Temperature,TEMP,36.3,C
+4,13,Week 8,4,2024-08-17,Weight,WEIGHT,53.0,kg
+4,13,Week 12,5,2024-09-14,Systolic Blood Pressure,SYSBP,99.9,mmHg
+4,13,Week 12,5,2024-09-14,Diastolic Blood Pressure,DIABP,67.4,mmHg
+4,13,Week 12,5,2024-09-14,Heart Rate,HR,66.9,beats/min
+4,13,Week 12,5,2024-09-14,Temperature,TEMP,36.7,C
+4,13,Week 12,5,2024-09-14,Weight,WEIGHT,51.8,kg
+4,13,Follow-up,6,2024-09-28,Systolic Blood Pressure,SYSBP,130.8,mmHg
+4,13,Follow-up,6,2024-09-28,Diastolic Blood Pressure,DIABP,71.1,mmHg
+4,13,Follow-up,6,2024-09-28,Heart Rate,HR,75.0,beats/min
+4,13,Follow-up,6,2024-09-28,Temperature,TEMP,36.1,C
+4,13,Follow-up,6,2024-09-28,Weight,WEIGHT,55.0,kg
+4,14,Screening,1,2024-06-03,Systolic Blood Pressure,SYSBP,123.8,mmHg
+4,14,Screening,1,2024-06-03,Diastolic Blood Pressure,DIABP,74.3,mmHg
+4,14,Screening,1,2024-06-03,Heart Rate,HR,81.3,beats/min
+4,14,Screening,1,2024-06-03,Temperature,TEMP,36.6,C
+4,14,Screening,1,2024-06-03,Weight,WEIGHT,70.0,kg
+4,14,Screening,1,2024-06-03,Height,HEIGHT,166.3,cm
+4,14,Baseline,2,2024-06-11,Systolic Blood Pressure,SYSBP,101.7,mmHg
+4,14,Baseline,2,2024-06-11,Diastolic Blood Pressure,DIABP,74.2,mmHg
+4,14,Baseline,2,2024-06-11,Heart Rate,HR,79.9,beats/min
+4,14,Baseline,2,2024-06-11,Temperature,TEMP,37.0,C
+4,14,Baseline,2,2024-06-11,Weight,WEIGHT,67.6,kg
+4,14,Week 4,3,2024-07-08,Systolic Blood Pressure,SYSBP,101.2,mmHg
+4,14,Week 4,3,2024-07-08,Diastolic Blood Pressure,DIABP,69.3,mmHg
+4,14,Week 4,3,2024-07-08,Heart Rate,HR,83.5,beats/min
+4,14,Week 4,3,2024-07-08,Temperature,TEMP,36.7,C
+4,14,Week 4,3,2024-07-08,Weight,WEIGHT,66.4,kg
+4,14,Week 8,4,2024-08-05,Systolic Blood Pressure,SYSBP,108.0,mmHg
+4,14,Week 8,4,2024-08-05,Diastolic Blood Pressure,DIABP,66.4,mmHg
+4,14,Week 8,4,2024-08-05,Heart Rate,HR,71.1,beats/min
+4,14,Week 8,4,2024-08-05,Temperature,TEMP,37.0,C
+4,14,Week 8,4,2024-08-05,Weight,WEIGHT,68.8,kg
+4,14,Week 12,5,2024-09-02,Systolic Blood Pressure,SYSBP,119.4,mmHg
+4,14,Week 12,5,2024-09-02,Diastolic Blood Pressure,DIABP,71.7,mmHg
+4,14,Week 12,5,2024-09-02,Heart Rate,HR,69.5,beats/min
+4,14,Week 12,5,2024-09-02,Temperature,TEMP,36.7,C
+4,14,Week 12,5,2024-09-02,Weight,WEIGHT,68.7,kg
+4,14,Follow-up,6,2024-09-16,Systolic Blood Pressure,SYSBP,112.3,mmHg
+4,14,Follow-up,6,2024-09-16,Diastolic Blood Pressure,DIABP,67.3,mmHg
+4,14,Follow-up,6,2024-09-16,Heart Rate,HR,69.1,beats/min
+4,14,Follow-up,6,2024-09-16,Temperature,TEMP,35.1,C
+4,14,Follow-up,6,2024-09-16,Weight,WEIGHT,72.1,kg
+4,15,Screening,1,2024-06-22,Systolic Blood Pressure,SYSBP,125.0,mmHg
+4,15,Screening,1,2024-06-22,Diastolic Blood Pressure,DIABP,63.0,mmHg
+4,15,Screening,1,2024-06-22,Heart Rate,HR,80.8,beats/min
+4,15,Screening,1,2024-06-22,Temperature,TEMP,35.9,C
+4,15,Screening,1,2024-06-22,Weight,WEIGHT,68.7,kg
+4,15,Screening,1,2024-06-22,Height,HEIGHT,184.9,cm
+4,15,Baseline,2,2024-06-30,Systolic Blood Pressure,SYSBP,105.0,mmHg
+4,15,Baseline,2,2024-06-30,Diastolic Blood Pressure,DIABP,65.3,mmHg
+4,15,Baseline,2,2024-06-30,Heart Rate,HR,69.0,beats/min
+4,15,Baseline,2,2024-06-30,Temperature,TEMP,35.7,C
+4,15,Baseline,2,2024-06-30,Weight,WEIGHT,65.9,kg
+4,15,Week 4,3,2024-07-27,Systolic Blood Pressure,SYSBP,126.4,mmHg
+4,15,Week 4,3,2024-07-27,Diastolic Blood Pressure,DIABP,68.4,mmHg
+4,15,Week 4,3,2024-07-27,Heart Rate,HR,73.8,beats/min
+4,15,Week 4,3,2024-07-27,Temperature,TEMP,37.4,C
+4,15,Week 4,3,2024-07-27,Weight,WEIGHT,61.8,kg
+4,15,Week 8,4,2024-08-24,Systolic Blood Pressure,SYSBP,123.9,mmHg
+4,15,Week 8,4,2024-08-24,Diastolic Blood Pressure,DIABP,78.9,mmHg
+4,15,Week 8,4,2024-08-24,Heart Rate,HR,64.1,beats/min
+4,15,Week 8,4,2024-08-24,Temperature,TEMP,35.6,C
+4,15,Week 8,4,2024-08-24,Weight,WEIGHT,66.6,kg
+4,15,Week 12,5,2024-09-21,Systolic Blood Pressure,SYSBP,107.6,mmHg
+4,15,Week 12,5,2024-09-21,Diastolic Blood Pressure,DIABP,65.4,mmHg
+4,15,Week 12,5,2024-09-21,Heart Rate,HR,71.8,beats/min
+4,15,Week 12,5,2024-09-21,Temperature,TEMP,36.1,C
+4,15,Week 12,5,2024-09-21,Weight,WEIGHT,65.3,kg
+4,15,Follow-up,6,2024-10-05,Systolic Blood Pressure,SYSBP,112.9,mmHg
+4,15,Follow-up,6,2024-10-05,Diastolic Blood Pressure,DIABP,71.6,mmHg
+4,15,Follow-up,6,2024-10-05,Heart Rate,HR,72.3,beats/min
+4,15,Follow-up,6,2024-10-05,Temperature,TEMP,37.0,C
+4,15,Follow-up,6,2024-10-05,Weight,WEIGHT,65.2,kg
+4,16,Screening,1,2024-06-19,Systolic Blood Pressure,SYSBP,99.2,mmHg
+4,16,Screening,1,2024-06-19,Diastolic Blood Pressure,DIABP,62.5,mmHg
+4,16,Screening,1,2024-06-19,Heart Rate,HR,70.7,beats/min
+4,16,Screening,1,2024-06-19,Temperature,TEMP,36.4,C
+4,16,Screening,1,2024-06-19,Weight,WEIGHT,81.4,kg
+4,16,Screening,1,2024-06-19,Height,HEIGHT,167.1,cm
+4,16,Baseline,2,2024-06-27,Systolic Blood Pressure,SYSBP,101.7,mmHg
+4,16,Baseline,2,2024-06-27,Diastolic Blood Pressure,DIABP,68.6,mmHg
+4,16,Baseline,2,2024-06-27,Heart Rate,HR,78.6,beats/min
+4,16,Baseline,2,2024-06-27,Temperature,TEMP,37.1,C
+4,16,Baseline,2,2024-06-27,Weight,WEIGHT,84.4,kg
+4,16,Week 4,3,2024-07-24,Systolic Blood Pressure,SYSBP,117.6,mmHg
+4,16,Week 4,3,2024-07-24,Diastolic Blood Pressure,DIABP,67.8,mmHg
+4,16,Week 4,3,2024-07-24,Heart Rate,HR,82.3,beats/min
+4,16,Week 4,3,2024-07-24,Temperature,TEMP,36.9,C
+4,16,Week 4,3,2024-07-24,Weight,WEIGHT,85.5,kg
+4,16,Week 8,4,2024-08-21,Systolic Blood Pressure,SYSBP,111.1,mmHg
+4,16,Week 8,4,2024-08-21,Diastolic Blood Pressure,DIABP,68.3,mmHg
+4,16,Week 8,4,2024-08-21,Heart Rate,HR,64.2,beats/min
+4,16,Week 8,4,2024-08-21,Temperature,TEMP,36.4,C
+4,16,Week 8,4,2024-08-21,Weight,WEIGHT,82.0,kg
+4,16,Week 12,5,2024-09-18,Systolic Blood Pressure,SYSBP,100.9,mmHg
+4,16,Week 12,5,2024-09-18,Diastolic Blood Pressure,DIABP,71.5,mmHg
+4,16,Week 12,5,2024-09-18,Heart Rate,HR,80.7,beats/min
+4,16,Week 12,5,2024-09-18,Temperature,TEMP,36.7,C
+4,16,Week 12,5,2024-09-18,Weight,WEIGHT,85.6,kg
+4,17,Screening,1,2024-05-28,Systolic Blood Pressure,SYSBP,107.3,mmHg
+4,17,Screening,1,2024-05-28,Diastolic Blood Pressure,DIABP,78.8,mmHg
+4,17,Screening,1,2024-05-28,Heart Rate,HR,66.7,beats/min
+4,17,Screening,1,2024-05-28,Temperature,TEMP,36.4,C
+4,17,Screening,1,2024-05-28,Weight,WEIGHT,56.3,kg
+4,17,Screening,1,2024-05-28,Height,HEIGHT,167.0,cm
+4,17,Baseline,2,2024-06-05,Systolic Blood Pressure,SYSBP,113.0,mmHg
+4,17,Baseline,2,2024-06-05,Diastolic Blood Pressure,DIABP,67.0,mmHg
+4,17,Baseline,2,2024-06-05,Heart Rate,HR,68.9,beats/min
+4,17,Baseline,2,2024-06-05,Temperature,TEMP,36.6,C
+4,17,Baseline,2,2024-06-05,Weight,WEIGHT,56.8,kg
+4,17,Week 4,3,2024-07-02,Systolic Blood Pressure,SYSBP,109.6,mmHg
+4,17,Week 4,3,2024-07-02,Diastolic Blood Pressure,DIABP,81.1,mmHg
+4,17,Week 4,3,2024-07-02,Heart Rate,HR,64.5,beats/min
+4,17,Week 4,3,2024-07-02,Temperature,TEMP,36.9,C
+4,17,Week 4,3,2024-07-02,Weight,WEIGHT,58.1,kg
+4,17,Week 8,4,2024-07-30,Systolic Blood Pressure,SYSBP,98.8,mmHg
+4,17,Week 8,4,2024-07-30,Diastolic Blood Pressure,DIABP,66.6,mmHg
+4,17,Week 8,4,2024-07-30,Heart Rate,HR,64.3,beats/min
+4,17,Week 8,4,2024-07-30,Temperature,TEMP,35.9,C
+4,17,Week 8,4,2024-07-30,Weight,WEIGHT,53.1,kg
+4,17,Week 12,5,2024-08-27,Systolic Blood Pressure,SYSBP,98.8,mmHg
+4,17,Week 12,5,2024-08-27,Diastolic Blood Pressure,DIABP,63.8,mmHg
+4,17,Week 12,5,2024-08-27,Heart Rate,HR,64.8,beats/min
+4,17,Week 12,5,2024-08-27,Temperature,TEMP,36.5,C
+4,17,Week 12,5,2024-08-27,Weight,WEIGHT,56.9,kg
+4,17,Follow-up,6,2024-09-10,Systolic Blood Pressure,SYSBP,121.8,mmHg
+4,17,Follow-up,6,2024-09-10,Diastolic Blood Pressure,DIABP,54.1,mmHg
+4,17,Follow-up,6,2024-09-10,Heart Rate,HR,83.0,beats/min
+4,17,Follow-up,6,2024-09-10,Temperature,TEMP,36.0,C
+4,17,Follow-up,6,2024-09-10,Weight,WEIGHT,56.2,kg
+4,18,Screening,1,2024-06-17,Systolic Blood Pressure,SYSBP,107.7,mmHg
+4,18,Screening,1,2024-06-17,Diastolic Blood Pressure,DIABP,72.9,mmHg
+4,18,Screening,1,2024-06-17,Heart Rate,HR,61.4,beats/min
+4,18,Screening,1,2024-06-17,Temperature,TEMP,36.3,C
+4,18,Screening,1,2024-06-17,Weight,WEIGHT,37.2,kg
+4,18,Screening,1,2024-06-17,Height,HEIGHT,165.4,cm
+4,18,Baseline,2,2024-06-25,Systolic Blood Pressure,SYSBP,104.0,mmHg
+4,18,Baseline,2,2024-06-25,Diastolic Blood Pressure,DIABP,68.0,mmHg
+4,18,Baseline,2,2024-06-25,Heart Rate,HR,64.6,beats/min
+4,18,Baseline,2,2024-06-25,Temperature,TEMP,36.7,C
+4,18,Baseline,2,2024-06-25,Weight,WEIGHT,36.7,kg
+4,18,Week 4,3,2024-07-22,Systolic Blood Pressure,SYSBP,107.5,mmHg
+4,18,Week 4,3,2024-07-22,Diastolic Blood Pressure,DIABP,77.1,mmHg
+4,18,Week 4,3,2024-07-22,Heart Rate,HR,73.0,beats/min
+4,18,Week 4,3,2024-07-22,Temperature,TEMP,36.3,C
+4,18,Week 4,3,2024-07-22,Weight,WEIGHT,42.2,kg
+4,18,Week 8,4,2024-08-19,Systolic Blood Pressure,SYSBP,117.3,mmHg
+4,18,Week 8,4,2024-08-19,Diastolic Blood Pressure,DIABP,82.1,mmHg
+4,18,Week 8,4,2024-08-19,Heart Rate,HR,71.3,beats/min
+4,18,Week 8,4,2024-08-19,Temperature,TEMP,36.6,C
+4,18,Week 8,4,2024-08-19,Weight,WEIGHT,38.3,kg
+4,18,Week 12,5,2024-09-16,Systolic Blood Pressure,SYSBP,115.9,mmHg
+4,18,Week 12,5,2024-09-16,Diastolic Blood Pressure,DIABP,63.9,mmHg
+4,18,Week 12,5,2024-09-16,Heart Rate,HR,74.2,beats/min
+4,18,Week 12,5,2024-09-16,Temperature,TEMP,35.2,C
+4,18,Week 12,5,2024-09-16,Weight,WEIGHT,41.6,kg
+4,18,Follow-up,6,2024-09-30,Systolic Blood Pressure,SYSBP,112.7,mmHg
+4,18,Follow-up,6,2024-09-30,Diastolic Blood Pressure,DIABP,65.4,mmHg
+4,18,Follow-up,6,2024-09-30,Heart Rate,HR,79.1,beats/min
+4,18,Follow-up,6,2024-09-30,Temperature,TEMP,35.7,C
+4,18,Follow-up,6,2024-09-30,Weight,WEIGHT,34.0,kg
+4,19,Screening,1,2024-06-17,Systolic Blood Pressure,SYSBP,110.7,mmHg
+4,19,Screening,1,2024-06-17,Diastolic Blood Pressure,DIABP,64.5,mmHg
+4,19,Screening,1,2024-06-17,Heart Rate,HR,92.1,beats/min
+4,19,Screening,1,2024-06-17,Temperature,TEMP,36.4,C
+4,19,Screening,1,2024-06-17,Weight,WEIGHT,50.4,kg
+4,19,Screening,1,2024-06-17,Height,HEIGHT,174.3,cm
+4,19,Baseline,2,2024-06-25,Systolic Blood Pressure,SYSBP,107.9,mmHg
+4,19,Baseline,2,2024-06-25,Diastolic Blood Pressure,DIABP,77.6,mmHg
+4,19,Baseline,2,2024-06-25,Heart Rate,HR,88.3,beats/min
+4,19,Baseline,2,2024-06-25,Temperature,TEMP,36.6,C
+4,19,Baseline,2,2024-06-25,Weight,WEIGHT,50.5,kg
+4,19,Week 4,3,2024-07-22,Systolic Blood Pressure,SYSBP,125.3,mmHg
+4,19,Week 4,3,2024-07-22,Diastolic Blood Pressure,DIABP,69.2,mmHg
+4,19,Week 4,3,2024-07-22,Heart Rate,HR,71.3,beats/min
+4,19,Week 4,3,2024-07-22,Temperature,TEMP,36.2,C
+4,19,Week 4,3,2024-07-22,Weight,WEIGHT,53.5,kg
+4,19,Week 8,4,2024-08-19,Systolic Blood Pressure,SYSBP,118.0,mmHg
+4,19,Week 8,4,2024-08-19,Diastolic Blood Pressure,DIABP,73.6,mmHg
+4,19,Week 8,4,2024-08-19,Heart Rate,HR,84.1,beats/min
+4,19,Week 8,4,2024-08-19,Temperature,TEMP,36.8,C
+4,19,Week 8,4,2024-08-19,Weight,WEIGHT,51.4,kg
+4,19,Week 12,5,2024-09-16,Systolic Blood Pressure,SYSBP,104.6,mmHg
+4,19,Week 12,5,2024-09-16,Diastolic Blood Pressure,DIABP,72.9,mmHg
+4,19,Week 12,5,2024-09-16,Heart Rate,HR,58.6,beats/min
+4,19,Week 12,5,2024-09-16,Temperature,TEMP,36.5,C
+4,19,Week 12,5,2024-09-16,Weight,WEIGHT,45.3,kg
+4,20,Screening,1,2024-07-10,Systolic Blood Pressure,SYSBP,116.8,mmHg
+4,20,Screening,1,2024-07-10,Diastolic Blood Pressure,DIABP,76.8,mmHg
+4,20,Screening,1,2024-07-10,Heart Rate,HR,60.9,beats/min
+4,20,Screening,1,2024-07-10,Temperature,TEMP,36.4,C
+4,20,Screening,1,2024-07-10,Weight,WEIGHT,69.8,kg
+4,20,Screening,1,2024-07-10,Height,HEIGHT,174.8,cm
+4,20,Baseline,2,2024-07-18,Systolic Blood Pressure,SYSBP,108.4,mmHg
+4,20,Baseline,2,2024-07-18,Diastolic Blood Pressure,DIABP,62.4,mmHg
+4,20,Baseline,2,2024-07-18,Heart Rate,HR,75.5,beats/min
+4,20,Baseline,2,2024-07-18,Temperature,TEMP,37.1,C
+4,20,Baseline,2,2024-07-18,Weight,WEIGHT,75.7,kg
+4,20,Week 4,3,2024-08-14,Systolic Blood Pressure,SYSBP,121.9,mmHg
+4,20,Week 4,3,2024-08-14,Diastolic Blood Pressure,DIABP,75.9,mmHg
+4,20,Week 4,3,2024-08-14,Heart Rate,HR,78.7,beats/min
+4,20,Week 4,3,2024-08-14,Temperature,TEMP,36.4,C
+4,20,Week 4,3,2024-08-14,Weight,WEIGHT,74.2,kg
+4,20,Week 8,4,2024-09-11,Systolic Blood Pressure,SYSBP,99.7,mmHg
+4,20,Week 8,4,2024-09-11,Diastolic Blood Pressure,DIABP,75.5,mmHg
+4,20,Week 8,4,2024-09-11,Heart Rate,HR,71.3,beats/min
+4,20,Week 8,4,2024-09-11,Temperature,TEMP,37.2,C
+4,20,Week 8,4,2024-09-11,Weight,WEIGHT,71.5,kg
+4,20,Week 12,5,2024-10-09,Systolic Blood Pressure,SYSBP,107.5,mmHg
+4,20,Week 12,5,2024-10-09,Diastolic Blood Pressure,DIABP,67.5,mmHg
+4,20,Week 12,5,2024-10-09,Heart Rate,HR,59.2,beats/min
+4,20,Week 12,5,2024-10-09,Temperature,TEMP,36.4,C
+4,20,Week 12,5,2024-10-09,Weight,WEIGHT,70.8,kg
+4,20,Follow-up,6,2024-10-23,Systolic Blood Pressure,SYSBP,111.7,mmHg
+4,20,Follow-up,6,2024-10-23,Diastolic Blood Pressure,DIABP,66.4,mmHg
+4,20,Follow-up,6,2024-10-23,Heart Rate,HR,65.4,beats/min
+4,20,Follow-up,6,2024-10-23,Temperature,TEMP,36.7,C
+4,20,Follow-up,6,2024-10-23,Weight,WEIGHT,69.9,kg
+5,1,Screening,1,2024-09-01,Systolic Blood Pressure,SYSBP,116.1,mmHg
+5,1,Screening,1,2024-09-01,Diastolic Blood Pressure,DIABP,72.4,mmHg
+5,1,Screening,1,2024-09-01,Heart Rate,HR,75.6,beats/min
+5,1,Screening,1,2024-09-01,Temperature,TEMP,36.7,C
+5,1,Screening,1,2024-09-01,Weight,WEIGHT,68.0,kg
+5,1,Screening,1,2024-09-01,Height,HEIGHT,173.6,cm
+5,1,Baseline,2,2024-09-09,Systolic Blood Pressure,SYSBP,103.0,mmHg
+5,1,Baseline,2,2024-09-09,Diastolic Blood Pressure,DIABP,73.6,mmHg
+5,1,Baseline,2,2024-09-09,Heart Rate,HR,61.9,beats/min
+5,1,Baseline,2,2024-09-09,Temperature,TEMP,36.3,C
+5,1,Baseline,2,2024-09-09,Weight,WEIGHT,72.3,kg
+5,1,Week 4,3,2024-10-06,Systolic Blood Pressure,SYSBP,108.0,mmHg
+5,1,Week 4,3,2024-10-06,Diastolic Blood Pressure,DIABP,80.8,mmHg
+5,1,Week 4,3,2024-10-06,Heart Rate,HR,75.7,beats/min
+5,1,Week 4,3,2024-10-06,Temperature,TEMP,36.8,C
+5,1,Week 4,3,2024-10-06,Weight,WEIGHT,67.8,kg
+5,1,Week 8,4,2024-11-03,Systolic Blood Pressure,SYSBP,101.4,mmHg
+5,1,Week 8,4,2024-11-03,Diastolic Blood Pressure,DIABP,76.7,mmHg
+5,1,Week 8,4,2024-11-03,Heart Rate,HR,77.3,beats/min
+5,1,Week 8,4,2024-11-03,Temperature,TEMP,36.1,C
+5,1,Week 8,4,2024-11-03,Weight,WEIGHT,69.9,kg
+5,1,Week 12,5,2024-12-01,Systolic Blood Pressure,SYSBP,118.6,mmHg
+5,1,Week 12,5,2024-12-01,Diastolic Blood Pressure,DIABP,65.4,mmHg
+5,1,Week 12,5,2024-12-01,Heart Rate,HR,73.4,beats/min
+5,1,Week 12,5,2024-12-01,Temperature,TEMP,36.4,C
+5,1,Week 12,5,2024-12-01,Weight,WEIGHT,72.2,kg
+5,1,Follow-up,6,2024-12-15,Systolic Blood Pressure,SYSBP,110.2,mmHg
+5,1,Follow-up,6,2024-12-15,Diastolic Blood Pressure,DIABP,66.7,mmHg
+5,1,Follow-up,6,2024-12-15,Heart Rate,HR,70.8,beats/min
+5,1,Follow-up,6,2024-12-15,Temperature,TEMP,35.1,C
+5,1,Follow-up,6,2024-12-15,Weight,WEIGHT,72.5,kg
+5,2,Screening,1,2024-07-27,Systolic Blood Pressure,SYSBP,107.1,mmHg
+5,2,Screening,1,2024-07-27,Diastolic Blood Pressure,DIABP,57.5,mmHg
+5,2,Screening,1,2024-07-27,Heart Rate,HR,75.7,beats/min
+5,2,Screening,1,2024-07-27,Temperature,TEMP,36.3,C
+5,2,Screening,1,2024-07-27,Weight,WEIGHT,100.0,kg
+5,2,Screening,1,2024-07-27,Height,HEIGHT,179.7,cm
+5,2,Baseline,2,2024-08-04,Systolic Blood Pressure,SYSBP,99.7,mmHg
+5,2,Baseline,2,2024-08-04,Diastolic Blood Pressure,DIABP,75.5,mmHg
+5,2,Baseline,2,2024-08-04,Heart Rate,HR,54.3,beats/min
+5,2,Baseline,2,2024-08-04,Temperature,TEMP,35.7,C
+5,2,Baseline,2,2024-08-04,Weight,WEIGHT,102.1,kg
+5,2,Week 4,3,2024-08-31,Systolic Blood Pressure,SYSBP,102.4,mmHg
+5,2,Week 4,3,2024-08-31,Diastolic Blood Pressure,DIABP,77.5,mmHg
+5,2,Week 4,3,2024-08-31,Heart Rate,HR,82.1,beats/min
+5,2,Week 4,3,2024-08-31,Temperature,TEMP,37.3,C
+5,2,Week 4,3,2024-08-31,Weight,WEIGHT,104.3,kg
+5,2,Week 8,4,2024-09-28,Systolic Blood Pressure,SYSBP,119.4,mmHg
+5,2,Week 8,4,2024-09-28,Diastolic Blood Pressure,DIABP,73.0,mmHg
+5,2,Week 8,4,2024-09-28,Heart Rate,HR,73.5,beats/min
+5,2,Week 8,4,2024-09-28,Temperature,TEMP,36.2,C
+5,2,Week 8,4,2024-09-28,Weight,WEIGHT,103.6,kg
+5,2,Week 12,5,2024-10-26,Systolic Blood Pressure,SYSBP,106.8,mmHg
+5,2,Week 12,5,2024-10-26,Diastolic Blood Pressure,DIABP,65.9,mmHg
+5,2,Week 12,5,2024-10-26,Heart Rate,HR,67.2,beats/min
+5,2,Week 12,5,2024-10-26,Temperature,TEMP,37.2,C
+5,2,Week 12,5,2024-10-26,Weight,WEIGHT,104.7,kg
+5,3,Screening,1,2024-09-22,Systolic Blood Pressure,SYSBP,128.3,mmHg
+5,3,Screening,1,2024-09-22,Diastolic Blood Pressure,DIABP,68.8,mmHg
+5,3,Screening,1,2024-09-22,Heart Rate,HR,65.3,beats/min
+5,3,Screening,1,2024-09-22,Temperature,TEMP,36.0,C
+5,3,Screening,1,2024-09-22,Weight,WEIGHT,52.4,kg
+5,3,Screening,1,2024-09-22,Height,HEIGHT,162.2,cm
+5,3,Baseline,2,2024-09-30,Systolic Blood Pressure,SYSBP,114.2,mmHg
+5,3,Baseline,2,2024-09-30,Diastolic Blood Pressure,DIABP,71.1,mmHg
+5,3,Baseline,2,2024-09-30,Heart Rate,HR,88.9,beats/min
+5,3,Baseline,2,2024-09-30,Temperature,TEMP,36.7,C
+5,3,Baseline,2,2024-09-30,Weight,WEIGHT,48.8,kg
+5,3,Week 4,3,2024-10-27,Systolic Blood Pressure,SYSBP,129.3,mmHg
+5,3,Week 4,3,2024-10-27,Diastolic Blood Pressure,DIABP,74.6,mmHg
+5,3,Week 4,3,2024-10-27,Heart Rate,HR,64.7,beats/min
+5,3,Week 4,3,2024-10-27,Temperature,TEMP,36.0,C
+5,3,Week 4,3,2024-10-27,Weight,WEIGHT,49.8,kg
+5,3,Week 8,4,2024-11-24,Systolic Blood Pressure,SYSBP,102.9,mmHg
+5,3,Week 8,4,2024-11-24,Diastolic Blood Pressure,DIABP,78.5,mmHg
+5,3,Week 8,4,2024-11-24,Heart Rate,HR,66.2,beats/min
+5,3,Week 8,4,2024-11-24,Temperature,TEMP,37.1,C
+5,3,Week 8,4,2024-11-24,Weight,WEIGHT,49.9,kg
+5,3,Week 12,5,2024-12-22,Systolic Blood Pressure,SYSBP,130.1,mmHg
+5,3,Week 12,5,2024-12-22,Diastolic Blood Pressure,DIABP,66.6,mmHg
+5,3,Week 12,5,2024-12-22,Heart Rate,HR,64.2,beats/min
+5,3,Week 12,5,2024-12-22,Temperature,TEMP,36.5,C
+5,3,Week 12,5,2024-12-22,Weight,WEIGHT,48.2,kg
+5,3,Follow-up,6,2025-01-05,Systolic Blood Pressure,SYSBP,105.3,mmHg
+5,3,Follow-up,6,2025-01-05,Diastolic Blood Pressure,DIABP,62.3,mmHg
+5,3,Follow-up,6,2025-01-05,Heart Rate,HR,85.5,beats/min
+5,3,Follow-up,6,2025-01-05,Temperature,TEMP,36.6,C
+5,3,Follow-up,6,2025-01-05,Weight,WEIGHT,51.2,kg
+5,4,Screening,1,2024-07-29,Systolic Blood Pressure,SYSBP,114.6,mmHg
+5,4,Screening,1,2024-07-29,Diastolic Blood Pressure,DIABP,66.1,mmHg
+5,4,Screening,1,2024-07-29,Heart Rate,HR,87.4,beats/min
+5,4,Screening,1,2024-07-29,Temperature,TEMP,36.1,C
+5,4,Screening,1,2024-07-29,Weight,WEIGHT,55.7,kg
+5,4,Screening,1,2024-07-29,Height,HEIGHT,156.1,cm
+5,4,Baseline,2,2024-08-06,Systolic Blood Pressure,SYSBP,117.0,mmHg
+5,4,Baseline,2,2024-08-06,Diastolic Blood Pressure,DIABP,68.3,mmHg
+5,4,Baseline,2,2024-08-06,Heart Rate,HR,75.2,beats/min
+5,4,Baseline,2,2024-08-06,Temperature,TEMP,36.2,C
+5,4,Baseline,2,2024-08-06,Weight,WEIGHT,60.1,kg
+5,4,Week 4,3,2024-09-02,Systolic Blood Pressure,SYSBP,102.6,mmHg
+5,4,Week 4,3,2024-09-02,Diastolic Blood Pressure,DIABP,70.5,mmHg
+5,4,Week 4,3,2024-09-02,Heart Rate,HR,70.7,beats/min
+5,4,Week 4,3,2024-09-02,Temperature,TEMP,37.0,C
+5,4,Week 4,3,2024-09-02,Weight,WEIGHT,57.6,kg
+5,4,Week 8,4,2024-09-30,Systolic Blood Pressure,SYSBP,120.1,mmHg
+5,4,Week 8,4,2024-09-30,Diastolic Blood Pressure,DIABP,64.3,mmHg
+5,4,Week 8,4,2024-09-30,Heart Rate,HR,56.1,beats/min
+5,4,Week 8,4,2024-09-30,Temperature,TEMP,36.7,C
+5,4,Week 8,4,2024-09-30,Weight,WEIGHT,55.8,kg
+5,4,Week 12,5,2024-10-28,Systolic Blood Pressure,SYSBP,112.8,mmHg
+5,4,Week 12,5,2024-10-28,Diastolic Blood Pressure,DIABP,68.9,mmHg
+5,4,Week 12,5,2024-10-28,Heart Rate,HR,62.4,beats/min
+5,4,Week 12,5,2024-10-28,Temperature,TEMP,36.0,C
+5,4,Week 12,5,2024-10-28,Weight,WEIGHT,54.6,kg
+5,4,Follow-up,6,2024-11-11,Systolic Blood Pressure,SYSBP,90.4,mmHg
+5,4,Follow-up,6,2024-11-11,Diastolic Blood Pressure,DIABP,71.5,mmHg
+5,4,Follow-up,6,2024-11-11,Heart Rate,HR,72.9,beats/min
+5,4,Follow-up,6,2024-11-11,Temperature,TEMP,35.9,C
+5,4,Follow-up,6,2024-11-11,Weight,WEIGHT,55.5,kg
+5,5,Screening,1,2024-06-28,Systolic Blood Pressure,SYSBP,119.6,mmHg
+5,5,Screening,1,2024-06-28,Diastolic Blood Pressure,DIABP,73.1,mmHg
+5,5,Screening,1,2024-06-28,Heart Rate,HR,77.3,beats/min
+5,5,Screening,1,2024-06-28,Temperature,TEMP,36.9,C
+5,5,Screening,1,2024-06-28,Weight,WEIGHT,55.6,kg
+5,5,Screening,1,2024-06-28,Height,HEIGHT,167.9,cm
+5,5,Baseline,2,2024-07-06,Systolic Blood Pressure,SYSBP,113.1,mmHg
+5,5,Baseline,2,2024-07-06,Diastolic Blood Pressure,DIABP,65.0,mmHg
+5,5,Baseline,2,2024-07-06,Heart Rate,HR,60.6,beats/min
+5,5,Baseline,2,2024-07-06,Temperature,TEMP,36.1,C
+5,5,Baseline,2,2024-07-06,Weight,WEIGHT,55.2,kg
+5,5,Week 4,3,2024-08-02,Systolic Blood Pressure,SYSBP,115.8,mmHg
+5,5,Week 4,3,2024-08-02,Diastolic Blood Pressure,DIABP,74.8,mmHg
+5,5,Week 4,3,2024-08-02,Heart Rate,HR,60.7,beats/min
+5,5,Week 4,3,2024-08-02,Temperature,TEMP,37.1,C
+5,5,Week 4,3,2024-08-02,Weight,WEIGHT,52.6,kg
+5,5,Week 8,4,2024-08-30,Systolic Blood Pressure,SYSBP,119.7,mmHg
+5,5,Week 8,4,2024-08-30,Diastolic Blood Pressure,DIABP,66.0,mmHg
+5,5,Week 8,4,2024-08-30,Heart Rate,HR,78.7,beats/min
+5,5,Week 8,4,2024-08-30,Temperature,TEMP,36.1,C
+5,5,Week 8,4,2024-08-30,Weight,WEIGHT,57.6,kg
+5,5,Week 12,5,2024-09-27,Systolic Blood Pressure,SYSBP,96.2,mmHg
+5,5,Week 12,5,2024-09-27,Diastolic Blood Pressure,DIABP,63.2,mmHg
+5,5,Week 12,5,2024-09-27,Heart Rate,HR,74.1,beats/min
+5,5,Week 12,5,2024-09-27,Temperature,TEMP,36.5,C
+5,5,Week 12,5,2024-09-27,Weight,WEIGHT,55.7,kg
+5,5,Follow-up,6,2024-10-11,Systolic Blood Pressure,SYSBP,116.0,mmHg
+5,5,Follow-up,6,2024-10-11,Diastolic Blood Pressure,DIABP,63.9,mmHg
+5,5,Follow-up,6,2024-10-11,Heart Rate,HR,72.1,beats/min
+5,5,Follow-up,6,2024-10-11,Temperature,TEMP,36.5,C
+5,5,Follow-up,6,2024-10-11,Weight,WEIGHT,54.2,kg
+5,6,Screening,1,2024-08-15,Systolic Blood Pressure,SYSBP,100.1,mmHg
+5,6,Screening,1,2024-08-15,Diastolic Blood Pressure,DIABP,63.9,mmHg
+5,6,Screening,1,2024-08-15,Heart Rate,HR,73.7,beats/min
+5,6,Screening,1,2024-08-15,Temperature,TEMP,36.7,C
+5,6,Screening,1,2024-08-15,Weight,WEIGHT,60.7,kg
+5,6,Screening,1,2024-08-15,Height,HEIGHT,151.0,cm
+5,6,Baseline,2,2024-08-23,Systolic Blood Pressure,SYSBP,92.1,mmHg
+5,6,Baseline,2,2024-08-23,Diastolic Blood Pressure,DIABP,71.2,mmHg
+5,6,Baseline,2,2024-08-23,Heart Rate,HR,64.8,beats/min
+5,6,Baseline,2,2024-08-23,Temperature,TEMP,35.7,C
+5,6,Baseline,2,2024-08-23,Weight,WEIGHT,59.0,kg
+5,6,Week 4,3,2024-09-19,Systolic Blood Pressure,SYSBP,119.1,mmHg
+5,6,Week 4,3,2024-09-19,Diastolic Blood Pressure,DIABP,74.2,mmHg
+5,6,Week 4,3,2024-09-19,Heart Rate,HR,73.3,beats/min
+5,6,Week 4,3,2024-09-19,Temperature,TEMP,37.2,C
+5,6,Week 4,3,2024-09-19,Weight,WEIGHT,61.6,kg
+5,6,Week 8,4,2024-10-17,Systolic Blood Pressure,SYSBP,128.9,mmHg
+5,6,Week 8,4,2024-10-17,Diastolic Blood Pressure,DIABP,67.5,mmHg
+5,6,Week 8,4,2024-10-17,Heart Rate,HR,87.8,beats/min
+5,6,Week 8,4,2024-10-17,Temperature,TEMP,37.1,C
+5,6,Week 8,4,2024-10-17,Weight,WEIGHT,62.8,kg
+5,6,Week 12,5,2024-11-14,Systolic Blood Pressure,SYSBP,110.9,mmHg
+5,6,Week 12,5,2024-11-14,Diastolic Blood Pressure,DIABP,64.1,mmHg
+5,6,Week 12,5,2024-11-14,Heart Rate,HR,75.3,beats/min
+5,6,Week 12,5,2024-11-14,Temperature,TEMP,37.4,C
+5,6,Week 12,5,2024-11-14,Weight,WEIGHT,60.0,kg
+5,7,Screening,1,2024-09-07,Systolic Blood Pressure,SYSBP,122.1,mmHg
+5,7,Screening,1,2024-09-07,Diastolic Blood Pressure,DIABP,70.1,mmHg
+5,7,Screening,1,2024-09-07,Heart Rate,HR,59.9,beats/min
+5,7,Screening,1,2024-09-07,Temperature,TEMP,36.6,C
+5,7,Screening,1,2024-09-07,Weight,WEIGHT,69.0,kg
+5,7,Screening,1,2024-09-07,Height,HEIGHT,180.7,cm
+5,7,Baseline,2,2024-09-15,Systolic Blood Pressure,SYSBP,113.4,mmHg
+5,7,Baseline,2,2024-09-15,Diastolic Blood Pressure,DIABP,74.8,mmHg
+5,7,Baseline,2,2024-09-15,Heart Rate,HR,65.3,beats/min
+5,7,Baseline,2,2024-09-15,Temperature,TEMP,36.1,C
+5,7,Baseline,2,2024-09-15,Weight,WEIGHT,73.8,kg
+5,7,Week 4,3,2024-10-12,Systolic Blood Pressure,SYSBP,127.0,mmHg
+5,7,Week 4,3,2024-10-12,Diastolic Blood Pressure,DIABP,76.6,mmHg
+5,7,Week 4,3,2024-10-12,Heart Rate,HR,73.4,beats/min
+5,7,Week 4,3,2024-10-12,Temperature,TEMP,37.0,C
+5,7,Week 4,3,2024-10-12,Weight,WEIGHT,74.8,kg
+5,7,Week 8,4,2024-11-09,Systolic Blood Pressure,SYSBP,95.8,mmHg
+5,7,Week 8,4,2024-11-09,Diastolic Blood Pressure,DIABP,73.5,mmHg
+5,7,Week 8,4,2024-11-09,Heart Rate,HR,61.3,beats/min
+5,7,Week 8,4,2024-11-09,Temperature,TEMP,36.4,C
+5,7,Week 8,4,2024-11-09,Weight,WEIGHT,73.6,kg
+5,7,Week 12,5,2024-12-07,Systolic Blood Pressure,SYSBP,103.3,mmHg
+5,7,Week 12,5,2024-12-07,Diastolic Blood Pressure,DIABP,68.6,mmHg
+5,7,Week 12,5,2024-12-07,Heart Rate,HR,79.2,beats/min
+5,7,Week 12,5,2024-12-07,Temperature,TEMP,35.8,C
+5,7,Week 12,5,2024-12-07,Weight,WEIGHT,70.6,kg
+5,7,Follow-up,6,2024-12-21,Systolic Blood Pressure,SYSBP,107.1,mmHg
+5,7,Follow-up,6,2024-12-21,Diastolic Blood Pressure,DIABP,78.8,mmHg
+5,7,Follow-up,6,2024-12-21,Heart Rate,HR,79.0,beats/min
+5,7,Follow-up,6,2024-12-21,Temperature,TEMP,35.8,C
+5,7,Follow-up,6,2024-12-21,Weight,WEIGHT,74.5,kg
+5,8,Screening,1,2024-09-26,Systolic Blood Pressure,SYSBP,108.1,mmHg
+5,8,Screening,1,2024-09-26,Diastolic Blood Pressure,DIABP,75.2,mmHg
+5,8,Screening,1,2024-09-26,Heart Rate,HR,65.6,beats/min
+5,8,Screening,1,2024-09-26,Temperature,TEMP,36.5,C
+5,8,Screening,1,2024-09-26,Weight,WEIGHT,59.4,kg
+5,8,Screening,1,2024-09-26,Height,HEIGHT,178.6,cm
+5,8,Baseline,2,2024-10-04,Systolic Blood Pressure,SYSBP,125.8,mmHg
+5,8,Baseline,2,2024-10-04,Diastolic Blood Pressure,DIABP,70.5,mmHg
+5,8,Baseline,2,2024-10-04,Heart Rate,HR,71.1,beats/min
+5,8,Baseline,2,2024-10-04,Temperature,TEMP,36.9,C
+5,8,Baseline,2,2024-10-04,Weight,WEIGHT,62.6,kg
+5,8,Week 4,3,2024-10-31,Systolic Blood Pressure,SYSBP,95.7,mmHg
+5,8,Week 4,3,2024-10-31,Diastolic Blood Pressure,DIABP,69.5,mmHg
+5,8,Week 4,3,2024-10-31,Heart Rate,HR,67.8,beats/min
+5,8,Week 4,3,2024-10-31,Temperature,TEMP,35.6,C
+5,8,Week 4,3,2024-10-31,Weight,WEIGHT,61.3,kg
+5,8,Week 8,4,2024-11-28,Systolic Blood Pressure,SYSBP,93.0,mmHg
+5,8,Week 8,4,2024-11-28,Diastolic Blood Pressure,DIABP,73.9,mmHg
+5,8,Week 8,4,2024-11-28,Heart Rate,HR,76.6,beats/min
+5,8,Week 8,4,2024-11-28,Temperature,TEMP,37.3,C
+5,8,Week 8,4,2024-11-28,Weight,WEIGHT,61.6,kg
+5,8,Week 12,5,2024-12-26,Systolic Blood Pressure,SYSBP,116.4,mmHg
+5,8,Week 12,5,2024-12-26,Diastolic Blood Pressure,DIABP,65.1,mmHg
+5,8,Week 12,5,2024-12-26,Heart Rate,HR,69.5,beats/min
+5,8,Week 12,5,2024-12-26,Temperature,TEMP,36.2,C
+5,8,Week 12,5,2024-12-26,Weight,WEIGHT,61.0,kg
+5,9,Screening,1,2024-07-03,Systolic Blood Pressure,SYSBP,101.9,mmHg
+5,9,Screening,1,2024-07-03,Diastolic Blood Pressure,DIABP,75.8,mmHg
+5,9,Screening,1,2024-07-03,Heart Rate,HR,81.1,beats/min
+5,9,Screening,1,2024-07-03,Temperature,TEMP,36.9,C
+5,9,Screening,1,2024-07-03,Weight,WEIGHT,67.3,kg
+5,9,Screening,1,2024-07-03,Height,HEIGHT,153.5,cm
+5,9,Baseline,2,2024-07-11,Systolic Blood Pressure,SYSBP,93.9,mmHg
+5,9,Baseline,2,2024-07-11,Diastolic Blood Pressure,DIABP,76.0,mmHg
+5,9,Baseline,2,2024-07-11,Heart Rate,HR,74.5,beats/min
+5,9,Baseline,2,2024-07-11,Temperature,TEMP,36.6,C
+5,9,Baseline,2,2024-07-11,Weight,WEIGHT,69.4,kg
+5,9,Week 4,3,2024-08-07,Systolic Blood Pressure,SYSBP,116.7,mmHg
+5,9,Week 4,3,2024-08-07,Diastolic Blood Pressure,DIABP,70.5,mmHg
+5,9,Week 4,3,2024-08-07,Heart Rate,HR,74.0,beats/min
+5,9,Week 4,3,2024-08-07,Temperature,TEMP,36.6,C
+5,9,Week 4,3,2024-08-07,Weight,WEIGHT,69.7,kg
+5,9,Week 8,4,2024-09-04,Systolic Blood Pressure,SYSBP,107.1,mmHg
+5,9,Week 8,4,2024-09-04,Diastolic Blood Pressure,DIABP,69.0,mmHg
+5,9,Week 8,4,2024-09-04,Heart Rate,HR,80.1,beats/min
+5,9,Week 8,4,2024-09-04,Temperature,TEMP,35.8,C
+5,9,Week 8,4,2024-09-04,Weight,WEIGHT,67.0,kg
+5,9,Week 12,5,2024-10-02,Systolic Blood Pressure,SYSBP,111.9,mmHg
+5,9,Week 12,5,2024-10-02,Diastolic Blood Pressure,DIABP,60.3,mmHg
+5,9,Week 12,5,2024-10-02,Heart Rate,HR,67.6,beats/min
+5,9,Week 12,5,2024-10-02,Temperature,TEMP,37.6,C
+5,9,Week 12,5,2024-10-02,Weight,WEIGHT,67.0,kg
+5,9,Follow-up,6,2024-10-16,Systolic Blood Pressure,SYSBP,119.3,mmHg
+5,9,Follow-up,6,2024-10-16,Diastolic Blood Pressure,DIABP,72.9,mmHg
+5,9,Follow-up,6,2024-10-16,Heart Rate,HR,74.9,beats/min
+5,9,Follow-up,6,2024-10-16,Temperature,TEMP,36.9,C
+5,9,Follow-up,6,2024-10-16,Weight,WEIGHT,67.4,kg
+5,10,Screening,1,2024-10-03,Systolic Blood Pressure,SYSBP,116.6,mmHg
+5,10,Screening,1,2024-10-03,Diastolic Blood Pressure,DIABP,72.5,mmHg
+5,10,Screening,1,2024-10-03,Heart Rate,HR,82.3,beats/min
+5,10,Screening,1,2024-10-03,Temperature,TEMP,36.6,C
+5,10,Screening,1,2024-10-03,Weight,WEIGHT,72.8,kg
+5,10,Screening,1,2024-10-03,Height,HEIGHT,169.6,cm
+5,10,Baseline,2,2024-10-11,Systolic Blood Pressure,SYSBP,125.4,mmHg
+5,10,Baseline,2,2024-10-11,Diastolic Blood Pressure,DIABP,70.9,mmHg
+5,10,Baseline,2,2024-10-11,Heart Rate,HR,66.4,beats/min
+5,10,Baseline,2,2024-10-11,Temperature,TEMP,36.5,C
+5,10,Baseline,2,2024-10-11,Weight,WEIGHT,75.5,kg
+5,10,Week 4,3,2024-11-07,Systolic Blood Pressure,SYSBP,98.2,mmHg
+5,10,Week 4,3,2024-11-07,Diastolic Blood Pressure,DIABP,67.1,mmHg
+5,10,Week 4,3,2024-11-07,Heart Rate,HR,79.3,beats/min
+5,10,Week 4,3,2024-11-07,Temperature,TEMP,36.2,C
+5,10,Week 4,3,2024-11-07,Weight,WEIGHT,70.7,kg
+5,10,Week 8,4,2024-12-05,Systolic Blood Pressure,SYSBP,101.4,mmHg
+5,10,Week 8,4,2024-12-05,Diastolic Blood Pressure,DIABP,65.6,mmHg
+5,10,Week 8,4,2024-12-05,Heart Rate,HR,71.4,beats/min
+5,10,Week 8,4,2024-12-05,Temperature,TEMP,36.7,C
+5,10,Week 8,4,2024-12-05,Weight,WEIGHT,74.8,kg
+5,10,Week 12,5,2025-01-02,Systolic Blood Pressure,SYSBP,109.7,mmHg
+5,10,Week 12,5,2025-01-02,Diastolic Blood Pressure,DIABP,72.5,mmHg
+5,10,Week 12,5,2025-01-02,Heart Rate,HR,86.2,beats/min
+5,10,Week 12,5,2025-01-02,Temperature,TEMP,35.5,C
+5,10,Week 12,5,2025-01-02,Weight,WEIGHT,70.3,kg
+5,11,Screening,1,2024-09-14,Systolic Blood Pressure,SYSBP,124.1,mmHg
+5,11,Screening,1,2024-09-14,Diastolic Blood Pressure,DIABP,75.4,mmHg
+5,11,Screening,1,2024-09-14,Heart Rate,HR,68.9,beats/min
+5,11,Screening,1,2024-09-14,Temperature,TEMP,36.6,C
+5,11,Screening,1,2024-09-14,Weight,WEIGHT,55.3,kg
+5,11,Screening,1,2024-09-14,Height,HEIGHT,164.4,cm
+5,11,Baseline,2,2024-09-22,Systolic Blood Pressure,SYSBP,98.7,mmHg
+5,11,Baseline,2,2024-09-22,Diastolic Blood Pressure,DIABP,68.8,mmHg
+5,11,Baseline,2,2024-09-22,Heart Rate,HR,76.2,beats/min
+5,11,Baseline,2,2024-09-22,Temperature,TEMP,36.3,C
+5,11,Baseline,2,2024-09-22,Weight,WEIGHT,53.7,kg
+5,11,Week 4,3,2024-10-19,Systolic Blood Pressure,SYSBP,120.8,mmHg
+5,11,Week 4,3,2024-10-19,Diastolic Blood Pressure,DIABP,70.7,mmHg
+5,11,Week 4,3,2024-10-19,Heart Rate,HR,85.5,beats/min
+5,11,Week 4,3,2024-10-19,Temperature,TEMP,36.9,C
+5,11,Week 4,3,2024-10-19,Weight,WEIGHT,57.0,kg
+5,11,Week 8,4,2024-11-16,Systolic Blood Pressure,SYSBP,114.1,mmHg
+5,11,Week 8,4,2024-11-16,Diastolic Blood Pressure,DIABP,65.3,mmHg
+5,11,Week 8,4,2024-11-16,Heart Rate,HR,61.1,beats/min
+5,11,Week 8,4,2024-11-16,Temperature,TEMP,36.1,C
+5,11,Week 8,4,2024-11-16,Weight,WEIGHT,54.5,kg
+5,11,Week 12,5,2024-12-14,Systolic Blood Pressure,SYSBP,97.6,mmHg
+5,11,Week 12,5,2024-12-14,Diastolic Blood Pressure,DIABP,71.7,mmHg
+5,11,Week 12,5,2024-12-14,Heart Rate,HR,74.5,beats/min
+5,11,Week 12,5,2024-12-14,Temperature,TEMP,37.6,C
+5,11,Week 12,5,2024-12-14,Weight,WEIGHT,51.3,kg
+5,12,Screening,1,2024-09-01,Systolic Blood Pressure,SYSBP,100.9,mmHg
+5,12,Screening,1,2024-09-01,Diastolic Blood Pressure,DIABP,71.0,mmHg
+5,12,Screening,1,2024-09-01,Heart Rate,HR,69.3,beats/min
+5,12,Screening,1,2024-09-01,Temperature,TEMP,37.3,C
+5,12,Screening,1,2024-09-01,Weight,WEIGHT,52.7,kg
+5,12,Screening,1,2024-09-01,Height,HEIGHT,162.7,cm
+5,12,Baseline,2,2024-09-09,Systolic Blood Pressure,SYSBP,118.3,mmHg
+5,12,Baseline,2,2024-09-09,Diastolic Blood Pressure,DIABP,73.6,mmHg
+5,12,Baseline,2,2024-09-09,Heart Rate,HR,65.7,beats/min
+5,12,Baseline,2,2024-09-09,Temperature,TEMP,37.4,C
+5,12,Baseline,2,2024-09-09,Weight,WEIGHT,54.6,kg
+5,12,Week 4,3,2024-10-06,Systolic Blood Pressure,SYSBP,117.1,mmHg
+5,12,Week 4,3,2024-10-06,Diastolic Blood Pressure,DIABP,64.5,mmHg
+5,12,Week 4,3,2024-10-06,Heart Rate,HR,71.4,beats/min
+5,12,Week 4,3,2024-10-06,Temperature,TEMP,36.1,C
+5,12,Week 4,3,2024-10-06,Weight,WEIGHT,56.2,kg
+5,12,Week 8,4,2024-11-03,Systolic Blood Pressure,SYSBP,101.8,mmHg
+5,12,Week 8,4,2024-11-03,Diastolic Blood Pressure,DIABP,69.6,mmHg
+5,12,Week 8,4,2024-11-03,Heart Rate,HR,76.6,beats/min
+5,12,Week 8,4,2024-11-03,Temperature,TEMP,37.1,C
+5,12,Week 8,4,2024-11-03,Weight,WEIGHT,57.1,kg
+5,12,Week 12,5,2024-12-01,Systolic Blood Pressure,SYSBP,87.9,mmHg
+5,12,Week 12,5,2024-12-01,Diastolic Blood Pressure,DIABP,56.7,mmHg
+5,12,Week 12,5,2024-12-01,Heart Rate,HR,69.9,beats/min
+5,12,Week 12,5,2024-12-01,Temperature,TEMP,35.9,C
+5,12,Week 12,5,2024-12-01,Weight,WEIGHT,52.3,kg
+5,12,Follow-up,6,2024-12-15,Systolic Blood Pressure,SYSBP,104.7,mmHg
+5,12,Follow-up,6,2024-12-15,Diastolic Blood Pressure,DIABP,68.3,mmHg
+5,12,Follow-up,6,2024-12-15,Heart Rate,HR,73.8,beats/min
+5,12,Follow-up,6,2024-12-15,Temperature,TEMP,36.5,C
+5,12,Follow-up,6,2024-12-15,Weight,WEIGHT,53.4,kg
+5,13,Screening,1,2024-06-05,Systolic Blood Pressure,SYSBP,92.5,mmHg
+5,13,Screening,1,2024-06-05,Diastolic Blood Pressure,DIABP,72.5,mmHg
+5,13,Screening,1,2024-06-05,Heart Rate,HR,64.7,beats/min
+5,13,Screening,1,2024-06-05,Temperature,TEMP,36.2,C
+5,13,Screening,1,2024-06-05,Weight,WEIGHT,62.3,kg
+5,13,Screening,1,2024-06-05,Height,HEIGHT,182.6,cm
+5,13,Baseline,2,2024-06-13,Systolic Blood Pressure,SYSBP,104.0,mmHg
+5,13,Baseline,2,2024-06-13,Diastolic Blood Pressure,DIABP,65.4,mmHg
+5,13,Baseline,2,2024-06-13,Heart Rate,HR,73.2,beats/min
+5,13,Baseline,2,2024-06-13,Temperature,TEMP,37.1,C
+5,13,Baseline,2,2024-06-13,Weight,WEIGHT,63.1,kg
+5,13,Week 4,3,2024-07-10,Systolic Blood Pressure,SYSBP,116.7,mmHg
+5,13,Week 4,3,2024-07-10,Diastolic Blood Pressure,DIABP,64.3,mmHg
+5,13,Week 4,3,2024-07-10,Heart Rate,HR,64.5,beats/min
+5,13,Week 4,3,2024-07-10,Temperature,TEMP,36.2,C
+5,13,Week 4,3,2024-07-10,Weight,WEIGHT,64.9,kg
+5,13,Week 8,4,2024-08-07,Systolic Blood Pressure,SYSBP,107.4,mmHg
+5,13,Week 8,4,2024-08-07,Diastolic Blood Pressure,DIABP,76.6,mmHg
+5,13,Week 8,4,2024-08-07,Heart Rate,HR,73.6,beats/min
+5,13,Week 8,4,2024-08-07,Temperature,TEMP,36.5,C
+5,13,Week 8,4,2024-08-07,Weight,WEIGHT,61.4,kg
+5,13,Week 12,5,2024-09-04,Systolic Blood Pressure,SYSBP,114.2,mmHg
+5,13,Week 12,5,2024-09-04,Diastolic Blood Pressure,DIABP,63.0,mmHg
+5,13,Week 12,5,2024-09-04,Heart Rate,HR,83.5,beats/min
+5,13,Week 12,5,2024-09-04,Temperature,TEMP,36.7,C
+5,13,Week 12,5,2024-09-04,Weight,WEIGHT,62.7,kg
+5,13,Follow-up,6,2024-09-18,Systolic Blood Pressure,SYSBP,89.3,mmHg
+5,13,Follow-up,6,2024-09-18,Diastolic Blood Pressure,DIABP,79.8,mmHg
+5,13,Follow-up,6,2024-09-18,Heart Rate,HR,78.4,beats/min
+5,13,Follow-up,6,2024-09-18,Temperature,TEMP,36.9,C
+5,13,Follow-up,6,2024-09-18,Weight,WEIGHT,61.4,kg
+5,14,Screening,1,2024-08-05,Systolic Blood Pressure,SYSBP,95.2,mmHg
+5,14,Screening,1,2024-08-05,Diastolic Blood Pressure,DIABP,71.8,mmHg
+5,14,Screening,1,2024-08-05,Heart Rate,HR,69.6,beats/min
+5,14,Screening,1,2024-08-05,Temperature,TEMP,37.0,C
+5,14,Screening,1,2024-08-05,Weight,WEIGHT,73.9,kg
+5,14,Screening,1,2024-08-05,Height,HEIGHT,162.3,cm
+5,14,Baseline,2,2024-08-13,Systolic Blood Pressure,SYSBP,109.3,mmHg
+5,14,Baseline,2,2024-08-13,Diastolic Blood Pressure,DIABP,76.7,mmHg
+5,14,Baseline,2,2024-08-13,Heart Rate,HR,81.0,beats/min
+5,14,Baseline,2,2024-08-13,Temperature,TEMP,37.1,C
+5,14,Baseline,2,2024-08-13,Weight,WEIGHT,73.6,kg
+5,14,Week 4,3,2024-09-09,Systolic Blood Pressure,SYSBP,105.3,mmHg
+5,14,Week 4,3,2024-09-09,Diastolic Blood Pressure,DIABP,71.7,mmHg
+5,14,Week 4,3,2024-09-09,Heart Rate,HR,73.1,beats/min
+5,14,Week 4,3,2024-09-09,Temperature,TEMP,37.2,C
+5,14,Week 4,3,2024-09-09,Weight,WEIGHT,70.9,kg
+5,14,Week 8,4,2024-10-07,Systolic Blood Pressure,SYSBP,121.8,mmHg
+5,14,Week 8,4,2024-10-07,Diastolic Blood Pressure,DIABP,67.1,mmHg
+5,14,Week 8,4,2024-10-07,Heart Rate,HR,82.3,beats/min
+5,14,Week 8,4,2024-10-07,Temperature,TEMP,35.6,C
+5,14,Week 8,4,2024-10-07,Weight,WEIGHT,77.4,kg
+5,14,Week 12,5,2024-11-04,Systolic Blood Pressure,SYSBP,112.0,mmHg
+5,14,Week 12,5,2024-11-04,Diastolic Blood Pressure,DIABP,64.3,mmHg
+5,14,Week 12,5,2024-11-04,Heart Rate,HR,63.0,beats/min
+5,14,Week 12,5,2024-11-04,Temperature,TEMP,36.8,C
+5,14,Week 12,5,2024-11-04,Weight,WEIGHT,71.4,kg
+5,15,Screening,1,2024-09-02,Systolic Blood Pressure,SYSBP,131.6,mmHg
+5,15,Screening,1,2024-09-02,Diastolic Blood Pressure,DIABP,68.0,mmHg
+5,15,Screening,1,2024-09-02,Heart Rate,HR,70.3,beats/min
+5,15,Screening,1,2024-09-02,Temperature,TEMP,36.4,C
+5,15,Screening,1,2024-09-02,Weight,WEIGHT,52.8,kg
+5,15,Screening,1,2024-09-02,Height,HEIGHT,181.2,cm
+5,15,Baseline,2,2024-09-10,Systolic Blood Pressure,SYSBP,113.2,mmHg
+5,15,Baseline,2,2024-09-10,Diastolic Blood Pressure,DIABP,69.1,mmHg
+5,15,Baseline,2,2024-09-10,Heart Rate,HR,88.4,beats/min
+5,15,Baseline,2,2024-09-10,Temperature,TEMP,36.1,C
+5,15,Baseline,2,2024-09-10,Weight,WEIGHT,58.0,kg
+5,15,Week 4,3,2024-10-07,Systolic Blood Pressure,SYSBP,115.8,mmHg
+5,15,Week 4,3,2024-10-07,Diastolic Blood Pressure,DIABP,65.7,mmHg
+5,15,Week 4,3,2024-10-07,Heart Rate,HR,81.2,beats/min
+5,15,Week 4,3,2024-10-07,Temperature,TEMP,36.0,C
+5,15,Week 4,3,2024-10-07,Weight,WEIGHT,53.5,kg
+5,15,Week 8,4,2024-11-04,Systolic Blood Pressure,SYSBP,115.7,mmHg
+5,15,Week 8,4,2024-11-04,Diastolic Blood Pressure,DIABP,68.8,mmHg
+5,15,Week 8,4,2024-11-04,Heart Rate,HR,66.1,beats/min
+5,15,Week 8,4,2024-11-04,Temperature,TEMP,36.3,C
+5,15,Week 8,4,2024-11-04,Weight,WEIGHT,52.2,kg
+5,15,Week 12,5,2024-12-02,Systolic Blood Pressure,SYSBP,89.7,mmHg
+5,15,Week 12,5,2024-12-02,Diastolic Blood Pressure,DIABP,72.9,mmHg
+5,15,Week 12,5,2024-12-02,Heart Rate,HR,53.9,beats/min
+5,15,Week 12,5,2024-12-02,Temperature,TEMP,36.1,C
+5,15,Week 12,5,2024-12-02,Weight,WEIGHT,51.4,kg
+5,15,Follow-up,6,2024-12-16,Systolic Blood Pressure,SYSBP,115.9,mmHg
+5,15,Follow-up,6,2024-12-16,Diastolic Blood Pressure,DIABP,79.6,mmHg
+5,15,Follow-up,6,2024-12-16,Heart Rate,HR,69.1,beats/min
+5,15,Follow-up,6,2024-12-16,Temperature,TEMP,36.6,C
+5,15,Follow-up,6,2024-12-16,Weight,WEIGHT,56.4,kg
+5,16,Screening,1,2024-10-22,Systolic Blood Pressure,SYSBP,132.7,mmHg
+5,16,Screening,1,2024-10-22,Diastolic Blood Pressure,DIABP,62.2,mmHg
+5,16,Screening,1,2024-10-22,Heart Rate,HR,68.0,beats/min
+5,16,Screening,1,2024-10-22,Temperature,TEMP,36.8,C
+5,16,Screening,1,2024-10-22,Weight,WEIGHT,50.4,kg
+5,16,Screening,1,2024-10-22,Height,HEIGHT,174.8,cm
+5,16,Baseline,2,2024-10-30,Systolic Blood Pressure,SYSBP,96.8,mmHg
+5,16,Baseline,2,2024-10-30,Diastolic Blood Pressure,DIABP,67.6,mmHg
+5,16,Baseline,2,2024-10-30,Heart Rate,HR,86.2,beats/min
+5,16,Baseline,2,2024-10-30,Temperature,TEMP,35.7,C
+5,16,Baseline,2,2024-10-30,Weight,WEIGHT,52.2,kg
+5,16,Week 4,3,2024-11-26,Systolic Blood Pressure,SYSBP,125.8,mmHg
+5,16,Week 4,3,2024-11-26,Diastolic Blood Pressure,DIABP,74.2,mmHg
+5,16,Week 4,3,2024-11-26,Heart Rate,HR,83.0,beats/min
+5,16,Week 4,3,2024-11-26,Temperature,TEMP,36.8,C
+5,16,Week 4,3,2024-11-26,Weight,WEIGHT,52.9,kg
+5,16,Week 8,4,2024-12-24,Systolic Blood Pressure,SYSBP,130.6,mmHg
+5,16,Week 8,4,2024-12-24,Diastolic Blood Pressure,DIABP,65.6,mmHg
+5,16,Week 8,4,2024-12-24,Heart Rate,HR,67.4,beats/min
+5,16,Week 8,4,2024-12-24,Temperature,TEMP,36.7,C
+5,16,Week 8,4,2024-12-24,Weight,WEIGHT,52.9,kg
+5,16,Week 12,5,2025-01-21,Systolic Blood Pressure,SYSBP,102.9,mmHg
+5,16,Week 12,5,2025-01-21,Diastolic Blood Pressure,DIABP,62.2,mmHg
+5,16,Week 12,5,2025-01-21,Heart Rate,HR,70.2,beats/min
+5,16,Week 12,5,2025-01-21,Temperature,TEMP,37.1,C
+5,16,Week 12,5,2025-01-21,Weight,WEIGHT,51.5,kg
+5,16,Follow-up,6,2025-02-04,Systolic Blood Pressure,SYSBP,105.3,mmHg
+5,16,Follow-up,6,2025-02-04,Diastolic Blood Pressure,DIABP,72.6,mmHg
+5,16,Follow-up,6,2025-02-04,Heart Rate,HR,62.5,beats/min
+5,16,Follow-up,6,2025-02-04,Temperature,TEMP,36.9,C
+5,16,Follow-up,6,2025-02-04,Weight,WEIGHT,53.2,kg
+5,17,Screening,1,2024-10-14,Systolic Blood Pressure,SYSBP,100.2,mmHg
+5,17,Screening,1,2024-10-14,Diastolic Blood Pressure,DIABP,73.1,mmHg
+5,17,Screening,1,2024-10-14,Heart Rate,HR,75.1,beats/min
+5,17,Screening,1,2024-10-14,Temperature,TEMP,36.6,C
+5,17,Screening,1,2024-10-14,Weight,WEIGHT,60.7,kg
+5,17,Screening,1,2024-10-14,Height,HEIGHT,162.7,cm
+5,17,Baseline,2,2024-10-22,Systolic Blood Pressure,SYSBP,112.3,mmHg
+5,17,Baseline,2,2024-10-22,Diastolic Blood Pressure,DIABP,65.4,mmHg
+5,17,Baseline,2,2024-10-22,Heart Rate,HR,65.8,beats/min
+5,17,Baseline,2,2024-10-22,Temperature,TEMP,36.9,C
+5,17,Baseline,2,2024-10-22,Weight,WEIGHT,60.3,kg
+5,17,Week 4,3,2024-11-18,Systolic Blood Pressure,SYSBP,107.9,mmHg
+5,17,Week 4,3,2024-11-18,Diastolic Blood Pressure,DIABP,66.0,mmHg
+5,17,Week 4,3,2024-11-18,Heart Rate,HR,66.0,beats/min
+5,17,Week 4,3,2024-11-18,Temperature,TEMP,35.9,C
+5,17,Week 4,3,2024-11-18,Weight,WEIGHT,57.8,kg
+5,17,Week 8,4,2024-12-16,Systolic Blood Pressure,SYSBP,121.2,mmHg
+5,17,Week 8,4,2024-12-16,Diastolic Blood Pressure,DIABP,65.3,mmHg
+5,17,Week 8,4,2024-12-16,Heart Rate,HR,53.9,beats/min
+5,17,Week 8,4,2024-12-16,Temperature,TEMP,36.2,C
+5,17,Week 8,4,2024-12-16,Weight,WEIGHT,62.9,kg
+5,17,Week 12,5,2025-01-13,Systolic Blood Pressure,SYSBP,122.7,mmHg
+5,17,Week 12,5,2025-01-13,Diastolic Blood Pressure,DIABP,65.0,mmHg
+5,17,Week 12,5,2025-01-13,Heart Rate,HR,75.1,beats/min
+5,17,Week 12,5,2025-01-13,Temperature,TEMP,37.1,C
+5,17,Week 12,5,2025-01-13,Weight,WEIGHT,63.3,kg
+5,17,Follow-up,6,2025-01-27,Systolic Blood Pressure,SYSBP,120.7,mmHg
+5,17,Follow-up,6,2025-01-27,Diastolic Blood Pressure,DIABP,64.6,mmHg
+5,17,Follow-up,6,2025-01-27,Heart Rate,HR,66.2,beats/min
+5,17,Follow-up,6,2025-01-27,Temperature,TEMP,35.6,C
+5,17,Follow-up,6,2025-01-27,Weight,WEIGHT,61.4,kg
+5,18,Screening,1,2024-09-04,Systolic Blood Pressure,SYSBP,114.9,mmHg
+5,18,Screening,1,2024-09-04,Diastolic Blood Pressure,DIABP,66.6,mmHg
+5,18,Screening,1,2024-09-04,Heart Rate,HR,80.2,beats/min
+5,18,Screening,1,2024-09-04,Temperature,TEMP,37.3,C
+5,18,Screening,1,2024-09-04,Weight,WEIGHT,48.3,kg
+5,18,Screening,1,2024-09-04,Height,HEIGHT,158.0,cm
+5,18,Baseline,2,2024-09-12,Systolic Blood Pressure,SYSBP,118.5,mmHg
+5,18,Baseline,2,2024-09-12,Diastolic Blood Pressure,DIABP,73.0,mmHg
+5,18,Baseline,2,2024-09-12,Heart Rate,HR,63.8,beats/min
+5,18,Baseline,2,2024-09-12,Temperature,TEMP,36.4,C
+5,18,Baseline,2,2024-09-12,Weight,WEIGHT,49.0,kg
+5,18,Week 4,3,2024-10-09,Systolic Blood Pressure,SYSBP,108.0,mmHg
+5,18,Week 4,3,2024-10-09,Diastolic Blood Pressure,DIABP,73.8,mmHg
+5,18,Week 4,3,2024-10-09,Heart Rate,HR,86.8,beats/min
+5,18,Week 4,3,2024-10-09,Temperature,TEMP,36.7,C
+5,18,Week 4,3,2024-10-09,Weight,WEIGHT,48.3,kg
+5,18,Week 8,4,2024-11-06,Systolic Blood Pressure,SYSBP,119.9,mmHg
+5,18,Week 8,4,2024-11-06,Diastolic Blood Pressure,DIABP,73.6,mmHg
+5,18,Week 8,4,2024-11-06,Heart Rate,HR,76.8,beats/min
+5,18,Week 8,4,2024-11-06,Temperature,TEMP,35.8,C
+5,18,Week 8,4,2024-11-06,Weight,WEIGHT,53.1,kg
+5,18,Week 12,5,2024-12-04,Systolic Blood Pressure,SYSBP,106.6,mmHg
+5,18,Week 12,5,2024-12-04,Diastolic Blood Pressure,DIABP,67.8,mmHg
+5,18,Week 12,5,2024-12-04,Heart Rate,HR,74.6,beats/min
+5,18,Week 12,5,2024-12-04,Temperature,TEMP,35.9,C
+5,18,Week 12,5,2024-12-04,Weight,WEIGHT,51.5,kg
+5,18,Follow-up,6,2024-12-18,Systolic Blood Pressure,SYSBP,128.9,mmHg
+5,18,Follow-up,6,2024-12-18,Diastolic Blood Pressure,DIABP,74.4,mmHg
+5,18,Follow-up,6,2024-12-18,Heart Rate,HR,62.6,beats/min
+5,18,Follow-up,6,2024-12-18,Temperature,TEMP,36.6,C
+5,18,Follow-up,6,2024-12-18,Weight,WEIGHT,46.4,kg
+5,19,Screening,1,2024-07-02,Systolic Blood Pressure,SYSBP,104.1,mmHg
+5,19,Screening,1,2024-07-02,Diastolic Blood Pressure,DIABP,73.1,mmHg
+5,19,Screening,1,2024-07-02,Heart Rate,HR,78.4,beats/min
+5,19,Screening,1,2024-07-02,Temperature,TEMP,36.2,C
+5,19,Screening,1,2024-07-02,Weight,WEIGHT,64.4,kg
+5,19,Screening,1,2024-07-02,Height,HEIGHT,164.1,cm
+5,19,Baseline,2,2024-07-10,Systolic Blood Pressure,SYSBP,96.4,mmHg
+5,19,Baseline,2,2024-07-10,Diastolic Blood Pressure,DIABP,74.1,mmHg
+5,19,Baseline,2,2024-07-10,Heart Rate,HR,75.9,beats/min
+5,19,Baseline,2,2024-07-10,Temperature,TEMP,36.7,C
+5,19,Baseline,2,2024-07-10,Weight,WEIGHT,65.9,kg
+5,19,Week 4,3,2024-08-06,Systolic Blood Pressure,SYSBP,130.0,mmHg
+5,19,Week 4,3,2024-08-06,Diastolic Blood Pressure,DIABP,72.6,mmHg
+5,19,Week 4,3,2024-08-06,Heart Rate,HR,65.9,beats/min
+5,19,Week 4,3,2024-08-06,Temperature,TEMP,37.1,C
+5,19,Week 4,3,2024-08-06,Weight,WEIGHT,61.9,kg
+5,19,Week 8,4,2024-09-03,Systolic Blood Pressure,SYSBP,106.0,mmHg
+5,19,Week 8,4,2024-09-03,Diastolic Blood Pressure,DIABP,68.4,mmHg
+5,19,Week 8,4,2024-09-03,Heart Rate,HR,76.8,beats/min
+5,19,Week 8,4,2024-09-03,Temperature,TEMP,36.5,C
+5,19,Week 8,4,2024-09-03,Weight,WEIGHT,62.8,kg
+5,19,Week 12,5,2024-10-01,Systolic Blood Pressure,SYSBP,127.0,mmHg
+5,19,Week 12,5,2024-10-01,Diastolic Blood Pressure,DIABP,67.8,mmHg
+5,19,Week 12,5,2024-10-01,Heart Rate,HR,76.1,beats/min
+5,19,Week 12,5,2024-10-01,Temperature,TEMP,36.4,C
+5,19,Week 12,5,2024-10-01,Weight,WEIGHT,63.4,kg
+5,20,Screening,1,2024-08-05,Systolic Blood Pressure,SYSBP,108.4,mmHg
+5,20,Screening,1,2024-08-05,Diastolic Blood Pressure,DIABP,66.1,mmHg
+5,20,Screening,1,2024-08-05,Heart Rate,HR,62.2,beats/min
+5,20,Screening,1,2024-08-05,Temperature,TEMP,36.7,C
+5,20,Screening,1,2024-08-05,Weight,WEIGHT,79.5,kg
+5,20,Screening,1,2024-08-05,Height,HEIGHT,179.2,cm
+5,20,Baseline,2,2024-08-13,Systolic Blood Pressure,SYSBP,108.2,mmHg
+5,20,Baseline,2,2024-08-13,Diastolic Blood Pressure,DIABP,72.9,mmHg
+5,20,Baseline,2,2024-08-13,Heart Rate,HR,80.2,beats/min
+5,20,Baseline,2,2024-08-13,Temperature,TEMP,36.9,C
+5,20,Baseline,2,2024-08-13,Weight,WEIGHT,77.4,kg
+5,20,Week 4,3,2024-09-09,Systolic Blood Pressure,SYSBP,93.8,mmHg
+5,20,Week 4,3,2024-09-09,Diastolic Blood Pressure,DIABP,70.3,mmHg
+5,20,Week 4,3,2024-09-09,Heart Rate,HR,68.6,beats/min
+5,20,Week 4,3,2024-09-09,Temperature,TEMP,37.0,C
+5,20,Week 4,3,2024-09-09,Weight,WEIGHT,76.3,kg
+5,20,Week 8,4,2024-10-07,Systolic Blood Pressure,SYSBP,105.6,mmHg
+5,20,Week 8,4,2024-10-07,Diastolic Blood Pressure,DIABP,66.8,mmHg
+5,20,Week 8,4,2024-10-07,Heart Rate,HR,64.1,beats/min
+5,20,Week 8,4,2024-10-07,Temperature,TEMP,36.4,C
+5,20,Week 8,4,2024-10-07,Weight,WEIGHT,79.7,kg
+5,20,Week 12,5,2024-11-04,Systolic Blood Pressure,SYSBP,119.1,mmHg
+5,20,Week 12,5,2024-11-04,Diastolic Blood Pressure,DIABP,67.9,mmHg
+5,20,Week 12,5,2024-11-04,Heart Rate,HR,68.8,beats/min
+5,20,Week 12,5,2024-11-04,Temperature,TEMP,36.4,C
+5,20,Week 12,5,2024-11-04,Weight,WEIGHT,75.5,kg
+5,20,Follow-up,6,2024-11-18,Systolic Blood Pressure,SYSBP,107.2,mmHg
+5,20,Follow-up,6,2024-11-18,Diastolic Blood Pressure,DIABP,78.8,mmHg
+5,20,Follow-up,6,2024-11-18,Heart Rate,HR,80.1,beats/min
+5,20,Follow-up,6,2024-11-18,Temperature,TEMP,36.8,C
+5,20,Follow-up,6,2024-11-18,Weight,WEIGHT,78.2,kg
